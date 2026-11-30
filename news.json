@@ -1,0 +1,86 @@
+[
+  {
+    "id": 25,
+    "day": "2026-11-30",
+    "category": "AI 연구",
+    "priority": "A",
+    "published": "2026-11-24",
+    "title": "Humanity’s First Exam, 일상 질문 답변의 일관성 평가",
+    "summary": [
+      "구글 딥마인드는 일상 질문과 그 변형에 모델이 일관되게 정답을 내는지 평가하는 HFE를 Kaggle에 공개했습니다.",
+      "기초 능력 20개를 다루는 텍스트·이미지 프롬프트 544개로 일상 질문에 대한 성능을 살펴봅니다."
+    ],
+    "insight": "질문 표현이나 조건을 조금 바꿔도 정답이 유지되는지 확인해 보세요.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 29,
+    "day": "2026-11-30",
+    "category": "에이전트",
+    "priority": "S",
+    "published": "2026-11-25",
+    "title": "Together AI Hurdle, MCP·SDK 사용 에이전트 평가",
+    "summary": [
+      "Hurdle은 Claude Code와 Codex가 API·SDK·문서를 활용하는 과제를 반복해 성공률을 측정합니다.",
+      "MCP와 스킬을 선택적으로 제공하며, 코드 검사와 모델 평가자 등을 활용합니다. 샌드박스 실행에서는 금지한 API 요청을 차단할 수 있습니다."
+    ],
+    "insight": "문서만 제공한 경우와 MCP·스킬을 추가한 경우의 과제 성공률을 비교해 보세요.",
+    "url": "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 36,
+    "day": "2026-11-30",
+    "category": "개발 도구",
+    "priority": "A",
+    "published": "2026-11-25",
+    "title": "앤트로픽, Claude를 활용해 Messages API를 Rust로 전환",
+    "summary": [
+      "앤트로픽은 Claude로 핵심 요청 경로의 초안을 작성하고, 기존 Python API와 실제 트래픽에서 동작을 비교해 Rust로 전환했습니다.",
+      "앤트로픽이 공개한 한 리전의 측정에서 요청당 CPU 사용량이 약 70% 줄었습니다."
+    ],
+    "insight": "비슷한 전환을 검토한다면 기존 동작 재현 여부, 요청당 CPU 사용량, 첫 토큰 지연을 함께 측정해 보세요.",
+    "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.anthropic.com/research/migrating-api-to-rust"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 72,
+    "day": "2026-11-30",
+    "category": "AI 응용",
+    "priority": "B",
+    "published": "2026-11-09",
+    "title": "Claude Code로 만든 도구로 경고음 위치를 추정한 사례",
+    "summary": [
+      "사이먼 윌리슨이 Claude Code로 만든 도구가 여러 기기의 마이크 녹음을 분석해 경고음 위치를 추정했습니다.",
+      "윌리슨은 한 방에서 경고음 발생 위치를 약 40cm 이내로 좁혔다고 보고했습니다."
+    ],
+    "insight": "소리의 도달 시간 차이를 활용할 때는 여러 위치에서 얻은 녹음을 비교하고 결과를 직접 확인해 보세요.",
+    "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://simonwillison.net/2026/Nov/9/mysterious-beeps/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  }
+]
