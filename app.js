@@ -1,4 +1,5 @@
 import { stateStore, watchState } from './state-store.js';
+import { renderPushSettings } from './push-settings.js';
 
 const $ = id => document.getElementById(id);
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, character =>
@@ -277,12 +278,7 @@ watchState(next => {
 });
 
 $('settings').addEventListener('click', () => {
-  const supported = window.isSecureContext && 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
-  $('dialogContent').innerHTML = `<h2 id="dialogTitle">알림 설정</h2>
-    <p>새 브리핑이 게시되면 해당 날짜의 뉴스로 연결되는 알림을 보낼 예정입니다.</p>
-    <p>아이폰에서는 Safari의 공유 메뉴로 홈 화면에 추가한 뒤, 설치된 앱에서 알림을 허용합니다.</p>
-    <p>${supported ? '이 브라우저는 웹 푸시 API를 지원합니다.' : '현재 브라우저의 웹 푸시 지원 여부를 확인할 수 없습니다.'}</p>
-    <button disabled>알림 허용 · 연동 예정</button>`;
+  renderPushSettings($('dialogContent'));
   $('dialog').showModal();
 });
 $('syncSettings').addEventListener('click', () => {
