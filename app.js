@@ -5,12 +5,17 @@ const $ = id => document.getElementById(id);
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, character =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
 const news = JSON.parse($('seed').textContent);
-const days = [...new Set(news.map(item => item.day))].sort().reverse();
+const mustReadByDay = JSON.parse($('mustReadSeed')?.textContent ?? '{}');
+const archiveDays = new Set(news.map(item => item.day));
+const briefingDays = Object.keys(mustReadByDay).filter(day => mustReadByDay[day].length);
+const days = [...new Set([...archiveDays, ...briefingDays])].sort().reverse();
 const sampleDay = '2026-11-30';
 const rank = { S: 0, A: 1, B: 2 };
 const rankName = { S: '필독', A: '주요', B: '참고' };
 const accessLabel = { paywalled: '유료 구독 필요', blocked: '접근 제한', unconfirmed: '접근 미확인' };
 const key = item => `${item.day}:${item.id}`;
+const articleId = item => `n-${item.day}-${item.id}`;
+const newsByKey = new Map(news.map(item => [key(item), item]));
 const privateSources = item => item.sources ?? [];
 let state = stateStore.load();
 let memoryOnly = false;
@@ -27,10 +32,14 @@ function dayFromURL() {
 function selectDay(day) {
   currentDay = day;
   $('day').value = day;
-  $('priority').value = 'all';
   category = 'all';
-  view = 'all';
+  view = !archiveDays.has(day) && briefingDays.includes(day) ? 'top' : 'all';
+  $('priority').value = view === 'top' ? 'S' : 'all';
+  const anchor = location.hash.slice(1);
+  if (anchor) $('search').value = '';
   render();
+  const target = /^n-\d+$/.test(anchor) ? `n-${day}-${anchor.slice(2)}` : anchor;
+  $(target)?.scrollIntoView();
 }
 
 function toast(message) {
@@ -47,7 +56,7 @@ function setFlag(item, type) {
   else state[type][newsKey] = true;
   memoryOnly = !stateStore.save(state);
   render();
-  document.getElementById(`n-${item.id}`)?.querySelector(`[data-act="${type}"]`)?.focus();
+  $(articleId(item))?.querySelector(`[data-act="${type}"]`)?.focus();
   if (memoryOnly) toast('이 브라우저에서 저장할 수 없습니다 · 현재 화면에만 반영됨');
 }
 
@@ -153,11 +162,11 @@ function matchesSearch(item, query) {
   return !query || searchable.join(' ').toLocaleLowerCase('ko').includes(query);
 }
 
-function compareItems(left, right) {
+function compareItems(left, right, priorityFor) {
   const order = $('sort').value;
   let difference = 0;
   if (order === 'priority') {
-    difference = rank[left.priority] - rank[right.priority] || (right.coverageCount ?? 0) - (left.coverageCount ?? 0);
+    difference = rank[priorityFor(left)] - rank[priorityFor(right)] || (right.coverageCount ?? 0) - (left.coverageCount ?? 0);
   }
   if (order === 'published') difference = publicationDate(right).localeCompare(publicationDate(left));
   if (order === 'received') difference = receivedAt(right).localeCompare(receivedAt(left));
@@ -165,7 +174,7 @@ function compareItems(left, right) {
   return difference || left.id - right.id;
 }
 
-function article(item) {
+function article(item, priority, recommendation) {
   const read = Boolean(state.read[key(item)]);
   const saved = Boolean(state.saved[key(item)]);
   const sources = privateSources(item);
@@ -174,22 +183,30 @@ function article(item) {
     return `<a class="source-link${search ? ' missing' : ''}" href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(host + label)} ↗</a>`;
   }).join('');
   const status = accessLabel[item.accessStatus];
+  const related = (recommendation?.relatedNewsKeys ?? [])
+    .map(newsKey => newsByKey.get(newsKey))
+    .filter(row => row && row !== item)
+    .map(row => `<a href="?day=${escapeHTML(row.day)}#${escapeHTML(articleId(row))}" data-article-link>${escapeHTML(row.title)}</a>`)
+    .join('');
   return `
-    <article class="news${read ? ' read' : ''}" id="n-${item.id}">
+    <article class="news${read ? ' read' : ''}" id="${escapeHTML(articleId(item))}" data-news-key="${escapeHTML(key(item))}">
       <div class="meta">
-        <span class="rank ${escapeHTML(item.priority)}">${escapeHTML(item.priority)} · ${rankName[item.priority]}</span>
+        <span class="rank ${escapeHTML(priority)}">${escapeHTML(priority)} · ${rankName[priority]}</span>
+        ${recommendation ? `<span class="coverage-count">뉴스레터 ${escapeHTML(recommendation.publisherCount)}곳</span>` : ''}
         <span class="category-name">${escapeHTML(item.category)}</span>
+        ${item.day !== currentDay ? `<span>보관일 ${escapeHTML(item.day)}</span>` : ''}
         <span class="date-meta">${escapeHTML(item.published || '발표일 확인 불가')}</span>
       </div>
       <h3 class="news-title">${escapeHTML(item.title)}</h3>
       <ul class="summary">${item.summary.map(text => `<li>${escapeHTML(text)}</li>`).join('')}</ul>
       ${item.insight ? `<div class="insight"><strong>인사이트</strong><span>${escapeHTML(item.insight)}</span></div>` : ''}
+      ${related ? `<div class="coverage-related"><span>같은 주제의 기사</span>${related}</div>` : ''}
       <div class="source-row">${links}${status ? `<span class="source-state">${status}</span>` : ''}</div>
       <div class="actions">
-        <button data-act="copy" data-id="${item.id}" class="copy">카톡용 복사</button>
-        <button data-act="share" data-id="${item.id}">공유</button>
-        <button data-act="saved" data-id="${item.id}" class="${saved ? 'on' : ''}" aria-pressed="${saved}">${saved ? '★ 저장됨' : '☆ 저장'}</button>
-        <button data-act="read" data-id="${item.id}" class="${read ? 'on' : ''}" aria-pressed="${read}">${read ? '✓ 읽음' : '읽음 표시'}</button>
+        <button data-act="copy" class="copy">카톡용 복사</button>
+        <button data-act="share">공유</button>
+        <button data-act="saved" class="${saved ? 'on' : ''}" aria-pressed="${saved}">${saved ? '★ 저장됨' : '☆ 저장'}</button>
+        <button data-act="read" class="${read ? 'on' : ''}" aria-pressed="${read}">${read ? '✓ 읽음' : '읽음 표시'}</button>
       </div>
       ${sources.length ? `<details class="mail-sources">
         <summary>원본 메일 정보 (${sources.length}통)</summary>
@@ -203,7 +220,19 @@ function article(item) {
 
 function render() {
   const base = news.filter(item => item.day === currentDay);
-  const top = base.filter(item => item.priority === 'S');
+  const ranked = Object.hasOwn(mustReadByDay, currentDay);
+  const recommendations = new Map((mustReadByDay[currentDay] ?? []).map(entry => [entry.newsKey, entry]));
+  const top = ranked ? [...recommendations.keys()].map(newsKey => newsByKey.get(newsKey)).filter(Boolean)
+    : base.filter(item => item.priority === 'S');
+  const priorityFor = item => {
+    if (recommendations.has(key(item))) return 'S';
+    if (ranked && item.priority === 'S') return 'A';
+    return item.priority;
+  };
+  const priority = $('priority').value;
+  const showTop = view === 'top' || priority === 'S';
+  const listBase = showTop ? top : base;
+  $('sort').disabled = ranked && showTop;
   const topRead = top.filter(item => state.read[key(item)]).length;
   const directCount = base.filter(item => sourcesFor(item).direct).length;
   const cards = [
@@ -213,8 +242,10 @@ function render() {
     ['saved', '북마크', base.filter(item => state.saved[key(item)]).length],
   ];
   $('stats').innerHTML = cards.map(([value, label, count]) => `<button class="stat ${view === value ? 'selected' : ''}" data-view="${value}" aria-pressed="${view === value}"><small>${label}</small><strong>${count}</strong></button>`).join('');
-  const categories = [...new Set(base.map(item => item.category))];
-  const categoryOptions = [['all', '전체 분야', base.length], ...categories.map(name => [name, name, base.filter(item => item.category === name).length])];
+  const categoryBase = ranked && showTop ? listBase : base;
+  const categories = [...new Set(categoryBase.map(item => item.category))];
+  if (category !== 'all' && !categories.includes(category)) category = 'all';
+  const categoryOptions = [['all', '전체 분야', categoryBase.length], ...categories.map(name => [name, name, categoryBase.filter(item => item.category === name).length])];
   $('cats').innerHTML = categoryOptions.map(([value, label, count]) => `<button class="cat ${category === value ? 'active' : ''}" data-cat="${escapeHTML(value)}" aria-pressed="${category === value}"><span>${escapeHTML(label)}</span><span>${count}</span></button>`).join('');
   $('catMobile').innerHTML = categoryOptions.map(([value, label]) => `<option value="${escapeHTML(value)}">${escapeHTML(label)}</option>`).join('');
   $('catMobile').value = category;
@@ -222,14 +253,14 @@ function render() {
   $('bar').style.width = `${top.length ? topRead / top.length * 100 : 0}%`;
   $('sourceStats').textContent = `원문 주소 ${directCount}건 · 원문 미확인 ${base.length - directCount}건`;
   const query = $('search').value.trim().toLocaleLowerCase('ko');
-  const priority = $('priority').value;
-  const items = base.filter(item =>
+  const items = listBase.filter(item =>
     (category === 'all' || item.category === category) &&
-    (priority === 'all' || item.priority === priority) &&
-    (view === 'all' || view === 'top' && item.priority === 'S' ||
+    (priority === 'all' || priorityFor(item) === priority) &&
+    (view === 'all' || view === 'top' ||
       view === 'unread' && !state.read[key(item)] || view === 'saved' && state.saved[key(item)]) &&
     matchesSearch(item, query)
-  ).sort(compareItems);
+  );
+  if (!(ranked && showTop)) items.sort((left, right) => compareItems(left, right, priorityFor));
   const selectedView = cards.find(([value]) => value === view)[1];
   $('sectionTitle').textContent = category === 'all' ? selectedView : `${selectedView} · ${category}`;
   $('count').textContent = `${items.length}건`;
@@ -237,14 +268,16 @@ function render() {
   $('notice').hidden = currentDay !== sampleDay || base.every(item => item.verified);
   $('list').classList.toggle('compact', $('compact').checked);
   const emptyMessage = currentDay ? '조건에 해당하는 뉴스가 없습니다.' : '게시된 뉴스가 없습니다.';
-  $('list').innerHTML = items.length ? items.map(article).join('') : `<div class="empty">${emptyMessage}</div>`;
+  $('list').innerHTML = items.length
+    ? items.map(item => article(item, priorityFor(item), recommendations.get(key(item)))).join('')
+    : `<div class="empty">${emptyMessage}</div>`;
 }
 
 $('stats').addEventListener('click', event => {
   const button = event.target.closest('[data-view]');
   if (!button) return;
   view = button.dataset.view;
-  $('priority').value = 'all';
+  $('priority').value = view === 'top' && Object.hasOwn(mustReadByDay, currentDay) ? 'S' : 'all';
   render();
   $('stats').querySelector('[aria-pressed="true"]').focus();
 });
@@ -258,14 +291,22 @@ $('cats').addEventListener('click', event => {
 $('catMobile').addEventListener('change', event => { category = event.target.value; render(); });
 $('search').addEventListener('input', render);
 $('priority').addEventListener('change', () => {
-  if (view === 'top' && $('priority').value !== 'S') view = 'all';
+  if ($('priority').value === 'S' && Object.hasOwn(mustReadByDay, currentDay)) view = 'top';
+  else if (view === 'top' && $('priority').value !== 'S') view = 'all';
   render();
 });
 for (const id of ['sort', 'compact']) $(id).addEventListener('change', render);
 $('list').addEventListener('click', event => {
+  const link = event.target.closest('a[data-article-link]');
+  if (link && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+    event.preventDefault();
+    history.pushState(null, '', link.href);
+    selectDay(dayFromURL());
+    return;
+  }
   const button = event.target.closest('button[data-act]');
   if (!button) return;
-  const item = news.find(row => row.day === currentDay && String(row.id) === button.dataset.id);
+  const item = newsByKey.get(button.closest('[data-news-key]')?.dataset.newsKey);
   if (!item) return;
   if (button.dataset.act === 'copy') void copy(item);
   else if (button.dataset.act === 'share') void share(item);

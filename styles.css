@@ -49,6 +49,7 @@ button.primary{background:var(--accent);color:white;border-color:var(--accent)}
 .rank{font-size:11px;font-weight:800;letter-spacing:.02em;color:var(--sub)}
 .rank.S{color:var(--accent);border-bottom:2px solid var(--accent)}
 .rank.A{color:var(--gold)}
+.coverage-count{color:var(--accent);font-weight:750}
 .category-name{font-weight:650;color:var(--sub)}
 .date-meta{margin-left:auto;font-size:11px;overflow-wrap:anywhere}
 .news-title{font-size:23px;letter-spacing:-.035em;line-height:1.35;margin:10px 0 9px;font-weight:740;word-break:keep-all;overflow-wrap:anywhere}
@@ -57,6 +58,7 @@ button.primary{background:var(--accent);color:white;border-color:var(--accent)}
 .summary li::marker{color:#657288;font-size:.8em}
 .insight{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:start;gap:8px;padding:9px 12px;background:var(--soft);border-left:2px solid var(--accent);margin:11px 0 12px;font-size:13px;line-height:1.65}
 .insight strong{font-size:10px;font-weight:700;line-height:1.8;letter-spacing:.10em;color:var(--accent);padding-top:4px}
+.coverage-related{display:flex;gap:6px 12px;flex-wrap:wrap;margin:9px 0;font-size:12px;color:var(--sub);overflow-wrap:anywhere}
 .source-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:9px 0 12px;line-height:1.5}
 .source-link{font-size:13px;font-weight:750;overflow-wrap:anywhere}
 .source-link.missing{color:#8a5b32}
@@ -71,7 +73,7 @@ button.primary{background:var(--accent);color:white;border-color:var(--accent)}
 .mail-source dd{margin:0;color:var(--ink);overflow-wrap:anywhere}
 .compact .news{padding:12px 0}
 .compact .news-title{font-size:18px;margin:7px 0}
-.compact .summary,.compact .insight,.compact details{display:none}
+.compact .summary,.compact .insight,.compact .coverage-related,.compact details{display:none}
 .compact .actions{margin-top:8px}
 .empty{padding:40px 0;color:var(--sub)}
 .toast{position:fixed;display:none;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:6px;padding:12px 18px;z-index:100;max-width:90vw;font-size:13px}
