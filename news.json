@@ -1551,5 +1551,273 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
+  },
+  {
+    "id": 15,
+    "day": "2026-12-02",
+    "category": "산업",
+    "priority": "A",
+    "published": "",
+    "title": "구글 클라우드, AI 에이전트의 API·MCP 접근 약관 명시",
+    "summary": [
+      "구글 클라우드는 서비스별 약관의 GCP 액세스 도구 조항에서 AI 에이전트의 API와 MCP 서버 사용 규칙을 명시했어요.",
+      "해당 조항은 접근으로 얻은 구글 기술 정보를 30일 넘게 저장하거나 고객이 승인한 작업에 필요한 범위를 넘어 체계적으로 수집하는 행위를 제한해요.",
+      "약관은 고객 데이터를 구글 기술 정보의 정의에서 제외하고, 서드파티 도구의 행위나 누락에 대한 책임 조건을 별도로 명시해요."
+    ],
+    "insight": "",
+    "url": "https://cloud.google.com/terms/service-terms",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://cloud.google.com/terms/service-terms"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 16,
+    "day": "2026-12-02",
+    "category": "모델",
+    "priority": "B",
+    "published": "2026-11-09",
+    "title": "바이트댄스, 이미지 반복 편집을 강화한 Seedream 5.5 공개",
+    "summary": [
+      "바이트댄스 Seed 팀은 연속 이미지 편집과 투명 배경 출력을 지원하는 Seedream 5.5를 공개했어요.",
+      "제작팀은 같은 이미지를 최대 100회 연속 편집할 때 수정하지 않은 영역의 색과 디테일을 유지하도록 개선했다고 밝혔어요.",
+      "반투명 요소에 투명도 정보가 포함된 출력을 지원해 이미지 합성에 쓸 레이어를 만들 수 있어요."
+    ],
+    "insight": "",
+    "url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+      "https://seed.bytedance.com/en/seedream5_5"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 17,
+    "day": "2026-12-02",
+    "category": "AI 연구",
+    "priority": "A",
+    "published": "",
+    "title": "넷플릭스, 저화질 영상을 HDR로 복원하는 GlowNet 소개",
+    "summary": [
+      "넷플릭스 기술팀이 압축된 SDR 이미지와 영상을 후반 작업에 쓸 수 있는 HDR 표현으로 바꾸는 GlowNet을 소개했어요.",
+      "이 모델은 한 작업 흐름에서 압축 흔적을 줄이고, 비트 깊이를 8비트에서 16비트로 늘리며, 최대 4K로 확대해요.",
+      "장면 기준 색 표현으로 출력해 색 보정과 합성에 필요한 작업 여유를 확보하도록 설계했어요."
+    ],
+    "insight": "",
+    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 18,
+    "day": "2026-12-02",
+    "category": "평가",
+    "priority": "A",
+    "published": "",
+    "title": "허깅페이스, 실행 환경별로 학습한 Qwen 27B 어댑터 공개",
+    "summary": [
+      "허깅페이스는 같은 Qwen3.8-27B에 에이전트 실행 환경별로 학습시킨 어댑터를 공개했어요.",
+      "기본 모델의 가중치를 유지하고 Pi, OpenCode, Hermes에서 각각 강화학습한 뒤 코딩 과제의 성공률과 도구 호출을 비교했어요.",
+      "성능 개선 폭은 실행 환경과 평가 과제에 따라 달라, 배포하려는 환경에서 다시 측정해야 해요."
+    ],
+    "insight": "",
+    "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/blog/harness-adapters-at-scale"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 19,
+    "day": "2026-12-02",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "",
+    "title": "캐글, 게임 32종을 실시간으로 플레이하는 범용 에이전트 대회 개최",
+    "summary": [
+      "캐글에서 처음 보는 브라우저 게임에 적응하는 범용 에이전트 경진대회가 열렸어요.",
+      "참가자는 단일 GPU에서 오프라인으로 게임 32종을 플레이하는 노트북 하나를 제출하고, 사전 연습용 게임은 4개를 받아요.",
+      "게임은 에이전트가 생각하는 동안에도 진행되고 메모리는 게임 사이에 유지돼, 빠른 조작과 새 환경에 적응하는 능력을 함께 평가해요."
+    ],
+    "insight": "",
+    "url": "https://generalistgaming.org/competition/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://generalistgaming.org/competition/",
+      "https://generalistgaming.org/",
+      "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/timeline"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 20,
+    "day": "2026-12-02",
+    "category": "개발도구",
+    "priority": "B",
+    "published": "",
+    "title": "Dictantor, 기기에서 음성을 받아쓰고 검색하는 음성 노트 제공",
+    "summary": [
+      "Dictantor는 iPhone, Apple Watch, Mac에서 음성 메모를 녹음하고 확인할 수 있는 앱이에요.",
+      "제작사는 기기에서 녹음의 음성을 텍스트로 바꾸고 내용을 검색하며, 전사 과정에서 오디오를 클라우드로 보내지 않는다고 안내해요.",
+      "지원하는 녹음과 전사 결과를 iPhone과 Mac에서 함께 쓰려면 개인 iCloud 계정의 동기화 기능을 사용할 수 있어요."
+    ],
+    "insight": "",
+    "url": "https://www.dictantor.app/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.dictantor.app/",
+      "https://www.dictantor.app/support"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 21,
+    "day": "2026-12-02",
+    "category": "MCP",
+    "priority": "A",
+    "published": "2026-11-24",
+    "title": "구글 워크스페이스, 에이전트 접근용 MCP 서버와 CLI 정식 제공",
+    "summary": [
+      "구글은 AI 에이전트가 워크스페이스 서비스에 연결할 수 있는 관리형 MCP 서버와 CLI를 정식 제공한다고 발표했어요.",
+      "관리자는 외부 AI 도구 접근과 사람의 확인이 필요한 작업을 설정하고 에이전트 감사 로그를 볼 수 있어요.",
+      "에이전트가 워크스페이스에 접근하는 경우 2027년 2월 1일부터 MCP 또는 CLI 사용 요건이 기술적으로 적용돼요."
+    ],
+    "insight": "",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 22,
+    "day": "2026-12-02",
+    "category": "모델",
+    "priority": "A",
+    "published": "2026-11-30",
+    "title": "Ai2, 학습 과정까지 공개한 소형 언어 모델 Olmicro 5종 출시",
+    "summary": [
+      "Ai2는 같은 학습 방식으로 만든 소형 기본 언어 모델 Olmicro 다섯 종을 공개했어요.",
+      "모델 크기는 2억 7,500만에서 27억 매개변수까지이며, 다섯 모델 모두 최대 64K 토큰의 문맥을 지원해요.",
+      "중간 체크포인트, 학습 데이터와 코드까지 공개해 모델 크기와 학습 단계에 따른 변화를 비교할 수 있어요."
+    ],
+    "insight": "",
+    "url": "https://allenai.org/blog/olmicro",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://allenai.org/blog/olmicro"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 23,
+    "day": "2026-12-02",
+    "category": "모델",
+    "priority": "A",
+    "published": "",
+    "title": "IBM, 문서 구조를 보존하는 Granite Docling V2 공개",
+    "summary": [
+      "IBM은 페이지 이미지에서 문서의 구조와 읽기 순서를 복원하는 Granite Docling V2 모델을 공개했어요.",
+      "2B와 500M 두 모델은 표·수식·그림의 유형과 위치를 DocLang으로 기록하며 Apache 2.0으로 공개됐어요.",
+      "Docling에서 출력을 Markdown, HTML 또는 JSON으로 변환할 수 있고, 더 빠른 Flash 버전은 IBM watsonx 계열 제품에서 제공돼요."
+    ],
+    "insight": "",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 24,
+    "day": "2026-12-02",
+    "category": "모델 서빙",
+    "priority": "B",
+    "published": "2026-11-24",
+    "title": "PrismML, 로컬 코딩 에이전트용 Ternary Bonsai 2.5 27B 공개",
+    "summary": [
+      "PrismML은 도구를 여러 차례 호출하는 코딩 작업을 개선한 Ternary Bonsai 2.5 27B를 공개했어요.",
+      "Qwen 3.8 27B 기반 모델의 가중치를 세 값으로 압축했으며, 개발사는 모델 크기를 약 5.9GB로 안내해요.",
+      "개발사는 NVIDIA·Intel GPU에서 llama.cpp, 애플 기기에서 MLX를 지원하며 Apache 2.0으로 배포해요."
+    ],
+    "insight": "",
+    "url": "https://prismml.com/news/prismml-launches-ternary-bonsai-2-5-27b",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://prismml.com/news/prismml-launches-ternary-bonsai-2-5-27b"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 25,
+    "day": "2026-12-02",
+    "category": "평가",
+    "priority": "B",
+    "published": "2026-11-28",
+    "title": "예비 실험에서 Claude Code에 작업 목적을 설명하는 방식이 실행량에 영향",
+    "summary": [
+      "연구자는 같은 코딩 과제에 결과물의 용도와 사람의 검토 여부를 다르게 설명해 Claude Code의 행동을 비교했어요.",
+      "GPU 커널 최적화와 nanoGPT 수정 실험 모두 일부 설명에서 작업 단계가 늘었고, 커널 실험에서는 실행 시간도 늘었어요.",
+      "코드 품질 차이의 크기는 반복 실험마다 달라, 연구자는 품질보다 실행 비용 쪽에서 더 일관된 결과를 보고했어요."
+    ],
+    "insight": "",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 26,
+    "day": "2026-12-02",
+    "category": "모델",
+    "priority": "B",
+    "published": "2026-11-30",
+    "title": "텐센트, 3D 제작용 모델 Hy3D 3.6 발표",
+    "summary": [
+      "텐센트는 정교한 입체 형상과 질감 생성을 개선한 제작용 모델 Hy3D 3.6을 발표했어요.",
+      "모델은 면이 많은 3D 메시와 물리 기반 렌더링용 텍스처를 만들어 게임, 영상, 3D 인쇄 작업에 쓸 수 있어요.",
+      "텐센트 클라우드 TokenHub에서 API를 제공하며 텐센트의 디자인·게임·영상 제작 도구에도 모델을 연결했어요."
+    ],
+    "insight": "",
+    "url": "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
   }
 ]
