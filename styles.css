@@ -65,9 +65,10 @@ button.primary{background:var(--accent);color:white;border-color:var(--accent)}
 .actions button{font-size:12px;min-height:33px;padding:5px 10px}
 .actions .copy{border-color:#cdddfb;color:var(--accent);font-weight:750}
 .actions .on{background:var(--soft);color:var(--accent);border-color:#cdddfb}
-.news details{margin-top:10px;font-size:12px;color:var(--sub)}
-.news details summary{cursor:pointer;display:list-item}
-.news details p{margin:5px 0;overflow-wrap:anywhere}
+.mail-sources{margin-top:10px;font-size:12px;color:var(--sub);line-height:1.5}
+.mail-sources summary{cursor:pointer;display:list-item;font-weight:650}
+.mail-source{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 12px;margin:8px 0 0;padding-top:8px;border-top:1px solid var(--line)}
+.mail-source dd{margin:0;color:var(--ink);overflow-wrap:anywhere}
 .compact .news{padding:12px 0}
 .compact .news-title{font-size:18px;margin:7px 0}
 .compact .summary,.compact .insight,.compact details{display:none}

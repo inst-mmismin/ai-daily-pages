@@ -189,7 +189,13 @@ function article(item) {
         <button data-act="saved" data-id="${item.id}" class="${saved ? 'on' : ''}" aria-pressed="${saved}">${saved ? '★ 저장됨' : '☆ 저장'}</button>
         <button data-act="read" data-id="${item.id}" class="${read ? 'on' : ''}" aria-pressed="${read}">${read ? '✓ 읽음' : '읽음 표시'}</button>
       </div>
-      ${sources.length ? `<details><summary>출처 및 수신 정보</summary>${sources.map(source => `<p>${escapeHTML(source.subject)}<br>수신 ${escapeHTML(source.received)} KST</p>`).join('')}</details>` : ''}
+      ${sources.length ? `<details class="mail-sources">
+        <summary>원본 메일 정보 (${sources.length}통)</summary>
+        ${sources.map(source => `<dl class="mail-source">
+          <dt>메일 제목</dt><dd>${escapeHTML(source.subject)}</dd>
+          <dt>수신 시각</dt><dd>${escapeHTML(source.received)} KST</dd>
+        </dl>`).join('')}
+      </details>` : ''}
     </article>`;
 }
 
