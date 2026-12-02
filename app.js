@@ -156,7 +156,9 @@ function matchesSearch(item, query) {
 function compareItems(left, right) {
   const order = $('sort').value;
   let difference = 0;
-  if (order === 'priority') difference = rank[left.priority] - rank[right.priority];
+  if (order === 'priority') {
+    difference = rank[left.priority] - rank[right.priority] || (right.coverageCount ?? 0) - (left.coverageCount ?? 0);
+  }
   if (order === 'published') difference = publicationDate(right).localeCompare(publicationDate(left));
   if (order === 'received') difference = receivedAt(right).localeCompare(receivedAt(left));
   if (order === 'source') difference = Number(sourcesFor(right).direct) - Number(sourcesFor(left).direct);
