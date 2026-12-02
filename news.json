@@ -103,7 +103,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 2,
@@ -167,7 +167,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": false,
-    "coverageCount": 4
+    "coverageCount": 6
   },
   {
     "id": 5,
@@ -189,7 +189,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 6,
@@ -359,7 +359,8 @@
       "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 14,
@@ -403,7 +404,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 16,
