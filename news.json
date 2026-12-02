@@ -92,9 +92,10 @@
     "title": "앤트로픽의 양자내성암호 연구, 독립 검토에서도 전환 지속 권고",
     "summary": [
       "앤트로픽 연구는 양자내성암호의 일부 이론적 전제에 새 질문을 던졌어요.",
-      "독립 검토진은 현행 표준에 대한 실용적 위협은 확인되지 않았다며 양자내성암호 전환을 계속 권고했어요."
+      "독립 검토진은 현행 표준에 대한 실용적 위협은 확인되지 않았다며 양자내성암호 전환을 계속 권고했어요.",
+      "검토진은 적용 환경이 감당할 수 있는 가장 높은 보안 수준을 선택하고, 필요할 때 암호 방식을 빠르게 교체할 수 있도록 설계하라고 권고했어요."
     ],
-    "insight": "",
+    "insight": "서비스별 암호 알고리즘과 라이브러리를 목록으로 관리하면 표준이 바뀔 때 교체할 대상을 빠르게 찾을 수 있어요.",
     "url": "https://cirg.org/statements/1/",
     "verified": true,
     "linkStatus": "found",
@@ -156,9 +157,10 @@
     "title": "앤트로픽, 차세대 모델 학습을 최소 6주 연기",
     "summary": [
       "기존 일정을 11월에서 1월로 미뤄 모델 가중치 보안과 정렬을 강화하기로 했어요.",
-      "새 최첨단 모델을 학습한 뒤 그 모델을 다음 모델의 성능 연구에 쓰기까지 14일을 기다리는 실험도 도입한다고 밝혔어요."
+      "새 최첨단 모델을 학습한 뒤 그 모델을 다음 모델의 성능 연구에 쓰기까지 14일을 기다리는 실험도 도입한다고 밝혔어요.",
+      "앤트로픽은 1월까지 안전·보안 개선이 목표에 미치지 못하면 학습 연기를 더 이어갈 수 있다고 밝혔어요."
     ],
-    "insight": "",
+    "insight": "모델 학습이나 배포 전에 통과해야 할 안전 기준과 보류 조건을 기록해 두면, 일정이 촉박할 때도 같은 기준으로 판단할 수 있어요.",
     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
     "verified": true,
     "linkStatus": "found",
@@ -178,9 +180,10 @@
     "title": "오픈AI, 초지능 개발에 업계 공동 기준 제안",
     "summary": [
       "오픈AI는 AI가 인간의 능력을 얼마나 넘어설 수 있는지 단계별 한도를 두자고 제안했어요.",
-      "다음 단계로 가려면 충분한 안전장치를 입증하고, 초기 단계에서는 모델의 행동을 감시할 수 있는지를 보자고 했어요."
+      "다음 단계로 가려면 충분한 안전장치를 입증하고, 초기 단계에서는 모델의 행동을 감시할 수 있는지를 보자고 했어요.",
+      "모델이 다음 단어를 얼마나 잘 예측하는지 보여 주는 퍼플렉서티를 다른 평가 지표와 함께 쓰자고 제안했어요."
     ],
-    "insight": "",
+    "insight": "더 강력한 모델을 도입할 때는 성능 점수와 함께 어떤 행동을 기록하고 사람이 검토할 수 있는지도 점검해 보세요.",
     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
     "verified": true,
     "linkStatus": "found",
@@ -350,9 +353,10 @@
     "title": "AWS, 문서·표·슬라이드에 협업 AI 에이전트 도입",
     "summary": [
       "AWS는 에이전트가 댓글과 변경 이력을 남기며 공동 편집할 수 있는 Quick Docs·Sheets·Slides를 발표했어요.",
-      "Quick Docs는 12월, Quick Sheets와 Slides는 2027년 1월에 프리뷰를 시작할 예정이에요."
+      "Quick Docs는 12월, Quick Sheets와 Slides는 2027년 1월에 프리뷰를 시작할 예정이에요.",
+      "Quick에 연결된 업무 앱이나 데이터베이스의 값이 바뀌면, 에이전트는 출처 링크가 붙은 수정안을 제시할 수 있어요."
     ],
-    "insight": "",
+    "insight": "매출 전망표처럼 여러 원천을 합치는 업무에 시험 도입한다면 담당자가 값의 출처를 열어 보고 변경안을 승인하는 흐름부터 검증해 보세요.",
     "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
     "verified": true,
     "linkStatus": "found",
@@ -372,9 +376,10 @@
     "title": "애플, Siri AI 답변에 언론사 기사 제공",
     "summary": [
       "애플이 AP·BBC·CNN 등 언론사와 제휴해 Siri AI가 뉴스 질문에 답할 때 해당 보도를 활용하도록 했어요.",
-      "Siri AI는 베타이며, 지원 기기·언어·운영체제가 필요하고 지역에 따라 기능이 달라요."
+      "Siri AI는 베타이며, 지원 기기·언어·운영체제가 필요하고 지역에 따라 기능이 달라요.",
+      "Siri AI 답변에는 참고한 보도의 링크가 표시돼 해당 언론사에서 원문을 읽을 수 있어요."
     ],
-    "insight": "",
+    "insight": "뉴스 답변을 평가할 때는 출처 링크를 열어 보고, 연결된 기사 본문이 답변의 핵심 주장을 뒷받침하는지 확인해 보세요.",
     "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
     "verified": true,
     "linkStatus": "found",
@@ -394,9 +399,10 @@
     "title": "커서 데스크톱 앱, Grok Build로 이름 변경",
     "summary": [
       "Grok은 Cursor의 데스크톱 앱과 SpaceXSI의 코딩 도구를 Grok Build 브랜드로 통합한다고 발표했어요.",
-      "에이전트 전용 창을 오픈 베타로 먼저 제공하고 이후 이용 범위를 넓힐 예정이에요."
+      "에이전트 전용 창을 오픈 베타로 먼저 제공하고 이후 이용 범위를 넓힐 예정이에요.",
+      "12월 7일부터 Slack과 GitHub 등에서 에이전트를 부를 때 쓰는 이름이 @Cursor에서 @Build로 바뀌어요."
     ],
-    "insight": "",
+    "insight": "기존 이슈 템플릿과 알림 규칙에 @Cursor가 들어 있다면 점검해 보세요. 회사 발표에 따르면 명령줄이나 API에서 agent를 호출하는 자동화는 그대로 작동해요.",
     "url": "https://grok.com/news/cursor-is-now-grok-build",
     "verified": true,
     "linkStatus": "found",
