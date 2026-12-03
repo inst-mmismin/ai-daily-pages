@@ -104,7 +104,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 3
+    "coverageCount": 4
   },
   {
     "id": 2,
@@ -439,14 +439,15 @@
     "id": 17,
     "day": "2026-12-01",
     "category": "정책",
-    "priority": "A",
+    "priority": "S",
     "published": "",
     "title": "미 상원, 젠슨 황이 출석하는 AI 칩 수출통제 청문회 예고",
     "summary": [
       "미 상원 은행위원회는 미국 현지 12월 3일 AI 칩 수출통제 감독 청문회에 엔비디아 CEO 젠슨 황이 출석할 예정이라고 안내했어요.",
-      "일정에 공개 중계가 안내돼 있으며 이번에 확인한 것은 상원 청문회의 사전 일정이에요."
+      "일정에 공개 중계가 안내돼 있으며 이번에 확인한 것은 상원 청문회의 사전 일정이에요.",
+      "상원 은행위원회는 청문회 주제를 미국의 AI 우위 보호와 수출통제 감독으로 명시했어요."
     ],
-    "insight": "",
+    "insight": "정책 동향을 볼 때는 의회 청문회 자료와 실제로 바뀐 수출 기준을 각각 확인하세요.",
     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
     "verified": true,
     "linkStatus": "found",
@@ -454,7 +455,8 @@
       "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": false
+    "publicationVerified": false,
+    "coverageCount": 2
   },
   {
     "id": 18,
@@ -2435,7 +2437,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 6
+    "coverageCount": 7
   },
   {
     "id": 8,
@@ -2706,7 +2708,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 3
+    "coverageCount": 4
   },
   {
     "id": 20,
@@ -2823,7 +2825,7 @@
     "id": 25,
     "day": "2026-12-03",
     "category": "도구",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-01",
     "title": "Google, Search Console에 생성형 AI 기능의 클릭수와 클릭률 추가",
     "summary": [
@@ -2839,7 +2841,8 @@
       "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 26,
@@ -2862,5 +2865,917 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2026-12-04",
+    "category": "튜토리얼",
+    "priority": "B",
+    "published": "",
+    "title": "Twilio 음성 에이전트에 주문 조회와 예약 도구를 연결하는 예제",
+    "summary": [
+      "개발자는 Twilio ConversationRelay에서 음성 에이전트가 외부 기능을 부를 수 있도록 하는 파이썬 예제를 공개했어요.",
+      "FastAPI 예제는 주문 상태 조회와 예약 요청을 처리한 뒤 결과를 대화 모델에 다시 전달해요.",
+      "예제 코드가 공개되어 있으며 전화 연결에는 Twilio 계정과 번호 등의 설정이 필요해요."
+    ],
+    "insight": "전화 문의에 적용한다면 주문 조회와 예약 변경을 다른 도구로 분리해 필요한 권한과 사용자 확인 단계를 각각 점검해 보세요.",
+    "url": "https://www.mostafawrites.com/blogs/voice-agent-tool-calling-twilio-conversationrelay-python",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.mostafawrites.com/blogs/voice-agent-tool-calling-twilio-conversationrelay-python"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 2,
+    "day": "2026-12-04",
+    "category": "평가",
+    "priority": "A",
+    "published": "2026-09-04",
+    "title": "넷플릭스, 추천 설명을 평가하는 LLM의 운영 과정 공개",
+    "summary": [
+      "넷플릭스는 사람이 정의하고 평가한 추천 설명 기준에 맞춰 자동 평가 모델을 조정했어요.",
+      "생성된 설명이 기준에서 벗어나면 평가 모델이 이유를 남기고, 생성 모델이 그 이유로 제한된 횟수만 다시 작성해요.",
+      "시험 기간에는 모델이 통과시키거나 보류한 설명을 사람이 매주 표본 점검했고, 별도 앱 실험에서 이용자에게 실제로 유용한지도 확인했어요."
+    ],
+    "insight": "자체 평가기를 운영한다면 기준에 맞춘 비율과 고객 행동에서의 효과를 각각 측정하고, 시간에 따른 평가기의 편차를 살펴보세요.",
+    "url": "https://netflixtechblog.com/the-lifecycle-of-llm-as-a-judge-building-aligning-and-monitoring-at-scale-c95bd8283508",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://netflixtechblog.com/the-lifecycle-of-llm-as-a-judge-building-aligning-and-monitoring-at-scale-c95bd8283508"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 3,
+    "day": "2026-12-04",
+    "category": "연구",
+    "priority": "A",
+    "published": "",
+    "title": "PubMed 문헌 메타데이터만으로 9억 개 이상 연결을 만든 지식 그래프 실험",
+    "summary": [
+      "개발자는 PubMed의 논문 인용과 주제 분류 메타데이터를 사용해 LLM 호출 없이 9억 개 넘는 연결로 지식 그래프를 만들었어요.",
+      "PubMedQA 검증에 구분한 600개 문제에서 정확도 83.2%를 기록했으며, 설정을 정하는 400개 문제는 따로 사용했어요.",
+      "입증할 수 있는 출처 경로를 근거로 답하고, 근거가 없는 답은 생성하지 않는 구조와 재현 코드를 공개했어요."
+    ],
+    "insight": "자체 문헌 검색에 적용하려면 인용과 분류 데이터가 충분한지 먼저 확인하고, 설정에 사용하지 않은 질문으로 답변 정확도와 거절 비율을 함께 비교해 보세요.",
+    "url": "https://github.com/FareedKhan-dev/agentic-knowledge-graph",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/FareedKhan-dev/agentic-knowledge-graph"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 4,
+    "day": "2026-12-04",
+    "category": "모델",
+    "priority": "A",
+    "published": "2026-11-30",
+    "title": "로보플로, 픽셀별 클래스를 구분하는 RF-DETR 모델 공개",
+    "summary": [
+      "로보플로가 이미지의 각 픽셀을 범주별로 분류하는 RF-DETR 모델을 내놓았어요.",
+      "기본 모델은 크기 여섯 가지로 제공되며 ADE20K에서 학습한 150개 클래스를 포함해요.",
+      "자체 데이터로 미세조정하거나 신경망 구조 탐색으로 정확도와 처리시간의 균형을 찾을 수 있어요."
+    ],
+    "insight": "결함의 면적을 재려면 사각형 검출과 픽셀 분할을 같은 현장 이미지로 비교하고, 배포 장비에서 처리시간을 따로 측정해 보세요.",
+    "url": "https://roboflow.com/blog/semantic-segmentation-with-rf-detr",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://roboflow.com/blog/semantic-segmentation-with-rf-detr"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 5,
+    "day": "2026-12-04",
+    "category": "평가",
+    "priority": "A",
+    "published": "",
+    "title": "로보플로, 작은 물체와 밀집 장면을 포함한 객체 검출 평가 공개",
+    "summary": [
+      "로보플로가 범용 시각언어 모델을 비교하는 객체 검출 평가 RF-ODv2를 공개했어요.",
+      "같은 표본에 클래스 설명을 제공해 모델을 평가하고 사례 유형별 위치 검출 점수를 같은 비중으로 평균해요.",
+      "순위표는 추론 강도별로 정밀도, 재현율, 표본당 비용과 속도를 제공해요."
+    ],
+    "insight": "운영 모델을 고를 때는 평균 순위에 더해 작은 물체나 밀집 장면처럼 실제로 어려운 입력의 누락 비율을 따로 보세요.",
+    "url": "https://playground.roboflow.com/evals/object-detection",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://playground.roboflow.com/evals/object-detection"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 6,
+    "day": "2026-12-04",
+    "category": "도구",
+    "priority": "B",
+    "published": "2026-11-25",
+    "title": "로보플로, 이미지 판단 결과로 업무를 분기하는 기능 소개",
+    "summary": [
+      "로보플로는 이미지마다 한 가지 객관식 질문을 던져 선택지에 따라 업무 경로를 나누는 기능을 소개했어요.",
+      "이 기능은 사진과 보조 정보를 시각언어 모델에 전달하고, 가장 높은 응답 점수가 설정 기준을 넘으면 해당 경로를 실행해요.",
+      "도로 보수 예제에서는 사진에 보이지 않는 기온을 별도 입력으로 넘기고, 판단이 불확실하면 기본 검토 경로로 보내요."
+    ],
+    "insight": "분류 결과가 실제 조치로 이어진다면 잘못 분기했을 때의 비용을 먼저 정하고 사람이 재검토할 기준을 그에 맞추세요.",
+    "url": "https://roboflow.com/blog/how-to-route-images-with-the-openai-decisions-api",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://roboflow.com/blog/how-to-route-images-with-the-openai-decisions-api"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 7,
+    "day": "2026-12-04",
+    "category": "튜토리얼",
+    "priority": "B",
+    "published": "2026-11-30",
+    "title": "로보플로, 생산라인의 현장 불량 검사와 모델 재학습 예제 공개",
+    "summary": [
+      "로보플로가 금속 표면의 흠집과 균열을 찾는 비전 검사 예제를 공개했어요.",
+      "이미지 라벨링과 데이터 버전 관리부터 모델 학습, 현장 판정, 결과 저장과 재학습까지 순서대로 설명해요.",
+      "현장 장비에 모델을 미리 내려받으면 부품이 지나가기 전에 결과를 내고 네트워크가 끊겨도 판정할 수 있어요."
+    ],
+    "insight": "현장에서 네트워크를 끊고 판정 지연과 결과 누락을 함께 재며, 오판 사례가 재학습 데이터에 들어가는지 확인하세요.",
+    "url": "https://roboflow.com/blog/mlops-pipeline-for-visual-quality-inspection",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://roboflow.com/blog/mlops-pipeline-for-visual-quality-inspection"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 8,
+    "day": "2026-12-04",
+    "category": "응용",
+    "priority": "B",
+    "published": "",
+    "title": "RF-DETR로 종이 풀이를 찾고 벽에 힌트를 띄우는 학습 도구",
+    "summary": [
+      "개발자가 웹캠으로 종이에 적은 수학 풀이를 확인하는 시제품을 공개했어요.",
+      "RF-DETR가 문제, 표시한 답과 손글씨 영역을 찾고, 잘라낸 이미지는 시각언어 모델이 채점해요.",
+      "틀린 문제에는 정답 대신 힌트를 벽에 투사하도록 구현했어요."
+    ],
+    "insight": "비슷한 시제품을 시험한다면 손글씨 영역을 못 찾은 경우와 영역은 맞지만 채점이 틀린 경우를 나눠 기록해 보세요.",
+    "url": "https://www.reddit.com/r/computervision/comments/1y5mh5s/built_an_ai_tutor_that_grades_my_work_on_paper/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.reddit.com/r/computervision/comments/1y5mh5s/built_an_ai_tutor_that_grades_my_work_on_paper/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 9,
+    "day": "2026-12-04",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-11-23",
+    "title": "SAM 3로 라벨을 만들고 작은 현장 검출기에 학습시키는 연구",
+    "summary": [
+      "연구팀은 소량의 정답 라벨로 SAM 3를 조정해 나머지 이미지에 자동 라벨을 붙이고 작은 YOLOv11 검출기를 학습했어요.",
+      "교사 모델이 확신하는 정도에 따라 자동 라벨을 학습에 다르게 반영했고, 여섯 종류의 과제에서 시험했어요.",
+      "Jetson AGX Orin에서 검출기는 초당 188장으로 측정됐지만, 일부 과제에서는 개선이 작거나 성능이 떨어졌어요."
+    ],
+    "insight": "자동 라벨을 쓰려면 분야마다 사람이 확인한 검증 세트로 개선 여부를 살피고 실제 장비에서 처리 속도를 재 보세요.",
+    "url": "https://arxiv.org/abs/2611.31604",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2611.31604"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 10,
+    "day": "2026-12-04",
+    "category": "평가",
+    "priority": "A",
+    "published": "2026-11-22",
+    "title": "MarrBench, 멀티모달 에이전트의 픽셀 단위 시각 이해 평가",
+    "summary": [
+      "연구팀이 윤곽, 부분 분리, 움직임 등 전통적인 컴퓨터 비전 과제 54개를 평가하는 MarrBench를 제안했어요.",
+      "에이전트가 이미지를 보고 결과 지도를 그리는 프로그램을 작성하면 채점은 그 프로그램의 출력과 숨겨진 정답을 비교해요.",
+      "평가 모델 모두 대략적인 인식에서는 정확한 픽셀 경계를 표현할 때보다 높은 점수를 얻었어요."
+    ],
+    "insight": "시각 모델을 문서 레이아웃이나 결함 경계에 쓴다면 문답 정확도와 픽셀 단위 정확도를 독립적으로 측정하세요.",
+    "url": "https://arxiv.org/abs/2611.38006",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2611.38006"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 11,
+    "day": "2026-12-04",
+    "category": "도구",
+    "priority": "B",
+    "published": "2026-05-12",
+    "title": "로보플로, 코딩 에이전트에서 비전 작업을 연결하는 MCP 서버 안내",
+    "summary": [
+      "로보플로가 코딩 에이전트에서 컴퓨터 비전 서비스를 활용하는 MCP 서버를 안내했어요.",
+      "지원 클라이언트에 연결하면 에이전트가 이미지 분석과 모델·데이터 작업에 필요한 로보플로 기능을 이용할 수 있어요.",
+      "공개 안내문은 이미지에서 특정 물체를 찾는 앱과 같이 반복적인 비전 작업을 구성하는 예를 들어요."
+    ],
+    "insight": "팀에서 연결한다면 데모 이미지로 먼저 검증하고 에이전트가 읽거나 바꿀 수 있는 프로젝트를 구분해 권한을 주세요.",
+    "url": "https://roboflow.com/blog/computer-vision-mcp-server",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://roboflow.com/blog/computer-vision-mcp-server"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 12,
+    "day": "2026-12-04",
+    "category": "보안",
+    "priority": "S",
+    "published": "2026-12-02",
+    "title": "기술 기업 8곳, 양자내성 암호 전환에 공동 대응",
+    "summary": [
+      "아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, OpenAI, 오라클이 양자내성 암호 전환 관련 공동 성명을 발표했습니다.",
+      "기업들은 관련 기술의 진전에 맞춰 양자내성 암호로 전환하는 작업을 앞당기는 데 협력하겠다고 밝혔습니다.",
+      "공개 성명은 전환 방향을 밝히며 기업별 제품 적용 일정은 별도로 확인해야 합니다."
+    ],
+    "insight": "여러 업체에 걸친 시스템은 각 서비스가 지원하는 알고리즘과 호환 환경을 미리 목록화해 전환 시점을 조율할 수 있습니다.",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 13,
+    "day": "2026-12-04",
+    "category": "에이전트",
+    "priority": "S",
+    "published": "2026-12-02",
+    "title": "오픈AI, ChatGPT Plus에 개인 비서 Dots 제공 확대",
+    "summary": [
+      "오픈AI가 ChatGPT Plus 이용자에게 개인 비서 기능인 Dots를 확대한다고 발표했어요.",
+      "지원 지역의 18세 이상 이용자가 대상이며, 연결을 승인한 앱으로 작업을 맡길 수 있어요.",
+      "활동 화면에서 진행 중인 작업과 최근 결과를 확인할 수 있어요."
+    ],
+    "insight": "예약을 맡기기 전에 어떤 작업이 서비스에서 실행되는지와 외부 앱에서 사용자 확인이 필요한 단계를 실제 계정으로 확인해 보세요.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 4
+  },
+  {
+    "id": 14,
+    "day": "2026-12-04",
+    "category": "튜토리얼",
+    "priority": "B",
+    "published": "",
+    "title": "Wiz, 클라우드 보안 위험의 대응 순서를 연결 관계로 정하는 방법",
+    "summary": [
+      "Wiz는 클라우드 자산, 접근 권한과 취약점 정보를 그래프로 연결해 보안 위험을 정리하는 방법을 소개했어요.",
+      "같은 취약점이라도 외부 노출 여부와 연결된 중요 자산에 따라 대응 순서가 달라질 수 있어요.",
+      "중요한 관계를 중심으로 수정 작업을 배정하고 적용 뒤에는 위험이 실제로 줄었는지 다시 점검할 수 있어요."
+    ],
+    "insight": "클라우드와 AI 서비스를 함께 운영한다면 알림 건수와 별개로 민감한 데이터가 노출되는 경로를 집계하고 수정 전후 차이를 확인해 보세요.",
+    "url": "https://www.wiz.io/academy/detection-and-response/attack-path-analysis",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.wiz.io/academy/detection-and-response/attack-path-analysis"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 15,
+    "day": "2026-12-04",
+    "category": "도구",
+    "priority": "B",
+    "published": "",
+    "title": "제로클릭, AI 에이전트가 서비스를 찾아 구매할 수 있는 상점 소개",
+    "summary": [
+      "제로클릭은 에이전트가 읽을 수 있는 상품 목록과 구매 기능을 갖춘 상점을 소개했어요.",
+      "판매자는 기존 API나 디지털 서비스를 상점과 연결하고 호출당 과금 또는 구독 등 가격 조건을 정할 수 있어요.",
+      "플랫폼은 에이전트별 거래 기록과 판매자가 설정한 결제 조건을 확인하는 기능을 제공해요."
+    ],
+    "insight": "에이전트용 상품을 내놓을 때는 검색과 주문 단계에 같은 가격과 제공 범위가 표시되는지, 실패한 거래가 따로 집계되는지 살펴보세요.",
+    "url": "https://zeroclick.ai/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://zeroclick.ai/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 16,
+    "day": "2026-12-04",
+    "category": "도구",
+    "priority": "B",
+    "published": "2026-12-02",
+    "title": "Wellows 2.0, 생성형 검색 답변에 인용된 페이지를 추적",
+    "summary": [
+      "Wellows가 생성형 검색에 브랜드가 어떻게 등장하는지 추적하는 도구 2.0을 내놓았어요.",
+      "같은 구매 질문을 ChatGPT와 Gemini, 구글의 AI 검색에 보내 답변에 인용된 출처와 경쟁사 대비 인용 비중을 모아요.",
+      "페이지나 제휴 후보를 제안하지만 특정 질문에서 확인한 인용은 시점과 질문 집합에 따라 바뀔 수 있어요."
+    ],
+    "insight": "고정 질문을 여러 날 반복해서 관찰하고, 일회성 인용과 꾸준히 유입을 만든 페이지를 구분해서 보세요.",
+    "url": "https://wellows.com/blog/wellows-2-0-launch/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://wellows.com/blog/wellows-2-0-launch/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 17,
+    "day": "2026-12-04",
+    "category": "제품",
+    "priority": "S",
+    "published": "2026-12-02",
+    "title": "메타, AI 표시 없는 사실적 생성물을 인스타그램·페이스북 추천에서 제외",
+    "summary": [
+      "메타가 AI 표시를 하지 않은 사실적인 AI 생성 게시물의 인스타그램·페이스북 추천을 제한한다고 발표했어요.",
+      "이런 게시물을 올린 계정도 일부 경우 추천 노출 대상에서 제외될 수 있어요.",
+      "메타는 게시물에 직접 표시했는지, 업계 표준 신호로 AI 생성이 탐지됐는지 구분해 알릴 예정이에요."
+    ],
+    "insight": "콘텐츠를 발행하기 전에 실사처럼 보이는 AI 제작 요소가 있는지 확인하고, 표시 여부를 게시 체크리스트에 넣어 두세요.",
+    "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 3
+  },
+  {
+    "id": 18,
+    "day": "2026-12-04",
+    "category": "인프라",
+    "priority": "A",
+    "published": "2026-11-25",
+    "title": "미국 FCC, 스페이스X의 궤도 데이터센터 위성 허가",
+    "summary": [
+      "미국 연방통신위원회가 스페이스X의 궤도 데이터센터용 위성 시스템 운영을 조건부로 허가했습니다.",
+      "문서에서 허가한 무선통신 범위는 최대 100만 기 위성의 비상·예비 원격 측정과 추적 및 제어입니다.",
+      "허가 문서에는 위성 운영과 다른 시스템과의 간섭을 관리하기 위한 조건이 포함돼 있습니다."
+    ],
+    "insight": "궤도 연산의 사업성을 평가하려면 발사와 위성 교체 비용, 지상과의 통신 용량, 열 관리 비용을 함께 살펴볼 필요가 있습니다.",
+    "url": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 19,
+    "day": "2026-12-04",
+    "category": "정책",
+    "priority": "S",
+    "published": "2026-12-02",
+    "title": "버니 샌더스, 미국 상원 연설에서 고도 AI 개발 중단 촉구",
+    "summary": [
+      "버니 샌더스 상원의원이 상원 연설에서 고도 AI의 위험을 국가적 비상사태로 다뤄야 한다고 주장했습니다.",
+      "의회에 고도 AI 개발을 일시 중단하고 초지능 개발을 금지하는 법의 통과를 촉구했습니다.",
+      "연설은 의회에 입법을 요구하는 입장 발표로, 정책이 시행됐는지는 별도 입법 절차를 확인해야 합니다."
+    ],
+    "insight": "규제의 영향을 검토할 때는 연설보다 발의 법안에서 대상 모델의 정의와 예외 조항을 확인하는 것이 중요합니다.",
+    "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 20,
+    "day": "2026-12-04",
+    "category": "모델",
+    "priority": "S",
+    "published": "2026-12-02",
+    "title": "구글, 응답 지연을 줄인 실시간 음성 모델 Gemini 4 Live 공개",
+    "summary": [
+      "구글이 음성으로 대화하는 실시간 모델 Gemini 4 Live를 발표했습니다.",
+      "구글의 자체 측정에서 첫 음성 응답까지 약 0.39초가 걸렸으며 개발자는 추론 깊이를 조절할 수 있습니다.",
+      "Gemini 앱에서 이용할 수 있으며 Google AI Studio와 Gemini Live API에도 순차적으로 제공됩니다."
+    ],
+    "insight": "음성 상담에 적용할 때는 첫 응답 지연과 함께 고객의 끼어들기 처리와 작업 성공률을 실제 환경에서 측정해 보세요.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 21,
+    "day": "2026-12-04",
+    "category": "모델",
+    "priority": "S",
+    "published": "2026-12-02",
+    "title": "구글, 실시간 음성 통역을 위한 Gemini 4 Live Translate 공개",
+    "summary": [
+      "구글이 대화 중 상대의 말을 다른 언어로 들려주는 Gemini 4 Live Translate를 발표했습니다.",
+      "구글은 자체 측정에서 번역이 시작될 때까지 걸리는 시간이 이전 모델의 3초 이상에서 2초 미만으로 줄었다고 밝혔습니다.",
+      "Google Translate 앱에서 실시간 통역을 제공하며 개발자 도구에도 순차적으로 제공됩니다."
+    ],
+    "insight": "통역을 도입하기 전에 고유명사, 숫자, 발화가 겹치는 경우의 오류를 대표 대화로 점검해 보세요.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 22,
+    "day": "2026-12-04",
+    "category": "도구",
+    "priority": "B",
+    "published": "2026-12-02",
+    "title": "구글 Antigravity, 코딩 에이전트에 음성으로 지시하는 모드 제공",
+    "summary": [
+      "구글은 코딩 에이전트 도구 Antigravity에서 Gemini 4 Live를 쓸 수 있다고 밝혔습니다.",
+      "개발자가 글을 입력하는 대신 음성으로 에이전트와 대화하며 작업 방향을 전달할 수 있습니다.",
+      "이 기능은 범용 음성 모델을 코드 작업 흐름에 적용한 사례입니다."
+    ],
+    "insight": "변경 범위나 테스트 조건을 음성으로 전달할 때는 실행 전에 에이전트가 이해한 내용을 글로 남기면 검토하기 쉽습니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 23,
+    "day": "2026-12-04",
+    "category": "도구",
+    "priority": "A",
+    "published": "",
+    "title": "앤트로픽, 애플워치에서 음성으로 사용하는 Claude 제공",
+    "summary": [
+      "애플워치에서 Claude에 음성으로 질문하고 최근 대화를 이어갈 수 있습니다.",
+      "연결된 도구가 작업 권한을 요청하면 시계 화면에서 상세 내용을 보고 승인 여부를 선택할 수 있습니다.",
+      "watchOS 26 이상과 최신 Claude 앱을 설치한 페어링 아이폰이 필요하며 일부 조직은 사용이 제한됩니다."
+    ],
+    "insight": "이동 중 빠르게 질문을 남기기 편하지만 연결된 도구가 요청하는 권한은 상세 내용을 보고 결정하세요.",
+    "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 2
+  },
+  {
+    "id": 24,
+    "day": "2026-12-04",
+    "category": "모델",
+    "priority": "B",
+    "published": "",
+    "title": "바이트댄스 Seed TTS 3.0, 텍스트 지시로 말투를 조절하는 음성 모델",
+    "summary": [
+      "음성 제작 플랫폼 Scenario에 바이트댄스의 텍스트 음성 변환 모델 Seed TTS 3.0이 추가됐습니다.",
+      "사용자는 문장을 입력하고 음성과 언어를 고른 뒤 자연어 지시로 속삭임이나 밝은 말투 같은 표현을 조절합니다.",
+      "한 번의 생성에서 하나의 음성으로 읽은 오디오 파일을 제공하며 선택한 설정에 따라 자막 정보를 함께 받을 수 있습니다."
+    ],
+    "insight": "여러 언어로 같은 콘텐츠를 만들 때는 언어별 고유명사 발음, 말투, 자막과 음성의 정렬을 표본으로 점검하세요.",
+    "url": "https://help.scenario.com/articles/1454983484-seed-tts-3-0-the-essentials",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://help.scenario.com/articles/1454983484-seed-tts-3-0-the-essentials"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 25,
+    "day": "2026-12-04",
+    "category": "보안",
+    "priority": "A",
+    "published": "",
+    "title": "미국 NSA, 국가 안보 시스템에 양자내성 암호 전환을 권고",
+    "summary": [
+      "미국 국가안보국이 국가 안보 시스템 운영자에게 양자내성 암호로 빠르게 전환하라고 권고했습니다.",
+      "NSA는 고도 AI 기업이 공개 당국에 알린 최근 연구 결과를 바탕으로 암호 구성의 교체 계획을 서두를 필요가 있다고 설명했습니다.",
+      "권고는 국가 안보 시스템에 초점을 두며 운영자는 관련 기관이 정한 요건과 전환 절차를 확인할 수 있습니다."
+    ],
+    "insight": "시스템별 암호 의존성을 목록으로 만들면 적용 범위, 호환성 검증, 장비 교체 일정을 함께 관리할 수 있습니다.",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 26,
+    "day": "2026-12-04",
+    "category": "비즈니스",
+    "priority": "A",
+    "published": "2026-12-02",
+    "title": "제프 딘의 디스커버리 루프, 연구 자동화를 위해 12억 달러 시드 투자 유치",
+    "summary": [
+      "디스커버리 루프가 12억 달러 규모의 시드 투자를 마쳤다고 공동 창립자 제프 딘이 밝혔습니다.",
+      "래디컬 벤처스와 코슬라 벤처스가 투자를 주도했고 알파벳 등도 참여했습니다.",
+      "회사는 머신러닝과 과학·공학 연구에서 실험과 개선을 반복하는 작업을 AI로 자동화하는 시스템을 개발합니다."
+    ],
+    "insight": "연구 자동화 도구의 성능을 볼 때는 실험을 많이 수행하는 능력과 검증 가능한 결과를 재현하는 능력을 따로 평가하세요.",
+    "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.discoveryloop.com/blog/our-seed-round/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 27,
+    "day": "2026-12-04",
+    "category": "정책",
+    "priority": "S",
+    "published": "2026-12-03",
+    "title": "미국 BAAJA 서명, 데이터센터의 전력 인프라 비용 부담 규정 신설",
+    "summary": [
+      "백악관은 트럼프 대통령이 초당적 인프라 인허가 개혁 법안 BAAJA에 서명했다고 밝혔습니다.",
+      "법은 에너지와 기반 시설 사업의 연방 인허가 절차를 빠르게 진행할 수 있도록 바꿉니다.",
+      "데이터센터 개발사에 시설 운영에 필요한 발전과 송전 비용을 부담하도록 해 그 비용을 일반 가구에 전가하는 것을 막는 조항이 포함됐습니다."
+    ],
+    "insight": "미국의 새 데이터센터를 비교할 때는 인허가 기간과 함께 전력망 연결에 필요한 투자 비용을 확인하세요.",
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 28,
+    "day": "2026-12-04",
+    "category": "연구",
+    "priority": "S",
+    "published": "",
+    "title": "앤트로픽, Claude가 만든 힐베르트 공간 불변 부분공간 반례 공개",
+    "summary": [
+      "앤트로픽이 Claude 연구 모델로 작성한 힐베르트 공간의 불변 부분공간 문제에 대한 반례를 공개했습니다.",
+      "연구팀은 반례를 설명하는 논문과 함께 증명의 논리 단계를 검사할 수 있는 Lean 형식화 자료를 배포했습니다.",
+      "공개 자료를 바탕으로 형식화가 수학 문제의 가정과 결론을 정확히 반영하는지 별도로 확인할 수 있습니다."
+    ],
+    "insight": "AI가 제안한 수학 결과를 평가할 때는 코드 검사 성공 여부와 연구자가 확인해야 할 정의 및 가정을 함께 살펴보세요.",
+    "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/isp-hilbert-spaces/README.md",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://raw.githubusercontent.com/anthropics/formal-math/main/isp-hilbert-spaces/README.md"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 2
+  },
+  {
+    "id": 29,
+    "day": "2026-12-04",
+    "category": "보안",
+    "priority": "S",
+    "published": "2026-12-02",
+    "title": "미국 사이버 당국, 국가 안보 시스템의 양자내성 암호 전환 촉구",
+    "summary": [
+      "미국 백악관 국가사이버국, NSA, CISA가 암호와 사이버 공격 역량의 최근 변화에 관한 공동 성명을 냈습니다.",
+      "관계 기관은 AI 연구 기업에서 일부 암호의 보안에 영향을 줄 수 있는 발견을 보고했지만 즉각적이고 광범위한 위협을 확인하지는 않았습니다.",
+      "기관들은 국가 안보 분야에서 진행 중인 양자내성 암호 전환을 서두르라고 권고했습니다."
+    ],
+    "insight": "보안팀은 서비스별 암호 사용 위치, 키의 보호 수명, 교체 순서부터 정리해 두면 전환 일정을 세우기 쉽습니다.",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 30,
+    "day": "2026-12-04",
+    "category": "비즈니스",
+    "priority": "B",
+    "published": "2026-12-02",
+    "title": "Ora, 웹사이트의 AI 에이전트 대응을 위해 7,500만 달러 투자 유치",
+    "summary": [
+      "Ora가 7,500만 달러의 투자금을 유치했다고 발표했습니다.",
+      "투자금에는 세쿼이아와 인덱스가 이끈 시드 투자와 베세머가 이끈 시리즈 A가 포함됩니다.",
+      "회사는 에이전트가 웹사이트를 통해 기업 서비스를 안정적으로 사용할 수 있도록 돕는 도구를 개발합니다."
+    ],
+    "insight": "자체 서비스를 에이전트에 열려면 상품이나 업무 상태를 안정적으로 읽을 방법과 변경 작업의 권한 검증을 함께 설계하세요.",
+    "url": "https://ora.ai/blog/we-raised-75m",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://ora.ai/blog/we-raised-75m"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 31,
+    "day": "2026-12-04",
+    "category": "비즈니스",
+    "priority": "B",
+    "published": "2026-12-02",
+    "title": "Jio와 액센츄어, 기업용 AI 합작사업 설립 발표",
+    "summary": [
+      "인도의 Jio Platforms와 액센츄어가 기업용 AI 서비스를 제공하는 합작사업을 발표했습니다.",
+      "양사는 기업의 일상 업무에 AI를 적용하고 여러 단계의 작업을 더 자율적으로 수행할 수 있도록 돕겠다고 밝혔습니다.",
+      "공개 발표는 사업 설립 계획을 설명하며 개별 제품의 계약 조건과 실제 운영 방식은 이후 확인해야 합니다."
+    ],
+    "insight": "기업용 에이전트 서비스를 검토할 때는 기존 업무 시스템과의 연결, 사람의 승인 시점과 작업 이력을 함께 확인하세요.",
+    "url": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 32,
+    "day": "2026-12-04",
+    "category": "인프라",
+    "priority": "A",
+    "published": "2026-12-02",
+    "title": "AWS AI Factories, 고객 데이터센터에서 Claude와 OpenAI 모델 제공",
+    "summary": [
+      "AWS가 고객이 보유한 데이터센터에서 Anthropic과 OpenAI 모델을 운영할 수 있도록 AI Factories 지원 범위를 넓혔습니다.",
+      "AWS가 고객 시설에 모델 운영에 필요한 하드웨어를 설치하고 운영을 지원합니다.",
+      "이 방식은 데이터 처리 위치에 관한 조직의 요구를 충족하면서 모델을 사용하려는 기업을 대상으로 합니다."
+    ],
+    "insight": "도입 검토 단계에서 데이터 저장 위치 외에 모델 업데이트, 운영 로그, 원격 지원에 적용되는 규정도 확인하세요.",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 33,
+    "day": "2026-12-04",
+    "category": "제품",
+    "priority": "B",
+    "published": "2026-12-02",
+    "title": "모셔널, 라스베이거스 우버에 운전석 무인 로보택시 제공",
+    "summary": [
+      "모셔널이 라스베이거스에서 우버를 통해 운전석에 사람이 없는 로보택시를 운영한다고 발표했습니다.",
+      "승객은 우버 앱에서 지원되는 출발지와 목적지를 선택하면 자율주행 차량을 배정받을 수 있습니다.",
+      "서비스는 라스베이거스의 지정 구역에서 제공되며 전체 도시와 모든 노선의 이용 가능 범위는 별도로 확인해야 합니다."
+    ],
+    "insight": "자율주행 서비스의 확대를 볼 때는 출시 도시 수와 함께 허용 경로, 운행 시간, 이용 조건을 비교하는 것이 도움이 됩니다.",
+    "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Motional-Robotaxis-Now-Fully-Driverless-on-Uber-in-Las-Vegas/default.aspx",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://investor.uber.com/news-events/news/press-release-details/2026/Motional-Robotaxis-Now-Fully-Driverless-on-Uber-in-Las-Vegas/default.aspx"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 34,
+    "day": "2026-12-04",
+    "category": "모델",
+    "priority": "B",
+    "published": "",
+    "title": "엔비디아, 생물학 연구용 AI 모델 CodonFM 5B 공개",
+    "summary": [
+      "엔비디아가 생물학 연구용 모델 CodonFM 5B의 공개를 발표했습니다.",
+      "엔비디아와 아크 인스티튜트가 함께 개발했으며 엔비디아의 연구 플랫폼 BioNeMo에서 제공됩니다.",
+      "엔비디아는 생물학 연구에 활용할 수 있다고 설명했으며 개별 연구 결과의 해석에는 별도 검증이 필요합니다."
+    ],
+    "insight": "연구 모델을 비교할 때에는 공개 벤치마크의 평가 범위와 독립 연구자의 실험 검증 여부를 함께 확인하세요.",
+    "url": "https://nvidianews.nvidia.com/_gallery/download_pdf/6b0e9b043d63328abe9c064d/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://nvidianews.nvidia.com/_gallery/download_pdf/6b0e9b043d63328abe9c064d/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 35,
+    "day": "2026-12-04",
+    "category": "산업",
+    "priority": "B",
+    "published": "2026-12-02",
+    "title": "국내 전력기기 업체, 미국 AI 데이터센터 수주 품목 확대",
+    "summary": [
+      "AI타임스는 국내 전력기기 업체들의 미국 AI 데이터센터 공급계약이 올해 하반기에도 이어졌다고 보도했어요.",
+      "수주 품목은 초고압 변압기에서 배전반과 배전케이블, 전력 안정화 부품까지 넓어졌어요.",
+      "보도에 따르면 HD현대일렉트릭은 앨라배마 제2공장을 건설 중이고, 효성중공업은 테네시 변압기 공장을 증설 중이에요."
+    ],
+    "insight": "AI 인프라 조달 일정은 반도체뿐 아니라 전력 인입과 배전 장비의 공급 기간까지 함께 확인하는 편이 현실적이에요.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218026",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aitimes.com/news/articleView.html?idxno=218026"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 36,
+    "day": "2026-12-04",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-02",
+    "title": "과기정통부, 대국민 서비스 모두의 AI 12월 15일 출시 예고",
+    "summary": [
+      "과학기술정보통신부가 SKT·카카오·KT 컨소시엄의 대국민 AI 서비스를 12월 15일 모두의 AI라는 공동 브랜드로 출시한다고 밝혔어요.",
+      "공동 브랜드와 함께 각 사업자의 개별 서비스명도 사용해요.",
+      "과기정통부와 코레일 등은 대화로 철도 승차권을 예약·결제·발권하는 서비스를 연계하기 위해 협약을 체결했어요."
+    ],
+    "insight": "출시 뒤에는 채팅에서 정보를 안내하는 범위와 예약·결제까지 실제 처리되는 범위를 나눠 확인해 보세요.",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977036",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.korea.kr/news/policyNewsView.do?newsId=148977036"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 37,
+    "day": "2026-12-04",
+    "category": "정책",
+    "priority": "A",
+    "published": "2026-12-02",
+    "title": "미 하원, 엔비디아 법무 책임자에게 AI 칩 수출통제 대응 질의",
+    "summary": [
+      "미 하원 중국특위와 외교위원회가 엔비디아 법무 책임자 팀 테터를 비공개로 면담했어요.",
+      "중국특위 위원장은 보안 정책과 칩 유통에 대한 테터와 젠슨 황의 설명에 차이가 있었다고 발표했어요.",
+      "공개 자료는 위원장의 성명으로, 비공개 면담의 전체 기록과 별개예요."
+    ],
+    "insight": "수출통제 실무에서는 고객 확인과 유통 경로 점검의 책임자를 명시해 두면 조사나 감사 때 실제 절차를 설명하기 쉬워요.",
+    "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 38,
+    "day": "2026-12-04",
+    "category": "산업",
+    "priority": "B",
+    "published": "2026-12-02",
+    "title": "세일즈포스, 3분기 매출 13% 증가와 에이전트 도입 지표 공개",
+    "summary": [
+      "세일즈포스는 2027회계연도 3분기 매출이 전년보다 13% 늘어난 116억 달러라고 발표했어요.",
+      "회사는 슬랙봇 월간 활성 사용자가 200만 명을 넘었다고 밝혔어요.",
+      "다음 분기 매출 성장률 전망은 전년 대비 8~10%로 제시했어요."
+    ],
+    "insight": "에이전트 사업의 효과를 비교할 때는 사용량, 계약, 회사 전체 매출을 각각 보면 도입 확대와 수익의 차이를 파악하기 쉬워요.",
+    "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 39,
+    "day": "2026-12-04",
+    "category": "산업",
+    "priority": "B",
+    "published": "2026-12-02",
+    "title": "스노우플레이크, 3분기 매출 43% 증가와 제품 실적 공개",
+    "summary": [
+      "스노우플레이크는 2027회계연도 3분기 매출이 전년보다 43% 늘어난 17억 4천만 달러라고 발표했어요.",
+      "같은 분기 제품 매출은 전년보다 45% 늘어난 16억 8천만 달러였어요.",
+      "회사 공시에 따르면 제품 매출은 고객의 컴퓨팅·저장·데이터 전송 사용량을 반영해요."
+    ],
+    "insight": "데이터 플랫폼에서 AI 작업을 늘릴 때는 작업당 컴퓨팅 사용량과 전체 사용량 증가를 나눠 추적하면 비용 원인을 확인하기 쉬워요.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 40,
+    "day": "2026-12-04",
+    "category": "연구",
+    "priority": "B",
+    "published": "2026-12-02",
+    "title": "제네시스 몰레큘러 AI와 길리어드, 신약 발굴 협력 확대",
+    "summary": [
+      "제네시스 몰레큘러 AI와 길리어드가 AI를 활용한 신약 후보 발굴 협력을 확대한다고 발표했어요.",
+      "길리어드가 연구 표적 두 개를 추가해 협력 표적이 다섯 개로 늘어났어요.",
+      "길리어드는 후보물질의 전임상 시험과 임상 개발, 상용화를 계속 맡아요."
+    ],
+    "insight": "AI 신약 협력의 진척을 볼 때는 연구 표적 확대, 후보물질 선정, 임상 진입을 서로 다른 단계로 구분하세요.",
+    "url": "https://www.globenewswire.com/news-release/2026/12/02/3413837/0/en/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.globenewswire.com/news-release/2026/12/02/3413837/0/en/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 41,
+    "day": "2026-12-04",
+    "category": "산업",
+    "priority": "A",
+    "published": "2026-12-02",
+    "title": "플록 세이프티, 인력 28% 감축 발표",
+    "summary": [
+      "미국 공공 보안 기술 기업 플록 세이프티가 전체 인력의 28%를 줄인다고 발표했어요.",
+      "회사는 2026년의 성장 둔화와 비용 관리를 배경으로 들었어요.",
+      "회사는 제품 오용을 막기 위한 기능을 계속 개발하겠다고 밝혔어요."
+    ],
+    "insight": "공공 보안 도구를 쓰는 기관은 기능 일정과 사고 지원 창구가 그대로 운영되는지 계약 담당자에게 확인해 보세요.",
+    "url": "https://www.flocksafety.com/blog/an-important-update-on-our-team",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.flocksafety.com/blog/an-important-update-on-our-team"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
   }
 ]
