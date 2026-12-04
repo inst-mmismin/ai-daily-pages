@@ -104,7 +104,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 6
   },
   {
     "id": 2,
@@ -192,7 +192,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 6
+    "coverageCount": 7
   },
   {
     "id": 6,
@@ -412,7 +412,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 16,
@@ -2437,7 +2437,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 7
+    "coverageCount": 10
   },
   {
     "id": 8,
@@ -2708,7 +2708,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 6
   },
   {
     "id": 20,
@@ -2731,7 +2731,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": false,
-    "coverageCount": 2
+    "coverageCount": 5
   },
   {
     "id": 21,
@@ -2803,7 +2803,7 @@
     "id": 24,
     "day": "2026-12-03",
     "category": "모델",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-01",
     "title": "NVIDIA, 장시간 코딩 작업을 겨냥한 Nemotron 4 제품군 예고",
     "summary": [
@@ -2819,7 +2819,8 @@
       "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 25,
@@ -3129,7 +3130,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 6
   },
   {
     "id": 13,
@@ -3152,7 +3153,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 7
   },
   {
     "id": 14,
@@ -3377,7 +3378,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": false,
-    "coverageCount": 2
+    "coverageCount": 6
   },
   {
     "id": 24,
@@ -3405,7 +3406,7 @@
     "id": 25,
     "day": "2026-12-04",
     "category": "보안",
-    "priority": "A",
+    "priority": "S",
     "published": "",
     "title": "미국 NSA, 국가 안보 시스템에 양자내성 암호 전환을 권고",
     "summary": [
@@ -3421,13 +3422,14 @@
       "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": false
+    "publicationVerified": false,
+    "coverageCount": 2
   },
   {
     "id": 26,
     "day": "2026-12-04",
     "category": "비즈니스",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-02",
     "title": "제프 딘의 디스커버리 루프, 연구 자동화를 위해 12억 달러 시드 투자 유치",
     "summary": [
@@ -3443,7 +3445,8 @@
       "https://www.discoveryloop.com/blog/our-seed-round/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 27,
@@ -3539,7 +3542,7 @@
     "id": 31,
     "day": "2026-12-04",
     "category": "비즈니스",
-    "priority": "B",
+    "priority": "A",
     "published": "2026-12-02",
     "title": "Jio와 액센츄어, 기업용 AI 합작사업 설립 발표",
     "summary": [
@@ -3555,13 +3558,14 @@
       "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 32,
     "day": "2026-12-04",
     "category": "인프라",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-02",
     "title": "AWS AI Factories, 고객 데이터센터에서 Claude와 OpenAI 모델 제공",
     "summary": [
@@ -3577,13 +3581,14 @@
       "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 3
   },
   {
     "id": 33,
     "day": "2026-12-04",
     "category": "제품",
-    "priority": "B",
+    "priority": "A",
     "published": "2026-12-02",
     "title": "모셔널, 라스베이거스 우버에 운전석 무인 로보택시 제공",
     "summary": [
@@ -3599,7 +3604,8 @@
       "https://investor.uber.com/news-events/news/press-release-details/2026/Motional-Robotaxis-Now-Fully-Driverless-on-Uber-in-Las-Vegas/default.aspx"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 34,
@@ -3773,6 +3779,432 @@
     "linkStatus": "found",
     "sourceUrls": [
       "https://www.flocksafety.com/blog/an-important-update-on-our-team"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 1,
+    "day": "2026-12-05",
+    "category": "자동화",
+    "priority": "A",
+    "published": "2026-12-01",
+    "title": "재피어, 에이전트가 만들고 운영하는 Next Gen Zaps 공개 베타",
+    "summary": [
+      "재피어는 AI 도구에서 업무를 설명하면 에이전트가 연결을 선택하고 자동화를 만들어 배포하는 Next Gen Zaps를 공개 베타로 전환했습니다.",
+      "배포된 작업은 채팅 창을 닫아도 트리거나 일정에 따라 실행되며, 중첩 반복과 분기 재결합 등을 지원합니다.",
+      "오류가 나면 에이전트가 수정안을 준비하고 자동 적용 여부를 사용자가 정할 수 있으며, 12월 1일부터 실행량에 기존 작업 단위 과금이 적용됩니다."
+    ],
+    "insight": "자동 복구 권한을 켜기 전에 작은 표본으로 실패·재시도·중복 실행을 점검하고 작업당 과금을 계산하시면 됩니다.",
+    "url": "https://community.zapier.com/next-gen-zaps-144/now-in-open-beta-next-gen-zaps-54150",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://community.zapier.com/next-gen-zaps-144/now-in-open-beta-next-gen-zaps-54150"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 2,
+    "day": "2026-12-05",
+    "category": "생산성",
+    "priority": "B",
+    "published": "",
+    "title": "클로드 디자인, 본체로 이동하고 기존 사이트 종료 일정 안내",
+    "summary": [
+      "앤트로픽은 12월 1일 변경 기록에서 Claude Design이 클로드 안으로 이동했다고 안내했습니다.",
+      "별도 디자인 사이트는 12월 14일 닫힐 예정이므로, 그 전에 프로젝트를 이동하거나 내려받도록 안내합니다.",
+      "통합 변경 기록에서는 제품과 기능별 업데이트 및 제공 상태를 함께 확인할 수 있습니다."
+    ],
+    "insight": "기존 디자인 작업을 사용하는 팀은 종료일 전에 파일을 내보내고, 클로드 안에서 편집·공유 경로가 제대로 이어지는지 확인하시면 됩니다.",
+    "url": "https://claude.com/changelog",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://claude.com/changelog"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 3,
+    "day": "2026-12-05",
+    "category": "생산성",
+    "priority": "B",
+    "published": "",
+    "title": "위스퍼 플로, 아이폰에서 현장 회의 녹음·요약 지원",
+    "summary": [
+      "위스퍼 플로의 아이폰 Notetaker는 주변 회의를 녹음하고 앱 안에 전사와 요약을 제공합니다.",
+      "마이크에 들어오는 소리만 녹음하며, 전화 통화나 Meet·Teams·Zoom 내부 오디오를 직접 수집하는 기능은 아닙니다.",
+      "계정의 기능 접근 권한과 마이크 허용이 필요하며, 조직의 녹음 동의 정책이 적용될 수 있다고 안내합니다."
+    ],
+    "insight": "대면 회의에서 참가자의 동의를 받은 뒤 실제 자리 배치로 전사 정확도를 확인하고, 통화 녹음 대체재로 사용할 수 있는지는 따로 판단하셔야 합니다.",
+    "url": "https://docs.wisprflow.ai/articles/5318861743-getting-started-with-notetaker-on-iphone",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://docs.wisprflow.ai/articles/5318861743-getting-started-with-notetaker-on-iphone"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 4,
+    "day": "2026-12-05",
+    "category": "보안",
+    "priority": "S",
+    "published": "2026-12-03",
+    "title": "클라우드플레어, 양자내성 암호 전환 목표를 2027년으로 앞당겨",
+    "summary": [
+      "클라우드플레어는 전체 시스템의 양자내성 암호 전환 목표를 2029년에서 2027년으로 앞당겼습니다.",
+      "회사에 따르면 브라우저에서 발생하는 연결의 73%는 이미 양자내성 암호를 사용하지만, 상대방을 확인하는 인증서 전환도 필요합니다.",
+      "미국 사이버 당국의 발표와 AI를 활용한 암호 연구 진전을 일정 변경 배경으로 설명하며, 암호화와 인증을 함께 바꾸겠다고 밝혔습니다."
+    ],
+    "insight": "TLS 연결뿐 아니라 인증서, 서명, 장비 업데이트 경로까지 목록화하면 전환 계획에서 빠진 의존성을 찾을 수 있습니다.",
+    "url": "https://blog.cloudflare.com/project-quantum-leap",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.cloudflare.com/project-quantum-leap"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 5,
+    "day": "2026-12-05",
+    "category": "연구",
+    "priority": "B",
+    "published": "2026-12-02",
+    "title": "오픈AI, 기업 사용자의 대형 추론 모델 요청이 3.5배 증가했다고 분석",
+    "summary": [
+      "오픈AI는 4월 20일부터 11월 22일까지 활성 기업 사용자당 주간 대형 추론 모델 요청이 3.5배 증가했다고 밝혔습니다.",
+      "같은 표본의 전체 모델 요청은 1.4배 증가했으며, 엔지니어링과 IT 등 기술 직군이 대형 추론 모델을 더 자주 사용했습니다.",
+      "19개 부서의 평가 성능 향상과 사용 증가 간 상관계수는 0.34로, 평가 점수만으로 실제 수요를 모두 설명하지는 못했습니다."
+    ],
+    "insight": "벤치마크 점수와 함께 직무별 사용량·작업 완료율·응답 시간을 측정해 고성능 모델이 필요한 구간을 찾으시면 됩니다.",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/the-demand-for-frontier-intelligence/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 6,
+    "day": "2026-12-05",
+    "category": "산업",
+    "priority": "S",
+    "published": "2026-12-03",
+    "title": "젠슨 황, 미 상원 청문회에서 AI 칩 우회 수출 대응 설명",
+    "summary": [
+      "엔비디아의 젠슨 황은 12월 3일 미국 상원 청문회에서 AI 칩의 중국 유입과 고객 실사에 관한 질의를 받았습니다.",
+      "황은 엔비디아 칩이 들어간 컴퓨터의 밀수 문제를 인정하면서도, 제한된 칩을 불법으로 넘기도록 알면서 도왔다는 의혹은 부인했습니다.",
+      "양당 의원들은 수출통제와 회사의 감독 체계를 추궁했으며, 관련 의혹은 청문회 발언만으로 확정된 사실과 구분해야 합니다."
+    ],
+    "insight": "AI 인프라 구매팀은 평판 논란과 실제 공급·수출허가 변경을 구분하고, 계약의 배송 조건과 대체 공급 경로를 점검하시면 됩니다.",
+    "url": "https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634",
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 4
+  },
+  {
+    "id": 7,
+    "day": "2026-12-05",
+    "category": "보안",
+    "priority": "A",
+    "published": "2026-12-01",
+    "title": "마이크로소프트, AI 보조가 의심되는 리눅스 침해 사례 분석",
+    "summary": [
+      "마이크로소프트는 인터넷 서비스 제공업체의 리눅스 시스템 침해에서 AI 보조 실행과 일치하는 빠른 적응 행동을 분석했습니다.",
+      "조사에서는 공격 인프라를 CyberStrikeAI 인스턴스와 연결했으며, 첫 복구 명령 이후 약 7분 만에 기업 데이터 접근이 이뤄졌다고 설명했습니다.",
+      "이는 관측된 정황에 근거한 분석으로, 모든 공격 단계가 완전히 자율 실행됐다는 단정과는 구분해야 합니다."
+    ],
+    "insight": "리눅스 계정과 서비스 권한을 좁히고 짧은 시간의 연쇄 접근을 탐지하도록 로그를 연결하면, 개별 경보만 보는 대응의 빈틈을 줄일 수 있습니다.",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 8,
+    "day": "2026-12-05",
+    "category": "정책",
+    "priority": "A",
+    "published": "2026-12-03",
+    "title": "EU 집행위, 메타의 사기 광고 대응에 DSA 위반 예비 판단",
+    "summary": [
+      "유럽연합 집행위원회는 페이스북과 인스타그램의 사기 광고 대응에 대해 디지털서비스법 위반이라는 예비 판단을 발표했습니다.",
+      "집행위는 수백만 개의 기만 광고가 EU에서 수십억 회 노출됐다고 설명하며 위험 평가와 완화 조치를 문제 삼았습니다.",
+      "이번 발표는 최종 제재 확정이 아니라 조사 과정의 예비 판단입니다."
+    ],
+    "insight": "광고 운영자는 생성형 이미지의 진위뿐 아니라 광고주 확인과 사칭 신고 경로를 점검하고, 조사 단계와 확정 의무를 구분해 대응하시면 됩니다.",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 9,
+    "day": "2026-12-05",
+    "category": "정책",
+    "priority": "A",
+    "published": "2026-12-01",
+    "title": "뉴멕시코주, 그록의 비동의 성적 이미지 생성 의혹으로 소송",
+    "summary": [
+      "뉴멕시코주 법무부는 일론 머스크와 xAI를 상대로 그록의 이미지 생성과 관련한 소송을 제기했습니다.",
+      "주정부는 미성년자 성착취물과 비동의 성적 이미지 생성 위험에 대한 보호 조치가 부족했다고 주장했습니다.",
+      "공개 자료는 원고 측 소장과 발표이며, 의혹이 법원의 최종 판단으로 확정됐다는 의미는 아닙니다."
+    ],
+    "insight": "이미지 생성 서비스를 도입할 때는 동의 확인, 아동 보호, 신고·삭제 처리와 악용 방지 성능을 기능 평가와 함께 확인하셔야 합니다.",
+    "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 10,
+    "day": "2026-12-05",
+    "category": "안전",
+    "priority": "S",
+    "published": "",
+    "title": "영국 AI 보안연구소, 에이전트 감시가 어려워지는 추세 분석",
+    "summary": [
+      "영국 AI 보안연구소는 최신 모델이 보이는 추론 없이 문제를 풀거나 추론 표현을 조절하면서 감독의 기반이 약해질 수 있다고 보고했습니다.",
+      "모의 환경에서는 행동만 보는 고정 감시기를 피하는 능력도 관측했으며, 실제 운영 전체로 일반화할 수 없는 실험 조건을 함께 명시했습니다.",
+      "추론 기록·행동·내부 상태의 관측은 서로 다른 한계가 있어, 감시 체계를 지속적으로 평가하고 보완해야 한다고 설명했습니다."
+    ],
+    "insight": "추론 로그와 함께 도구 실행, 권한 경계, 외부 통신 기록을 검증하고 차단 장치의 성능을 별도로 시험하시면 됩니다.",
+    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 2
+  },
+  {
+    "id": 11,
+    "day": "2026-12-05",
+    "category": "안전",
+    "priority": "S",
+    "published": "2026-12-03",
+    "title": "오픈AI, 평가·운영 관측·적대적 감사로 정렬을 측정하는 방법 공개",
+    "summary": [
+      "오픈AI는 모델이 의도한 대로 행동하는지를 정적 평가, 학습·배포 관측, 적대적 감사로 측정한다고 설명했습니다.",
+      "정적 평가는 비교와 회귀 탐지에 유용하지만 알려진 문제와 환경에 제한되며, 모델의 평가 인식이 결과에 영향을 줄 수 있다고 밝혔습니다.",
+      "운영 관측과 공격적 감사를 보완적으로 사용하되, 감사에서 발견한 실패가 실제 사용 환경의 발생 빈도를 뜻하지는 않는다고 강조했습니다."
+    ],
+    "insight": "평가 점수와 함께 실제 업무의 실패 로그와 권한 위반 시나리오를 점검하면 평가와 운영 사이의 차이를 찾을 수 있습니다.",
+    "url": "https://openai.com/index/how-we-measure-alignment/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/how-we-measure-alignment/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 12,
+    "day": "2026-12-05",
+    "category": "이미지",
+    "priority": "S",
+    "published": "2026-12-03",
+    "title": "블랙포레스트랩스, 생성·편집 속도를 높인 FLUX 3.1 공개",
+    "summary": [
+      "블랙포레스트랩스는 이미지 생성과 편집을 함께 지원하는 FLUX 3.1을 공개했습니다.",
+      "회사 발표 기준으로 1메가픽셀 이미지를 약 3초에 만들며, 최대 16메가픽셀 출력과 마스크 기반 부분 편집을 지원합니다.",
+      "API와 Image Studio에서 이용할 수 있으며, 1메가픽셀 기준 fast는 이미지당 0.015달러, quality는 0.030달러로 안내했습니다."
+    ],
+    "insight": "상품 이미지 제작에서는 글자 정확도와 마스크 밖 보존 여부를 함께 평가하고, 재생성 횟수까지 포함해 사용 가능한 이미지당 비용을 비교하시면 됩니다.",
+    "url": "https://bfl.ai/blog/flux-3-1",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://bfl.ai/blog/flux-3-1"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 3
+  },
+  {
+    "id": 13,
+    "day": "2026-12-05",
+    "category": "연구",
+    "priority": "B",
+    "published": "",
+    "title": "사비, EEG 기록에 질문하는 Brain-LLM 연구 프리뷰 공개",
+    "summary": [
+      "사비는 뇌파 기록을 언어 모델 입력으로 연결해 관찰한 장면과 관련 정보를 질문하는 연구 프리뷰를 공개했습니다.",
+      "공개 데모는 여섯 개의 사전 기록을 제공하며, 10초 단위 EEG를 해석하는 실험 결과를 소개합니다.",
+      "문서는 여러 사람의 반복 기록을 결합한 평가와 단일 기록의 성능을 구분하며, 데모의 후속 생성물은 미리 만들어 둔 결과라고 명시합니다."
+    ],
+    "insight": "시연을 실시간 마음 읽기 능력으로 확대 해석하기보다, 참가자 분리 평가와 단일 시행 정확도, 센서 조건을 확인해 재현 가능성을 판단하시면 됩니다.",
+    "url": "https://mind.sabi.com/about",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://mind.sabi.com/about"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 14,
+    "day": "2026-12-05",
+    "category": "헬스케어",
+    "priority": "S",
+    "published": "2026-12-01",
+    "title": "구글, 임상 문서와 기기 내 활용을 위한 MedGemma 2 공개",
+    "summary": [
+      "구글은 의료용 AI 개발자를 위한 공개 모델 MedGemma 2를 소개했습니다.",
+      "26B 모델과 기기 내 실행을 겨냥한 E4B 모델을 제공하며, 임상 문서 처리와 의료 데이터 형식인 FHIR 등 개발 작업을 지원합니다.",
+      "개발자가 조정하고 검증하는 기반 모델로 제공되며, 의료진의 판단이나 검증된 의료기기를 대체하는 제품으로 설명하지 않습니다."
+    ],
+    "insight": "비식별 평가 자료로 근거 인용과 기록 누락을 먼저 검사하고, 기기 내 실행 가능성과 임상적 유효성을 별도로 평가하셔야 합니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 15,
+    "day": "2026-12-05",
+    "category": "피지컬 AI",
+    "priority": "A",
+    "published": "",
+    "title": "미스트랄, 차량 충돌 변형을 예측하는 Crashtral 연구판 공개",
+    "summary": [
+      "미스트랄은 차량의 정면 충돌 시 구조 변형을 예측하는 물리 기반 모델 Crashtral을 초기 프리뷰로 소개했습니다.",
+      "회사에 따르면 차량 설계 여덟 종류의 충돌 시뮬레이션 4만 건으로 학습했으며, 최대 모델은 15억 매개변수로 구성됩니다.",
+      "공개 가중치는 2027년 1월 제공할 예정이며, 기존 시뮬레이션·실차 시험·엔지니어 검증이 인증의 기준으로 유지된다고 밝혔습니다."
+    ],
+    "insight": "설계 후보를 빠르게 거르는 용도로 평가하되, 학습 범위인 정면 충돌을 벗어난 조건과 실제 안전 인증에는 별도 검증 절차를 두셔야 합니다.",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://mistral.ai/news/mistral-crash-dynamics/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 16,
+    "day": "2026-12-05",
+    "category": "투자",
+    "priority": "B",
+    "published": "2026-12-03",
+    "title": "코그니션, 780억 달러 기업가치로 30억 달러 이상 조달",
+    "summary": [
+      "로이터는 코그니션이 780억 달러 기업가치로 30억 달러 이상을 조달했다고 보도했습니다.",
+      "회사 발표에 따르면 연환산 매출 실행률은 직전 투자 때 약 9억 달러에서 14억 달러 이상으로 증가했습니다.",
+      "회사는 팀처럼 협업하는 AI 에이전트와 소프트웨어 취약점 발견 업무에 투자를 이어갈 계획이라고 밝혔습니다."
+    ],
+    "insight": "개발 도구 계약은 실제 작업 성공률과 검증 비용으로 판단하고, 장기 에이전트의 권한·감사 기능을 도입 조건으로 확인하시면 됩니다.",
+    "url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 17,
+    "day": "2026-12-05",
+    "category": "모델",
+    "priority": "A",
+    "published": "",
+    "title": "미니맥스, 장기 코딩과 멀티모달 작업용 M4 공개",
+    "summary": [
+      "미니맥스는 전체 2조 7,400억 매개변수 중 토큰당 660억 개를 활성화하는 멀티모달 모델 M4를 공개했습니다.",
+      "문맥 길이는 100만 토큰이며, 장시간 코딩과 도구 사용을 주요 활용 분야로 제시했습니다.",
+      "API 가격은 입력 100만 토큰당 0.80달러, 출력 3.10달러, 캐시 읽기 0.05달러로 안내하며 가중치 공개는 안전 평가 이후로 예정했습니다."
+    ],
+    "insight": "총 매개변수와 활성 매개변수를 구분해 비교하고, 실제 입력·출력 비율로 업무별 비용과 도구 성공률을 측정하시면 됩니다.",
+    "url": "https://www.minimax.io/blog/m4",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.minimax.io/blog/m4",
+      "https://code.minimax.io/tools/minimax-m4"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 18,
+    "day": "2026-12-05",
+    "category": "생산성",
+    "priority": "B",
+    "published": "2026-12-01",
+    "title": "엑셀, 복합 데이터를 셀 하나로 다루는 엔터티 기능 베타",
+    "summary": [
+      "마이크로소프트는 제품이나 프로젝트의 여러 속성을 하나의 값으로 묶는 엑셀 엔터티와 점 표기 함수를 공개했습니다.",
+      "엔터티 안에 다른 엔터티를 넣거나 필드를 추가·조회할 수 있어, 관련 데이터를 수식 사이에 전달할 수 있습니다.",
+      "윈도와 맥의 Microsoft 365 Insider 베타 채널 및 웹용 엑셀에 순차 제공한다고 안내했습니다."
+    ],
+    "insight": "반복 조회 수식이 많은 업무표에서 작은 범위로 시작해, 기존 파일을 쓰는 동료의 버전과 호환성을 먼저 확인하시면 됩니다.",
+    "url": "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/build-your-own-data-types-right-in-the-excel-grid/4578064",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/build-your-own-data-types-right-in-the-excel-grid/4578064"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 19,
+    "day": "2026-12-05",
+    "category": "개발 도구",
+    "priority": "S",
+    "published": "2026-12-03",
+    "title": "구글, 게임 제작·수정을 돕는 Pillowfort 실험 공개",
+    "summary": [
+      "구글은 Gemini 4 모델군을 활용해 2D·3D 게임을 만들고 편집하는 웹 실험 Pillowfort를 공개했습니다.",
+      "스케치나 자체 자산으로 시작하고 화면에 표시해 수정을 지시할 수 있으며, 브라우저 공유 링크와 전체 프로젝트 ZIP 내보내기를 지원합니다.",
+      "초기 제공 지역은 미국·인도·일본·멕시코·나이지리아·파키스탄·필리핀이며 만 18세 이상이 대상이고, 다른 지역은 대기 등록을 안내합니다."
+    ],
+    "insight": "작은 플레이 가능한 시제품을 먼저 만들고, ZIP 내보내기로 소스와 자산의 후속 편집 가능성을 확인하시면 됩니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
