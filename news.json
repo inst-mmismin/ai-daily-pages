@@ -2849,7 +2849,7 @@
     "id": 26,
     "day": "2026-12-03",
     "category": "기술",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-01",
     "title": "AWS, 토큰 생성 가속을 위한 Trainium3SR 발표",
     "summary": [
@@ -2865,7 +2865,8 @@
       "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 1,
@@ -4053,7 +4054,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 3
+    "coverageCount": 4
   },
   {
     "id": 13,
@@ -4986,7 +4987,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": false,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 9,
@@ -5539,7 +5540,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 20,
@@ -5990,7 +5991,7 @@
     "id": 7,
     "day": "2026-12-09",
     "category": "모델",
-    "priority": "A",
+    "priority": "S",
     "published": "",
     "title": "OpenEuroLLM Prelude 9B, 학습 데이터까지 공개한 유럽 언어 기본 모델",
     "summary": [
@@ -6006,7 +6007,8 @@
       "https://openeurollm.eu/blog/prelude-announcement"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": false
+    "publicationVerified": false,
+    "coverageCount": 2
   },
   {
     "id": 8,
@@ -6053,7 +6055,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 3
+    "coverageCount": 5
   },
   {
     "id": 10,
@@ -6281,7 +6283,7 @@
     "id": 20,
     "day": "2026-12-09",
     "category": "서비스",
-    "priority": "B",
+    "priority": "A",
     "published": "2026-12-07",
     "title": "ElevenLabs Audio Effects, 생성 음성에 공간과 거리 효과 통합",
     "summary": [
@@ -6297,7 +6299,8 @@
       "https://elevenlabs.io/blog/introducing-audio-effects"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 21,
@@ -6471,6 +6474,390 @@
     "linkStatus": "found",
     "sourceUrls": [
       "https://arxiv.org/abs/2612.02290"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2026-12-10",
+    "category": "제품",
+    "priority": "S",
+    "published": "2026-12-07",
+    "title": "Suno, 사람의 창작 기여를 보여 주는 기록과 배지 예고",
+    "summary": [
+      "Suno는 12월 7일 음악의 수익화에서 사람의 창작 노력과 의도를 고려해야 한다는 원칙을 발표했습니다.",
+      "향후 몇 주 안에 창작 기여를 보여 주는 선택적 Liner Notes 공유 기능과 검증 가능한 기여가 있는 곡의 human-authored 배지를 도입하겠다고 예고했습니다.",
+      "이는 향후 기능 계획이며 다른 플랫폼의 수익화 승인이나 법적 저작권 인정을 보장하는 인증은 아닙니다."
+    ],
+    "insight": "가사·연주·편집 등 사람의 기여 기록을 보관하고 배지 유무와 배포 플랫폼의 별도 정책을 구분하시면 좋습니다.",
+    "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 2,
+    "day": "2026-12-10",
+    "category": "연구",
+    "priority": "S",
+    "published": "2026-12-07",
+    "title": "코딩 에이전트 연구 RCT, 새 프로젝트 증가와 논문 산출의 차이",
+    "summary": [
+      "연구진은 기존 비사용자 960명을 무작위로 나눠 400명에게 두 달간 Claude Code 접근을 제공하고 여섯 달 뒤의 연구 활동을 비교했습니다.",
+      "처치 집단은 실증 연구 프로젝트를 14% 더 시작했지만, 기간 안에 제출·공개한 논문 수와 자동 평가 품질에는 유의한 개선을 확인하지 못했습니다.",
+      "기존 자발적 이용자 248명의 높은 산출은 무작위 실험 결과와 구분해야 하며, 표본은 미국·캐나다의 연구 활동 중인 사회과학자에 한정됩니다."
+    ],
+    "insight": "에이전트 도입 성과를 코드 작성량만으로 판단하지 말고 완성된 연구·검증 시간·데이터 병목까지 추적하시면 좋습니다.",
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.anthropic.com/research/social-science-rct"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 3,
+    "day": "2026-12-10",
+    "category": "도구",
+    "priority": "A",
+    "published": "2026-12-07",
+    "title": "Pomelli, 사진과 영상 클립으로 홍보 영상 제작 지원",
+    "summary": [
+      "구글은 12월 7일 실험적 마케팅 도구 Pomelli에 세 가지 영상 형식을 추가했습니다.",
+      "사진으로 브랜드 색상·글꼴을 반영한 세로 홍보 영상을 만들고, 짧은 영상 모음의 하이라이트와 정지 이미지의 반복 영상을 생성할 수 있습니다.",
+      "Pomelli 지원 국가의 만 18세 이상 이용자에게 영어로 무료 제공하는 실험 기능이며 결과 품질은 달라질 수 있습니다."
+    ],
+    "insight": "제품과 매장 사진의 사용 권한을 확인하고 자막·브랜드 표현·장면 연결을 사람이 검수하는 짧은 캠페인부터 시험하시면 좋습니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 4,
+    "day": "2026-12-10",
+    "category": "이미지",
+    "priority": "S",
+    "published": "2026-12-08",
+    "title": "Nano Banana 3, 객체와 레이어 단위 이미지 편집 확대",
+    "summary": [
+      "구글은 12월 8일 Nano Banana 3를 발표하고 이미지 안의 객체를 선택하거나 레이어로 나눠 편집하는 기능을 소개했습니다.",
+      "투명 배경과 여러 차례 편집에서의 인물·구도 일관성을 강화했으며, 지원 경로에서는 이미지를 최대 8K로 확대할 수 있습니다.",
+      "Gemini·Flow·API 등으로 순차 제공하며 세부 기능은 제품과 이용 조건에 따라 달라지므로 모든 화면에서 같은 기능을 바로 쓸 수 있는 것은 아닙니다."
+    ],
+    "insight": "디자인 시안에서 배경·텍스트·제품을 따로 수정하는 작업으로 편집 일관성과 재작업 시간을 비교하시면 좋습니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 5
+  },
+  {
+    "id": 5,
+    "day": "2026-12-10",
+    "category": "모델",
+    "priority": "S",
+    "published": "2026-12-08",
+    "title": "Muse Ember 1.1, 추론 성능 개선과 API 가격 인하",
+    "summary": [
+      "메타는 12월 8일 에이전트·코딩·멀티모달 작업을 개선한 Muse Ember 1.1을 공개했습니다.",
+      "공식 발표는 입력·출력 토큰 가격을 30%, 캐시 입력을 50% 낮추고 긴 문맥에 붙던 추가 요금을 없앴다고 설명했습니다.",
+      "공개 비교의 최대 추론 설정에서 Intelligence Index 40.8점과 작업당 0.077달러를 보고했으며, 이는 특정 평가·정가 조건의 결과입니다."
+    ],
+    "insight": "같은 업무의 성공률뿐 아니라 추론량·문맥 길이·캐시 적중률을 고정해 실제 작업당 비용을 비교하시면 좋습니다.",
+    "url": "https://research.meta.ai/blog/muse-ember-1-1",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://research.meta.ai/blog/muse-ember-1-1"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 3
+  },
+  {
+    "id": 6,
+    "day": "2026-12-10",
+    "category": "정책",
+    "priority": "S",
+    "published": "2026-12-08",
+    "title": "마이크로소프트, 2027년 상반기 AI 안전 입법 촉구",
+    "summary": [
+      "마이크로소프트는 12월 8일 미국 의회가 2027년 상반기에 초당적 AI 안전 법안을 마련해야 한다고 제안했습니다.",
+      "위험한 역량에 대한 법적 한계, 정부 평가, 고객 확인, 사고 대응 역량과 국제 협력 등 다섯 방향을 제시했습니다.",
+      "이번 문서는 기업의 정책 제안이며, 제안된 의무가 이미 법률로 시행됐다는 뜻은 아닙니다."
+    ],
+    "insight": "조직의 모델 평가·접근 관리·사고 대응 기록을 정비하고 실제 입법 내용과 시행 시점을 구분해 추적하시면 좋습니다.",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 5
+  },
+  {
+    "id": 7,
+    "day": "2026-12-10",
+    "category": "연구",
+    "priority": "S",
+    "published": "2026-12-08",
+    "title": "Claude를 활용한 공개 관측 자료 분석, 왜행성 후보 독립 발견",
+    "summary": [
+      "Anthropic은 연구자가 Claude를 활용해 공개 망원경 자료에서 해왕성 바깥 천체 후보를 찾은 사례를 12월 8일 소개했습니다.",
+      "MIT 연구진도 별도로 같은 천체를 발견했으며, 서로 다른 자료를 결합해 궤도 추정의 정밀도를 높였다고 설명했습니다.",
+      "추정 지름 700~900km는 표면 반사율 가정에 좌우됩니다. 아직 왜행성 후보이며 공식 분류 확정이나 행성 9의 발견으로 해석할 수는 없습니다."
+    ],
+    "insight": "에이전트가 찾은 과학적 신호를 다른 관측 자료와 독립 분석으로 재검증하는 절차가 중요합니다.",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 8,
+    "day": "2026-12-10",
+    "category": "생산성",
+    "priority": "S",
+    "published": "",
+    "title": "Canva Cora, 편집 가능한 프로젝트를 만드는 창작 에이전트",
+    "summary": [
+      "Canva는 디자인 편집기 안에서 전체 프로젝트를 수행하는 창작 에이전트 Cora를 소개했습니다.",
+      "대화로 프레젠테이션·웹사이트·캠페인 등 여러 형식을 만들며, 결과물은 Canva의 편집 가능한 요소로 남습니다.",
+      "공식 발표는 Free·Pro의 전 세계 제공과 Standard·Premium·Ultra 단계를 안내합니다. 페이지 안의 요금제 안내가 일부 달라 계정별 제공 범위는 확인이 필요하며, 최초 발표일은 확정하지 않았습니다."
+    ],
+    "insight": "완성 이미지보다 요소 편집·브랜드 일관성·팀 협업이 중요한 작업에서 검토 시간을 포함한 생산성을 측정하시면 좋습니다.",
+    "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 4
+  },
+  {
+    "id": 9,
+    "day": "2026-12-10",
+    "category": "생산성",
+    "priority": "S",
+    "published": "2026-12-08",
+    "title": "Claude에 QuickBooks·회계사 업무 플러그인 도입",
+    "summary": [
+      "Anthropic과 Intuit는 12월 8일 Claude에서 사용하는 QuickBooks 플러그인과 Accountant Suite 베타를 발표했습니다.",
+      "거래 분류·계정 대사·청구서 관리 등을 돕고, 장부에 변경을 저장하기 전에 사용자가 검토하고 승인하도록 구성했습니다.",
+      "미국 이용자를 대상으로 안내하며 QuickBooks 요금제와 연결 권한에 따라 가능한 작업이 달라집니다."
+    ],
+    "insight": "장부 변경은 제안·검토·승인을 분리하고, 실제 저장 결과와 감사 기록을 점검하는 흐름으로 시험하시면 좋습니다.",
+    "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 10,
+    "day": "2026-12-10",
+    "category": "보안",
+    "priority": "S",
+    "published": "2026-12-08",
+    "title": "Anthropic, 암호 분석 연구에 대한 사용 정책과 보호 장치 확대",
+    "summary": [
+      "Anthropic은 12월 8일 널리 쓰이는 암호 체계를 무너뜨리는 새로운 방법의 개발을 제한하도록 사용 정책과 보호 장치를 확대했습니다.",
+      "Claude Opus 5.5·Fable 5.2·Mythos 5.2에 적용하며, 회사는 Opus 세션의 0.006% 미만이 영향을 받을 것으로 예상했습니다.",
+      "일반적인 암호 적용과 방어적 코드 개선을 막으려는 조치는 아니지만 정상적인 수학 연구도 오탐될 수 있다고 설명했습니다."
+    ],
+    "insight": "보안 연구의 허용 범위를 확인하고 방어적 점검도 정책 판정과 별도 사람 검토를 남기는 방식으로 운영하시면 좋습니다.",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 11,
+    "day": "2026-12-10",
+    "category": "산업",
+    "priority": "S",
+    "published": "2026-12-08",
+    "title": "미 법무부, NVIDIA 서버 대중국 이전 혐의 추가 기소 공개",
+    "summary": [
+      "미 법무부는 12월 8일 NVIDIA 기술을 탑재한 서버의 대중국 이전과 관련한 수정 기소장을 공개했습니다.",
+      "새 피고인 한 명이 기존 사건에 추가됐으며, 당국은 수출 통제 위반 혐의를 제기했습니다.",
+      "기소 내용은 검찰의 주장이고 유죄 확정과 구분해야 합니다. 공개 발표는 해당 개인들의 사건을 다루며 NVIDIA 회사의 유죄를 확정한 문서가 아닙니다."
+    ],
+    "insight": "GPU 조달과 서비스 계약에서 최종 사용처 확인 및 규정 준수 증빙을 점검하고 기소와 판결을 구분해 추적하시면 좋습니다.",
+    "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 3
+  },
+  {
+    "id": 12,
+    "day": "2026-12-10",
+    "category": "인프라",
+    "priority": "A",
+    "published": "2026-12-08",
+    "title": "OpenRouter 연간 분석, 에이전트형 트래픽과 입력 토큰 비중 확대",
+    "summary": [
+      "OpenRouter는 2025년 12월부터 2026년 11월 30일까지 처리한 3,130조 토큰과 2,090억 요청의 이용 패턴을 분석했습니다.",
+      "에이전트형 API 키가 차지하는 토큰 비중은 19%에서 79%로 늘었으며, 유료 트래픽의 입력 대 출력 토큰 비율도 11.5에서 45.7로 상승했다고 보고했습니다.",
+      "에이전트형 분류는 도구 호출 등 일곱 신호에 따른 행동 분류이며 실제 사용자 신원이나 전체 AI 시장의 점유율을 뜻하지 않습니다."
+    ],
+    "insight": "긴 입력·도구 호출·캐시가 비용을 좌우하는 만큼 출력 토큰 단가보다 전체 작업의 토큰 구성과 완료 비용을 관리하시면 좋습니다.",
+    "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 13,
+    "day": "2026-12-10",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-08",
+    "title": "Theta, 신경망 가중치를 학습하는 30억 매개변수 모델",
+    "summary": [
+      "Weight Space Labs는 12월 8일 신경망 가중치를 압축 표현으로 바꾸고 다시 복원하는 Theta를 소개했습니다.",
+      "30억 매개변수 모델을 선별한 공개 신경망 5만 개와 가중치 토큰 1,700억 개로 학습했다고 보고했습니다.",
+      "가중치 재구성과 적응 가능성을 보인 초기 연구이며, 압축 후 성능 손실과 보정 과정이 있어 대형 언어 모델의 자동 자기 개선이 입증됐다고 볼 수는 없습니다."
+    ],
+    "insight": "가중치 공간 연구를 재현할 때 복원 정확도뿐 아니라 추가 보정 계산량과 지원 모델 구조를 함께 확인하시면 좋습니다.",
+    "url": "https://weightspacelabs.ai/theta/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://weightspacelabs.ai/theta/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 14,
+    "day": "2026-12-10",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-03",
+    "title": "Seoul World Model 2, 지상과 항공 시점을 계획하는 도시 시뮬레이터",
+    "summary": [
+      "12월 3일 제출된 프리프린트는 자연어 질문과 지리 자료로 상황·카메라 경로를 계획하고 지상 및 항공 영상을 만드는 SWM2를 제안합니다.",
+      "저자 평가에서 SWM1 대비 지상 FVD 27.3%, 항공 카메라 오류 65.9% 감소를 보고했으며 이는 논문에 설정된 비교 조건의 결과입니다.",
+      "공식 저장소는 코드·모델을 향후 공개한다고 안내합니다. 영상의 그럴듯함이 실제 상황의 물리적 정확성을 보증하지 않으며 낡은 참조 자료 등 한계가 있습니다."
+    ],
+    "insight": "도시 계획 적용에서는 시각 품질과 실제 상황 검증을 별도로 평가하고 지리 자료의 최신성과 오차를 확인하시면 좋습니다.",
+    "url": "https://arxiv.org/abs/2612.05086",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.05086"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 15,
+    "day": "2026-12-10",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-06",
+    "title": "ECOS, 자기 증류의 탐색 붕괴를 줄이는 목표 보정",
+    "summary": [
+      "12월 6일 처음 제출되고 HF 12월 9일판에 소개된 프리프린트는 자기 증류 중 출력 다양성이 급격히 사라지는 현상을 줄이는 ECOS를 제안합니다.",
+      "Qwen3 기반 15개 과제·모델 규모 조합에서 성능과 시드별 안정성을 평가했으며, 8B 모델의 동일 조건 측정에서 추가 실행 시간은 1.5%였다고 보고했습니다.",
+      "검증된 정답과 엔트로피 변화의 근사에 의존하며, 오프라인 단일 응답 평가이므로 여러 단계의 상호작용 에이전트로의 효과는 아직 검증되지 않았습니다."
+    ],
+    "insight": "증류 실험에서 평균 점수와 함께 시드별 실패, 출력 길이·다양성 붕괴, 보정에 드는 계산량을 기록하시면 좋습니다.",
+    "url": "https://arxiv.org/abs/2612.09310",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.09310"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 16,
+    "day": "2026-12-10",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-06",
+    "title": "ZGCM-1.5-27B, 벤치마크 중심 후학습의 성과와 전이 한계",
+    "summary": [
+      "12월 6일 최초 제출·HF 12월 9일 소개 프리프린트는 실패 과제에서 실행 가능한 학습 환경을 만들고 검증된 궤적으로 27B 모델을 후학습하는 과정을 공개합니다.",
+      "여러 목표 평가에서 개선했지만 Terminal-Bench의 상승과 TerminalWorld의 하락처럼 평가 환경에 따라 전이가 달라졌습니다.",
+      "높은 점수가 더 많은 도구 호출과 문맥 소진을 동반할 수 있으며, 실제 사용자 상호작용에서 지속적으로 학습하는 기능은 현재 파이프라인에 없습니다."
+    ],
+    "insight": "벤치마크 점수와 별도로 새로운 환경의 완료율, 도구 호출 수, 문맥·시간 비용을 평가해야 과제 맞춤 학습의 효과를 판단할 수 있습니다.",
+    "url": "https://arxiv.org/abs/2612.09708",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.09708"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 17,
+    "day": "2026-12-10",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-07",
+    "title": "Armil, 독립 검증으로 인프라 자기 개선의 정확성 통제",
+    "summary": [
+      "12월 7일 최초 제출·HF 12월 9일 소개 프리프린트는 모델이 자신의 실행 인프라를 개선하되 검증·승격·롤백은 별도 계층이 맡는 Armil을 제안합니다.",
+      "저자는 GPU 8개 환경의 특정 추론 작업에서 정답 처리량이 분당 75.40개에서 766.51개로 늘어난 10.17배 개선을 보고했습니다.",
+      "이는 특정 모델·하드웨어·작업 부하에서 확인한 인프라 개선입니다. 모델 가중치까지 계속 개선하는 전체 순환은 후속 과제로 남아 있으며 일반적인 지능 향상을 입증한 결과는 아닙니다."
+    ],
+    "insight": "최적화 에이전트와 수치 정확성 검사·배포 승인 권한을 분리하고 정답을 유지한 처리량으로 개선을 평가하시면 좋습니다.",
+    "url": "https://arxiv.org/abs/2612.11567",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.11567"
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
