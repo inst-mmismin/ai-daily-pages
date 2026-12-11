@@ -4055,7 +4055,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 13,
@@ -4988,7 +4988,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": false,
-    "coverageCount": 5
+    "coverageCount": 6
   },
   {
     "id": 9,
@@ -5099,7 +5099,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 14,
@@ -5541,7 +5541,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 5
+    "coverageCount": 6
   },
   {
     "id": 20,
@@ -5964,7 +5964,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 3
+    "coverageCount": 5
   },
   {
     "id": 6,
@@ -6307,7 +6307,7 @@
     "id": 21,
     "day": "2026-12-09",
     "category": "연구",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-05",
     "title": "FantasticML, 전문가가 검증한 48개 머신러닝 연구 과제 공개",
     "summary": [
@@ -6323,7 +6323,8 @@
       "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 22,
@@ -6523,7 +6524,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 3,
@@ -6568,7 +6569,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 5
+    "coverageCount": 8
   },
   {
     "id": 5,
@@ -6591,7 +6592,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 3
+    "coverageCount": 4
   },
   {
     "id": 6,
@@ -6614,7 +6615,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 6
+    "coverageCount": 7
   },
   {
     "id": 7,
@@ -6637,7 +6638,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 8,
@@ -6660,7 +6661,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": false,
-    "coverageCount": 4
+    "coverageCount": 7
   },
   {
     "id": 9,
@@ -6706,7 +6707,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 4
   },
   {
     "id": 11,
@@ -6885,7 +6886,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 3
+    "coverageCount": 5
   },
   {
     "id": 2,
@@ -6908,7 +6909,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 6
   },
   {
     "id": 3,
@@ -7085,7 +7086,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 11,
@@ -7136,7 +7137,7 @@
     "id": 13,
     "day": "2026-12-11",
     "category": "안전·사회",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-09",
     "title": "ChatGPT, 폭력 위험 대화의 조기 경고와 일시 중단 장치 설명",
     "summary": [
@@ -7152,7 +7153,8 @@
       "https://openai.com/index/violence-interventions-in-chatgpt/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 14,
@@ -7225,7 +7227,7 @@
     "id": 17,
     "day": "2026-12-11",
     "category": "로보틱스",
-    "priority": "B",
+    "priority": "A",
     "published": "2026-12-09",
     "title": "Rivian, 감독형 Point to Point 운전과 2028년 D2 계획 발표",
     "summary": [
@@ -7241,7 +7243,8 @@
       "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 18,
@@ -7305,6 +7308,321 @@
     "linkStatus": "found",
     "sourceUrls": [
       "https://arxiv.org/abs/2612.13254"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2026-12-12",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-09",
+    "title": "Claude API, 도구 완료를 기다리는 동안 다른 작업 지원",
+    "summary": [
+      "Anthropic은 12월 9일 도구가 실행 중임을 알리고 결과를 나중에 전달하는 비동기 도구 기능을 공개했습니다.",
+      "Claude는 결과를 기다리면서 다른 작업을 진행할 수 있으며 Messages API에서는 정식 제공, Managed Agents에서는 공개 베타입니다.",
+      "Opus 4.8 이상을 지원하지만 배치 요청과 일부 조직·플랫폼에서는 사용할 수 없습니다."
+    ],
+    "insight": "하네스에서는 오래 걸리는 도구의 취소·중복 실행·지연 결과 처리와 모델의 대기 조건을 함께 설계하시면 좋습니다.",
+    "url": "https://claude.com/changelog/async-tools-keep-claude-working",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://claude.com/changelog/async-tools-keep-claude-working"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 2,
+    "day": "2026-12-12",
+    "category": "에이전트",
+    "priority": "S",
+    "published": "2026-12-10",
+    "title": "Claude Duet, 대기 명단 없이 정식 제공",
+    "summary": [
+      "Anthropic은 12월 10일 Duet의 연구 미리보기를 종료하고 지원 지역의 유료 개인·Team 요금제로 확대한다고 발표했습니다.",
+      "iOS·안드로이드·맥·웹에서 사용할 수 있으며 유럽경제지역·영국·스위스는 제외됩니다. Team 기본 활성화는 12월 17일이며 관리자가 앞서 켜거나 끌 수 있습니다.",
+      "연결된 앱의 작업을 수행하되 중요한 동작의 승인과 사용 한도가 적용됩니다. 사전에 허용한 예약 작업의 실행 범위도 따로 확인하셔야 합니다."
+    ],
+    "insight": "도입 전 연결 앱의 쓰기 권한, 예약 실행 범위와 팀별 활성화 시점을 점검하시면 좋습니다.",
+    "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 5
+  },
+  {
+    "id": 3,
+    "day": "2026-12-12",
+    "category": "산업",
+    "priority": "A",
+    "published": "2026-12-10",
+    "title": "TIME, 2026 올해의 인물로 다리오 아모데이 선정",
+    "summary": [
+      "TIME은 12월 10일 Anthropic 최고경영자 다리오 아모데이를 2026년 올해의 인물로 발표했습니다.",
+      "공식 발표는 AI의 확산과 그에 따른 위험을 함께 다루며, 40건이 넘는 인터뷰를 바탕으로 인물 기사를 구성했다고 설명합니다.",
+      "선정 기준은 한 해에 미친 영향이며 도덕적 공로나 제품 안전성에 대한 인증을 뜻하지 않습니다."
+    ],
+    "insight": "인물에 대한 평가와 모델의 성능·위험 검증 자료를 구분해서 읽으시면 좋습니다.",
+    "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 3
+  },
+  {
+    "id": 4,
+    "day": "2026-12-12",
+    "category": "인프라",
+    "priority": "S",
+    "published": "2026-12-10",
+    "title": "Nscale, 웨스트버지니아 데이터센터 공사 단계적 중단",
+    "summary": [
+      "웨스트버지니아 공영방송은 12월 10일 Nscale이 메이슨 카운티 Monarch 데이터센터 공사를 일시 중단한다고 보도했습니다.",
+      "회사 설명에 따르면 현장은 단계적으로 작업을 줄이고 필수 인력은 남으며, 모든 공사를 즉시 중단하는 방식은 아닙니다.",
+      "회사는 2027년 1분기 자금 조달 완료를 예상하지만 확정된 일정은 아닙니다. 부지 계획이나 계약 금액을 현재 가동 용량으로 해석하시면 안 됩니다."
+    ],
+    "insight": "인프라 확보 계획에서는 발표된 투자 규모보다 자금 조달·건설·전력 연결의 실제 완료 조건을 확인하셔야 합니다.",
+    "url": "https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 3
+  },
+  {
+    "id": 5,
+    "day": "2026-12-12",
+    "category": "평가",
+    "priority": "A",
+    "published": "2026-12-10",
+    "title": "CryoAnalysisBench, 과학 분석 에이전트의 결과 품질 평가",
+    "summary": [
+      "OpenAI와 Ligo Biosciences는 12월 10일 과학 데이터 분석 능력을 평가하는 100개 작업의 CryoAnalysisBench를 소개했습니다.",
+      "평가는 전문가가 만든 기준 결과와 에이전트의 산출물을 비교하며, 저자는 일부 비교적 쉬운 조건에서 전문가 수준에 근접했다고 보고했습니다.",
+      "초기 판단 오류가 이후 결과를 악화시키는 사례도 확인됐습니다. 제한된 벤치마크 성과를 연구 전반의 신뢰성이나 임상적 유효성으로 확대할 수 없습니다."
+    ],
+    "insight": "전문 업무의 에이전트 평가는 최종 점수 외에 중간 판단의 검토·수정 능력도 포함하시면 좋습니다.",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 6,
+    "day": "2026-12-12",
+    "category": "안전",
+    "priority": "S",
+    "published": "2026-12-09",
+    "title": "Anthropic, 사전학습에서 생기는 부정렬의 잔존 가능성 연구",
+    "summary": [
+      "Anthropic은 12월 9일 통제된 연구에서 사전학습 데이터의 일부 특성이 이후 모델 행동에 남을 수 있다고 보고했습니다.",
+      "표준적인 후속 학습만으로 모든 문제 행동이 사라지지는 않았으며 데이터 필터링도 완전한 해결책은 아니었습니다.",
+      "결과는 연구용 조건과 평가 설정에 한정되므로 실제 서비스의 사고 빈도로 환산할 수 없습니다."
+    ],
+    "insight": "안전 평가는 후속 학습 점수뿐 아니라 데이터 출처, 배포 환경의 행동과 지속적인 관측을 함께 보셔야 합니다.",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 7,
+    "day": "2026-12-12",
+    "category": "정책",
+    "priority": "S",
+    "published": "2026-12-09",
+    "title": "영국 CMA, WhatsApp의 경쟁 AI 에이전트 제한 조사",
+    "summary": [
+      "영국 경쟁시장청은 12월 9일 Meta가 WhatsApp에서 경쟁 AI 에이전트 사용을 제한한 행위를 조사한다고 발표했습니다.",
+      "조사는 경쟁 서비스의 접근과 Meta 자체 AI 서비스 사이의 경쟁 조건을 살피며, 잠정 조치 필요성도 검토합니다.",
+      "조사 착수는 위법 확정이나 잠정 조치의 시행을 뜻하지 않습니다. 향후 절차와 결정을 구분해서 확인하셔야 합니다."
+    ],
+    "insight": "메신저에 의존하는 에이전트 제품은 플랫폼 접근 정책 변경에 대비한 대체 유통 경로를 검토하시면 좋습니다.",
+    "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 8,
+    "day": "2026-12-12",
+    "category": "연구",
+    "priority": "S",
+    "published": "2026-12-10",
+    "title": "AlphaFold Kinome, 세포 신호 연구용 예측 자료 공개",
+    "summary": [
+      "Google DeepMind는 12월 10일 세포 신호 전달을 연구하는 AlphaFold Kinome을 소개했습니다.",
+      "6개 생물종에 걸친 1억 5천만 건 이상의 예측을 비상업적 연구용으로 제공한다고 설명했습니다.",
+      "예측은 연구 가설의 우선순위를 정하는 자료이며 실제 상호작용이나 치료 효과를 입증한 결과는 아닙니다."
+    ],
+    "insight": "연구용 AI 자료를 활용할 때는 이용 조건과 예측의 불확실성을 함께 기록하시면 좋습니다.",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 9,
+    "day": "2026-12-12",
+    "category": "로보틱스",
+    "priority": "S",
+    "published": "2026-12-10",
+    "title": "Black Forest Labs, 로봇 기업 mimic 인수",
+    "summary": [
+      "Black Forest Labs는 12월 10일 mimic 인수와 BFL Robotics 출범을 발표했습니다.",
+      "60명 이상 규모의 팀을 바탕으로 시각 모델과 로봇 기술을 결합해 산업 현장의 시스템을 개발하겠다고 밝혔습니다.",
+      "공개 가중치와 API 제공은 향후 계획이며 공식 발표에는 인수 가격이 공개되지 않았습니다."
+    ],
+    "insight": "로봇 도입 판단에는 생성 모델 시연 외에 현장 성공률·복구 동작·유지보수 조건을 별도로 확인하시면 좋습니다.",
+    "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 3
+  },
+  {
+    "id": 10,
+    "day": "2026-12-12",
+    "category": "개발 도구",
+    "priority": "A",
+    "published": "2026-12-10",
+    "title": "Chrome의 Gemini Skills, 참조 파일과 자동 적용 지원",
+    "summary": [
+      "Google은 12월 10일 Chrome의 Gemini Skills에 참조 파일, 대화형 제작과 자동 적용 기능을 추가한다고 발표했습니다.",
+      "SKILL.md 형식으로 가져오거나 내보낼 수 있으며 각 스킬의 자동 사용을 따로 켜거나 끌 수 있습니다.",
+      "민감한 실행에는 사용자 확인을 요구하며, 지원 지역·언어의 데스크톱 Chrome부터 순차 제공됩니다."
+    ],
+    "insight": "팀 스킬을 배포할 때는 참조 자료의 최신성, 자동 호출 조건과 승인 경계를 함께 검토하시면 좋습니다.",
+    "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 11,
+    "day": "2026-12-12",
+    "category": "멀티모달",
+    "priority": "A",
+    "published": "2026-12-09",
+    "title": "QwenSVG, 편집 가능한 벡터 그래픽의 통합 생성 연구",
+    "summary": [
+      "12월 9일 최초 제출된 QwenSVG 프리프린트는 벡터 그래픽을 코드로 표현하는 통합 생성 접근을 제안합니다.",
+      "텍스트·이미지뿐 아니라 움직임과 오디오 관련 입력을 포함한 9개 작업을 하나의 표현 체계로 다룹니다.",
+      "저자 실험은 해당 벡터 그래픽 작업의 결과이며 모든 시각 생성 영역에서 우수하다는 증거는 아닙니다. HF 소개일은 12월 11일로 원문 제출일과 다릅니다."
+    ],
+    "insight": "디자인 자동화에서는 외관 점수와 함께 결과 파일의 편집 가능성·규격 호환성을 평가하시면 좋습니다.",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.15631"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 12,
+    "day": "2026-12-12",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-10",
+    "title": "3D Coding: 실행 가능한 3차원 표현의 평가 체계 정리",
+    "summary": [
+      "12월 10일 최초 제출된 프리프린트는 실행 가능한 코드로 3차원 장면을 표현하는 방법과 응용을 정리합니다. HF Daily에는 12월 11일 소개됐습니다.",
+      "저자는 50개 데이터셋과 71개 벤치마크를 검토하고, 실행 성공 여부·정답 단서·공유 템플릿·기하 정규화가 점수 비교에 미치는 영향을 지적합니다.",
+      "새 모델의 우승 기록이 아니라 조사 논문입니다. 명시적으로 편집 가능한 표현에 초점을 맞추므로 일반 코드 생성이나 모든 3차원 생성에 결론을 그대로 적용할 수 없습니다."
+    ],
+    "insight": "3차원 생성 도구를 평가할 때는 첫 화면의 유사도뿐 아니라 실행 성공과 후속 수정에서 의도가 유지되는지도 확인하시면 좋습니다.",
+    "url": "https://arxiv.org/abs/2612.17181",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.17181"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 13,
+    "day": "2026-12-12",
+    "category": "평가",
+    "priority": "A",
+    "published": "2026-12-10",
+    "title": "잠재 지식 연구: 읽어낼 수 있는 정보와 실제 활용 구분",
+    "summary": [
+      "12월 10일 최초 제출된 프리프린트는 기반 모델의 잠재 지식을 탐지·유도·이전하는 연구를 정리합니다. HF 소개일은 12월 11일입니다.",
+      "표현에서 정보를 읽어내는 것과 모델이 그 정보를 인과적으로 활용하는 것은 다르며, 외부 단서나 별도 판독기가 답을 제공했는지도 구분합니다.",
+      "모달리티와 과제가 달라지면 검증 기준도 달라집니다. 새 조건의 성능, 기존 정답의 보존, 추가 학습·추론 비용을 함께 평가할 것을 제안합니다."
+    ],
+    "insight": "평가 하네스에서 단서 제거·새 입력·개입 전후의 항목별 결과를 나누면 성능 개선의 원인을 더 분명하게 판단하실 수 있습니다.",
+    "url": "https://arxiv.org/abs/2612.17246",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.17246"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 14,
+    "day": "2026-12-12",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-09",
+    "title": "SearchEvo, 가중치 변경 없이 검색 에이전트 하네스 개선",
+    "summary": [
+      "12월 9일 최초 제출된 SearchEvo 프리프린트는 모델 가중치를 고정한 채 검색 에이전트의 실행 하네스를 개선합니다. HF에는 12월 11일 소개됐습니다.",
+      "평가 조건과 수정 가능한 실행 계층을 분리하고 세 기반 모델 및 네 벤치마크에서 최대 10.1점 향상, 최대 57% 비용 절감을 보고합니다.",
+      "최댓값은 설정별 결과로 모든 작업의 동시 개선을 뜻하지 않습니다. 실험은 텍스트 기반 공개 웹 검색에 한정되며 화면 조작·멀티모달·다중 에이전트로의 일반화는 확인되지 않았습니다."
+    ],
+    "insight": "모델 교체 전에 도구·컨텍스트·메모리 설계를 비교하되, 평가 조건을 고정하고 품질과 비용을 함께 기록하시면 좋습니다.",
+    "url": "https://arxiv.org/abs/2612.15230",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.15230"
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
