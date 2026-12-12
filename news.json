@@ -7626,5 +7626,381 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2026-12-13",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "",
+    "title": "Pinterest, SQL·파이썬·MCP를 연결한 사내 분석 에이전트 Dash 소개",
+    "summary": [
+      "Pinterest는 사내 분석 에이전트 Dash를 350명 이상이 사용하고 있으며 공식 도구로 운영하기 위해 준비 중이라고 설명했습니다.",
+      "에이전트는 조직 지식을 먼저 확인하고 SQL과 파이썬으로 분석하며 Slack·MCP·예약 작업을 통해 결과 문서를 제공합니다.",
+      "공개 글은 쿼리·도구 기록·가정을 보이게 하고 알려진 정답으로 평가하는 구조를 설명하지만 외부 조직에서 같은 성능이 보장되지는 않습니다."
+    ],
+    "insight": "사내 분석 에이전트는 답변 품질과 함께 중간 쿼리 재현, 지표 정의 일치, 실패 후 전략 변경을 평가하세요. 정확한 원문 게시일은 상대 날짜만 표시되어 미확인으로 남겼습니다.",
+    "url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 2,
+    "day": "2026-12-13",
+    "category": "AI 연구",
+    "priority": "A",
+    "published": "",
+    "title": "다시 읽기: LLM 강화학습에서 샘플 수와 학습 단계에 계산량 나누기",
+    "summary": [
+      "2026년 ICML 논문 IsoCompute Playbook은 강화학습의 샘플링 예산을 문제 수·문제당 시도 수·업데이트 단계 사이에 배분하는 방법을 연구했습니다.",
+      "연구진은 최적의 문제당 병렬 시도 수가 예산에 따라 증가하다가 포화하며 이후에는 학습 단계에 예산을 쓰는 것이 유리하다고 보고했습니다.",
+      "여러 기본 모델과 데이터 분포에서 확인한 결과이며 생성한 시도 수는 실제 토큰 길이와 하드웨어 비용 전체를 대신하지는 못합니다."
+    ],
+    "insight": "학습 예산을 늘릴 때 문제당 시도 수만 올리지 말고 토큰 비용을 맞춘 상태에서 업데이트 수와 성능을 함께 비교하세요. 이번 소개는 기존 연구의 재검토입니다.",
+    "url": "https://proceedings.mlr.press/v306/cheng26n.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://proceedings.mlr.press/v306/cheng26n.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 3,
+    "day": "2026-12-13",
+    "category": "AI 연구",
+    "priority": "A",
+    "published": "2026-06-22",
+    "title": "TMax 재검토: 강한 기본 모델에는 SFT 예열이 불리할 수 있습니다",
+    "summary": [
+      "TMax는 소형 모델의 터미널 작업을 위한 데이터와 강화학습 방법을 공개한 프리프린트로, 최초 제출은 6월 22일이며 현재 판은 11월 2일 수정본입니다.",
+      "부록 실험에서 같은 SFT 데이터가 기존 Qwen3-8B에는 도움이 됐지만 Qwen3.5-9B의 일부 평가 점수는 낮췄습니다.",
+      "저자들은 Qwen3.5 실험에서는 바로 강화학습을 진행했으며 특정 모델·데이터·하네스 결과를 모든 SFT의 효과로 일반화할 수는 없습니다."
+    ],
+    "insight": "후속 학습 전에 기본 모델의 성공률을 측정하고 SFT 적용 여부를 나눈 대조 실험을 두세요. 이번 항목은 Gmail에서 다시 소개된 기존 논문이며 HF 신규 채택이 아닙니다.",
+    "url": "https://arxiv.org/abs/2606.23321",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2606.23321",
+      "https://arxiv.org/html/2606.23321v2"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 4,
+    "day": "2026-12-13",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-09",
+    "title": "Neuralink, 일부 임상 참여자의 가정 내 로봇팔 독립 사용 연구 소개",
+    "summary": [
+      "Neuralink가 일부 CONVOY 참여자의 가정 내 로봇팔 독립 사용을 연구할 수 있는 허가를 받았다고 발표한 내용을 Inside BCI가 보도했습니다.",
+      "참여자가 스스로 식사한 사례와 가정에서 모은 데이터로 제어 성능을 개선했다는 회사 설명이 소개됐습니다.",
+      "허가 시점·독립 사용 인원·구체적 안전 모니터링은 공개되지 않았으며 장치와 로봇팔은 여전히 연구 단계입니다."
+    ],
+    "insight": "개별 시연을 상용 의료기기 승인이나 일반적인 효과로 해석하지 말고 임상 결과와 안전성 공개를 따로 확인하세요. 회사 기술 페이지 본문은 웹 도구에서 읽히지 않아 접근 가능한 보도 원문을 사용했습니다.",
+    "url": "https://insidebci.com/news/2026-12-09-neuralink-robotic-arm-independent-home-use-fda-convoy/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://insidebci.com/news/2026-12-09-neuralink-robotic-arm-independent-home-use-fda-convoy/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 5,
+    "day": "2026-12-13",
+    "category": "산업",
+    "priority": "B",
+    "published": "2026-12-07",
+    "title": "Foundation, 대여금·비용 집행을 둘러싼 공동창업자 분쟁 보도",
+    "summary": [
+      "Forbes는 로봇 기업 Foundation과 해고된 공동창업자 사이의 자금 집행 및 부당해고 분쟁을 보도했습니다.",
+      "공동창업자는 최고경영자에게 제공된 460만 달러 대여금과 급여 미지급에 문제를 제기한 뒤 해고됐다고 주장했습니다.",
+      "회사도 공동창업자의 비용 집행을 문제 삼고 있어 서로의 주장은 법원에서 확정된 사실과 구분해야 합니다."
+    ],
+    "insight": "장기 로봇 공급 계약에서는 시연 성능과 함께 급여·유지보수 인력·자금 조달 상태를 확인하세요. 원문은 12월 9일 수정됐습니다.",
+    "url": "https://tollbit.forbes.com/sites/annatong/2026/12/07/eric-trump-backed-robot-startup-says-fired-cofounder-expensed-book-tour-while-staff-went-unpaid/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://tollbit.forbes.com/sites/annatong/2026/12/07/eric-trump-backed-robot-startup-says-fired-cofounder-expensed-book-tour-while-staff-went-unpaid/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 6,
+    "day": "2026-12-13",
+    "category": "로보틱스",
+    "priority": "B",
+    "published": "2026-12-08",
+    "title": "애플 로봇형 HomeView, 2027년 공개 검토 보도",
+    "summary": [
+      "블룸버그를 인용한 보도에 따르면 애플은 로봇팔을 갖춘 HomeView의 2027년 출시를 검토하고 있습니다.",
+      "보도된 구성은 움직이는 팔에 연결한 9인치 화면과 회전 받침대이며 AI 보조 기능을 지향합니다.",
+      "개발자 행사에서의 공개와 가격은 검토 단계로, 애플이 확정한 출시 일정은 아닙니다."
+    ],
+    "insight": "가정용 AI 도입 계획은 보도된 시제품 사양과 실제 판매 제품의 지원 기능을 구분해 세우세요.",
+    "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.theverge.com/tech/1052352/apple-robot-homeview"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 7,
+    "day": "2026-12-13",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-07",
+    "title": "아마존, 오스틴에서 사람과 함께 일하는 배송 로봇 시험",
+    "summary": [
+      "아마존은 RIVR 인수 이후 배송 차량에서 현관까지 짐을 운반하는 로봇의 소규모 현장 시험을 오스틴에서 진행한다고 밝혔습니다.",
+      "시험은 배송 협력사와 함께 진행하며 안전 담당자가 로봇을 가까이에서 감독합니다.",
+      "고객은 시험 중 로봇 배송을 거부할 수 있고 회사는 계단·날씨·실외 변화에 대응하는 기술이 아직 초기 단계라고 설명했습니다."
+    ],
+    "insight": "현장 도입은 단독 자율성보다 사람의 개입 시간, 계단 실패율, 배송 전체 소요 시간으로 비교하세요.",
+    "url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 8,
+    "day": "2026-12-13",
+    "category": "로보틱스",
+    "priority": "B",
+    "published": "2026-12-08",
+    "title": "삭제된 채용공고에 앤트로픽 자체 로봇 개발 언급",
+    "summary": [
+      "Business Insider는 앤트로픽의 보안 연구원 채용공고에 자체 제작 로봇이 언급됐다고 보도했습니다.",
+      "공고는 외부 로봇 플랫폼과 자체 하드웨어의 보호 업무를 설명했으며 취재 문의 이후 삭제됐다고 합니다.",
+      "회사 답변과 로봇의 용도·자체 설계 범위는 확인되지 않아 제품 출시 발표로 볼 수는 없습니다."
+    ],
+    "insight": "물리적 에이전트 동향을 볼 때 연구 채용, 실험 장비, 판매 제품을 별도 단계로 관리하세요.",
+    "url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 9,
+    "day": "2026-12-13",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-07",
+    "title": "Wing·DoorDash, 2027년 미국 10개 도시권으로 드론 배송 확대 계획",
+    "summary": [
+      "Wing과 DoorDash는 2027년 미국 10개 주요 도시권의 50개 커뮤니티에서 드론 배송을 제공할 계획이라고 발표했습니다.",
+      "휴스턴·신시내티·디트로이트·캔자스시티·올랜도·피닉스·필라델피아가 기존 3개 도시권에 추가될 예정입니다.",
+      "발표에 나온 일부 매장 주문 증가율은 샬럿의 식당 3곳 비교이며 드론 배송만의 인과 효과로 확인된 수치는 아닙니다."
+    ],
+    "insight": "지역 확대 수와 실제 이용 가능한 주소·상품·시간대를 따로 확인하고 자동 배송 성과는 비교 조건이 같은 주문으로 평가하세요.",
+    "url": "https://about.doordash.com/en-us/news/doordash-and-wing-expand-in-2027",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://about.doordash.com/en-us/news/doordash-and-wing-expand-in-2027"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 10,
+    "day": "2026-12-13",
+    "category": "로보틱스",
+    "priority": "B",
+    "published": "2026-12-03",
+    "title": "Asylon·Agility, 항공기 점검용 휴머노이드 연구 계약 발표",
+    "summary": [
+      "Asylon은 Agility의 Digit을 항공기 점검 업무에 통합하는 미 공군 연구 계약을 수주했다고 발표했습니다.",
+      "계약은 18개월간 진행되며 기존 로봇 시스템과 휴머노이드가 함께 점검을 지원하는 구상을 담았습니다.",
+      "점검 시간과 작업 부담 감소는 사업 목표이며 이번 발표만으로 실제 달성된 성과라고 판단할 수는 없습니다."
+    ],
+    "insight": "로봇 도입 발표에서는 계약 기간, 검증 단계, 측정된 개선 수치를 분리해 보세요.",
+    "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 11,
+    "day": "2026-12-13",
+    "category": "로보틱스",
+    "priority": "B",
+    "published": "2026-12-07",
+    "title": "Seneca, 소방대원을 지원하는 자율 항공기 AX-1 발표",
+    "summary": [
+      "Seneca는 산불 대응과 관련 업무를 지원하는 AI 기반 자율 항공기 AX-1을 공개했습니다.",
+      "회사는 캘리포니아와 콜로라도의 소방기관들과 함께 2027년 산불 시즌 이전 운영을 준비한다고 설명했습니다.",
+      "발표된 대응 속도와 운용 성능은 회사의 설명이며 다양한 날씨와 실제 현장에서의 효과는 별도 검증이 필요합니다."
+    ],
+    "insight": "재난 대응 장비는 시연 속도뿐 아니라 통신 장애, 사람의 감독, 기관별 승인 조건을 확인한 뒤 평가하세요.",
+    "url": "https://www.prnewswire.com/news-releases/seneca-launches-ax-1-autonomous-multi-mission-aircraft-to-force-multiply-firefighters-302958668.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.prnewswire.com/news-releases/seneca-launches-ax-1-autonomous-multi-mission-aircraft-to-force-multiply-firefighters-302958668.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 12,
+    "day": "2026-12-13",
+    "category": "모델",
+    "priority": "S",
+    "published": "2026-12-11",
+    "title": "GPT-6.3 Astra, 음성·영상 직접 이해와 장시간 작업 모드 제공",
+    "summary": [
+      "오픈AI는 GPT-6.3 Astra에 음성과 영상을 직접 이해하는 기능과 코딩·전문 업무 개선을 도입했다고 발표했습니다.",
+      "Codex와 Responses API의 persistent mode는 한 요청을 수시간 이상 이어서 처리할 수 있도록 설계됐습니다.",
+      "공개 성능 수치는 회사 평가이며 실제 업무에서는 긴 실행의 정확성·비용·지시 준수를 별도로 검증해야 합니다."
+    ],
+    "insight": "영상 업무에서는 전사문 기반 결과와 직접 영상 입력 결과를 비교하고, 장시간 작업에는 중간 산출물과 종료 조건을 명시하세요.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 13,
+    "day": "2026-12-13",
+    "category": "개발 자료",
+    "priority": "A",
+    "published": "2026-12-09",
+    "title": "파이썬 에이전트 감시기: 실행 중 허용·수정·보류·중단 판단",
+    "summary": [
+      "공개 튜토리얼은 에이전트가 제안하는 각 행동을 확인하는 파이썬 표준 라이브러리 기반 감시기를 설명합니다.",
+      "예산·반복 호출·작업 범위·입력 근거를 확인하고 허용·수정·사람 확인·중단으로 결과를 구분합니다.",
+      "작성자는 감시기를 단독으로 시험했으며 실제 에이전트 프레임워크 통합과 의미적 이탈 탐지는 추가 검증이 필요하다고 밝혔습니다."
+    ],
+    "insight": "먼저 차단 없이 판정만 기록하는 관찰 모드에서 오탐과 누락을 확인한 뒤 실제 작업 중단 규칙을 적용하세요.",
+    "url": "https://machinelearningmastery.com/runtime-guardrails-for-ai-agents-monitoring-and-interrupting-agent-trajectories-in-python/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://machinelearningmastery.com/runtime-guardrails-for-ai-agents-monitoring-and-interrupting-agent-trajectories-in-python/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 14,
+    "day": "2026-12-13",
+    "category": "개발 자료",
+    "priority": "A",
+    "published": "2026-12-08",
+    "title": "소형 LLM 미세조정 사례, 일반 능력 회귀를 따로 측정",
+    "summary": [
+      "공개 실습은 Qwen3-0.6B를 미세조정하며 ARC-Easy로 기존 일반 지식 능력이 유지되는지 비교했습니다.",
+      "예제 결과에서 기본 정확도 66%가 단순 LoRA에서는 65%였고 낮은 학습률과 정규화를 함께 적용한 조건에서는 72%였습니다.",
+      "이는 특정 소형 모델·데이터·평가 설정의 실습 결과이므로 모든 도메인에서 같은 개선이 난다고 해석할 수는 없습니다."
+    ],
+    "insight": "업무 데이터 성능과 일반 능력 회귀 지표를 함께 저장하고, 미세조정 전후 동일한 평가 집합으로 비교하세요.",
+    "url": "https://machinelearningmastery.com/measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://machinelearningmastery.com/measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 15,
+    "day": "2026-12-13",
+    "category": "개발 자료",
+    "priority": "B",
+    "published": "2026-12-09",
+    "title": "미세조정 비용 낭비를 줄이는 다섯 가지 점검 항목",
+    "summary": [
+      "공개 실무 글은 검색 기반 구성과 미세조정의 선택부터 학습 형식·LoRA 설정·검증·과학습까지 다섯 가지 실수를 다룹니다.",
+      "모델의 대화 템플릿에 맞춘 데이터, 분리된 검증 집합, 적절한 학습 종료 기준을 점검하도록 제안합니다.",
+      "제시된 예제는 점검 방법이며 특정 설정이 모든 모델의 비용이나 품질을 보장하는 것은 아닙니다."
+    ],
+    "insight": "GPU 실험 전에 검색 기반 기준선을 만들고 학습 형식 검사와 검증 손실 기록부터 자동화하세요.",
+    "url": "https://machinelearningmastery.com/5-fine-tuning-mistakes-that-waste-your-gpu-budget/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://machinelearningmastery.com/5-fine-tuning-mistakes-that-waste-your-gpu-budget/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 16,
+    "day": "2026-12-13",
+    "category": "개발 자료",
+    "priority": "B",
+    "published": "2026-12-09",
+    "title": "시계열 기반 모델 선택, 외부 API와 로컬 실행 조건부터 비교",
+    "summary": [
+      "공개 비교 글은 TimeGPT·Chronos·Moirai를 배포 방식과 시계열 처리 특성에 따라 살펴봅니다.",
+      "외부 API 사용 가능 여부, 함께 고려할 변수의 수, 실행 효율을 먼저 결정 기준으로 삼도록 제안합니다.",
+      "글은 Chronos-2와 Moirai 2.0 등을 비교한 자료이며 모든 최신 버전의 성능 순위를 검증한 벤치마크는 아닙니다."
+    ],
+    "insight": "조직의 데이터 반출 조건을 먼저 확인하고 같은 시점 분할과 예측 구간으로 기존 통계 모델까지 포함해 평가하세요.",
+    "url": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 17,
+    "day": "2026-12-13",
+    "category": "산업",
+    "priority": "B",
+    "published": "2026-12-11",
+    "title": "앤트로픽 공동창업자, 미국 아동 대상 개인 지분 기부 약속",
+    "summary": [
+      "앤트로픽 공동창업자 톰 브라운과 배우자는 개인 보유 주식 일부를 아동 계좌에 기부하겠다고 발표했습니다.",
+      "대상은 2022~2026년생 미국 아동 약 2천만 명으로 소개됐습니다.",
+      "보도된 약 24억 달러는 당시 주가를 적용한 추정치로 실제 배분 완료액을 뜻하지는 않습니다."
+    ],
+    "insight": "AI 이익 분배 논의를 볼 때 기부 약속, 자산 평가액, 실제 배분 완료를 구분하세요.",
+    "url": "https://people.com/anthropic-cofounder-donating-personal-shares-in-company-to-trump-savings-accounts-placeholder-12369047",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://people.com/anthropic-cofounder-donating-personal-shares-in-company-to-trump-savings-accounts-placeholder-12369047"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
   }
 ]
