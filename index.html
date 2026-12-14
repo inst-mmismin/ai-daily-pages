@@ -6631,7 +6631,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 8
+    "coverageCount": 9
   },
   {
     "id": 5,
@@ -7417,7 +7417,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 5
+    "coverageCount": 6
   },
   {
     "id": 3,
@@ -7583,7 +7583,7 @@
     "id": 10,
     "day": "2026-12-12",
     "category": "개발 도구",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-10",
     "title": "Chrome의 Gemini Skills, 참조 파일과 자동 적용 지원",
     "summary": [
@@ -7599,7 +7599,8 @@
       "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 3
   },
   {
     "id": 11,
@@ -7953,7 +7954,8 @@
       "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 6
   },
   {
     "id": 13,
@@ -8394,6 +8396,411 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": false
+  },
+  {
+    "id": 1,
+    "day": "2026-12-15",
+    "category": "평가",
+    "priority": "B",
+    "published": "2024-12-02",
+    "title": "재검토: LLM 심사기 미세조정, 학습 분야 성능과 일반화 구분",
+    "summary": [
+      "캐머런 울프의 2024년 12월 2일 기술 해설은 Prometheus·JudgeLM·PandaLM·Auto-J 등 평가 전용 모델 학습 방법을 정리합니다. 오늘 새 연구가 발표된 것은 아닙니다.",
+      "미세조정 심사기는 학습 자료와 비슷한 과제에서 강하지만, 다른 분야의 평가나 공정성에서 같은 우위를 보장하지 않습니다.",
+      "평가 기준과 사람의 판단을 먼저 정리하고 심사기 자체를 별도 보류 데이터로 평가하는 절차를 제안합니다. 교사 모델과의 일치율을 사람과의 일치율로 혼동해서는 안 됩니다."
+    ],
+    "insight": "업무별 심사기를 도입하기 전에 사람이 판정한 독립 표본으로 오류·순서 편향·분야 전이를 측정하세요.",
+    "url": "https://cameronrwolfe.substack.com/p/finetuned-judge",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://cameronrwolfe.substack.com/p/finetuned-judge"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 2,
+    "day": "2026-12-15",
+    "category": "에이전트",
+    "priority": "S",
+    "published": "2026-12-14",
+    "title": "OpenAI Skydive, 대화하며 컴퓨터 작업을 맡기는 맥 도우미 공개",
+    "summary": [
+      "OpenAI가 12월 14일 음성·텍스트 대화와 화면 조작을 결합한 Skydive를 ChatGPT 맥 앱에 공개했습니다.",
+      "개인 Pro는 유럽경제지역·영국·스위스 밖에서, Business Premium은 전 세계에서 제공하며 Windows 지원은 추후 계획입니다.",
+      "회사 측은 같은 GPT-6.1 Terra를 쓴 시험에서 응답이 기본 17배·최고속 설정 26배 빨랐다고 설명합니다. 이는 모든 작업의 완료 시간이 그만큼 줄었다는 뜻은 아닙니다."
+    ],
+    "insight": "화면 작업의 성공률과 중단·승인 지점을 실제 업무로 시험하고, 음성 응답 지연과 전체 작업 시간을 따로 측정해 보세요.",
+    "url": "https://openai.com/index/meet-skydive/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/meet-skydive/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 3,
+    "day": "2026-12-15",
+    "category": "모델",
+    "priority": "A",
+    "published": "2026-12-11",
+    "title": "Cloudflare Clef 2, 다중 이미지와 빠른 구조화 판단 지원",
+    "summary": [
+      "Cloudflare가 12월 11일 Qwen4 혼합 전문가 구조를 사용한 Clef 2를 Workers AI에 제공하고 Apache 2.0 가중치를 공개했습니다.",
+      "입력 이미지는 요청당 최대 32개로 늘었으며 입력 100만 토큰당 0.24달러, 출력 무료라는 기존 요금을 유지합니다.",
+      "자체 평가에서 긴 입력의 중앙 응답 시간이 기존 Clef보다 1.9~2.7배 빨랐지만 모든 과제에서 우세한 것은 아닙니다. 입력 길이·질문 수·부하에 따른 실제 지연을 따로 확인해야 합니다."
+    ],
+    "insight": "분류와 업무 분기에서 정확도뿐 아니라 확신한 오답, 보류 비율, 요청당 전체 비용을 기존 모델과 비교하세요.",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 4,
+    "day": "2026-12-15",
+    "category": "모델 서빙",
+    "priority": "A",
+    "published": "",
+    "title": "ZAYA1.5, 하나의 모델로 토큰 초안과 검증을 수행",
+    "summary": [
+      "Zyphra의 ZAYA1.5-8B-Diffusion은 같은 가중치로 토큰 묶음을 제안하고 자기회귀 방식으로 검증하는 공개 모델입니다. 기본 88억 매개변수에 별도 초안 헤드를 더한 체크포인트는 약 95억 규모입니다.",
+      "공식 카드의 B200 시험에서 같은 가중치의 자기회귀 생성 대비 디코딩 속도는 단일 요청 2.1배, 동시 128개 요청 1.4배였습니다. 프롬프트 처리 시간을 포함한 전체 지연 수치가 아닙니다.",
+      "가속은 전용 vLLM 실행 구성이 필요하며 일반 Transformers 로딩은 자기회귀로 동작합니다. 텍스트 전용이고 장문 추론에서는 비교 모델보다 약한 결과도 있습니다."
+    ],
+    "insight": "단일 사용자 속도와 실제 동시 요청 처리량을 따로 측정하고, 기존 서빙 런타임이 초안 헤드를 사용하는지 확인하세요.",
+    "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 5,
+    "day": "2026-12-15",
+    "category": "모델 서빙",
+    "priority": "A",
+    "published": "2026-12-12",
+    "title": "NVIDIA SoloSpec 어댑터, 같은 기본 모델로 초안과 검증 공유",
+    "summary": [
+      "NVIDIA가 12월 12일 Qwen3.8-27B용 SoloSpec 초안 어댑터와 짝이 맞는 LiteTree 헤드를 공개했습니다. 별도 대형 초안 모델 없이 같은 기본 가중치를 공유합니다.",
+      "출시 카드의 GB200·코딩 프롬프트 71개·배치 1 시험에서 디코딩 처리량은 기준 대비 약 3.21~3.22배, 전체 처리량은 2.59배였습니다.",
+      "이 체크포인트는 두 번의 패스를 사용하는 구성입니다. 논문의 다른 설정이나 전체 평균을 출시 어댑터 결과와 섞지 않아야 하며 지원 환경과 기본 모델 리비전을 맞춰야 합니다."
+    ],
+    "insight": "토큰 수락 길이만으로 가속을 판단하지 말고 프롬프트 처리·동시성·메모리를 포함한 운영 지연을 비교하세요.",
+    "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 6,
+    "day": "2026-12-15",
+    "category": "생산성",
+    "priority": "B",
+    "published": "2026-12-10",
+    "title": "Gemini, 연결 앱 70개 이상으로 확대하고 건강 앱 연동 예고",
+    "summary": [
+      "구글은 12월 10일 Gemini의 연결 앱이 70개 이상으로 늘었다고 발표했습니다.",
+      "이번에 Any.do·ReadAI·GoDaddy·Hublocal·Realtor.com·Calm·Cost Plus Drugs를 추가해 일정·회의·사업·주거 관련 작업을 연결합니다.",
+      "Apple Health 등 건강 앱과의 연결은 추후 계획으로 안내됐으며 구체적인 제공일은 명시되지 않았습니다. 발표된 앱 수가 모든 계정의 즉시 사용 가능성을 뜻하지는 않습니다."
+    ],
+    "insight": "업무에 필요한 앱의 실제 계정별 제공 여부와 연결 권한을 확인하고, 조회와 외부 변경 작업의 승인 조건을 따로 정하세요.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 7,
+    "day": "2026-12-15",
+    "category": "연구",
+    "priority": "S",
+    "published": "",
+    "title": "Meta Universal Brain Model, 여러 뇌 측정 방식을 함께 학습",
+    "summary": [
+      "Meta 연구진이 뇌 활동을 예측하는 Universal Brain Model과 평가 도구를 공개했습니다. 연구는 다섯 종류의 측정 방식에 걸친 11만 3,000시간 자료를 사용했다고 설명합니다.",
+      "NeuralBench의 74개 과제로 기존 60개 모델을 비교하며, 서로 다른 측정 장치와 데이터셋을 통합하는 기반 모델을 지향합니다.",
+      "현재 공개된 초기 체크포인트는 전체 연구 자료의 일부로 학습됐고 큰 모델은 추가 공개 예정입니다. 연구 전체 성능을 내려받은 가중치의 성능으로 간주해서는 안 됩니다."
+    ],
+    "insight": "재현 평가에서는 논문 설정과 공개 체크포인트 버전을 분리하고, 대상 장치와 개인별 데이터에서 전이를 검증하세요.",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/facebookresearch/universal-brain"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 2
+  },
+  {
+    "id": 8,
+    "day": "2026-12-15",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-11",
+    "title": "테렌스 타오, AI 시대 수학자의 검증·설명 역할 논의",
+    "summary": [
+      "12월 11일 World Science Festival 대담에서 테렌스 타오와 브라이언 그린이 AI가 수학 연구의 역할 분담을 바꾸는 문제를 논의했습니다.",
+      "타오는 미래 수학자에게 연구 조율·검증·교육·설명이 중요한 일이 될 수 있다고 설명하고, AI가 연구 방향을 비슷하게 만드는 위험도 짚었습니다.",
+      "대담의 인지적 전환이라는 표현은 연구자의 전망입니다. 특정 모델의 모든 수학 능력이나 미해결 문제 해결을 검증한 실험 결과는 아닙니다."
+    ],
+    "insight": "연구 자동화의 성과 지표에 답을 얻는 속도와 함께 검증 가능성, 설명 품질, 탐색 방향의 다양성을 포함하세요.",
+    "url": "https://www.worldsciencefestival.com/videos/is-the-human-mind-ceding-center-stage/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.worldsciencefestival.com/videos/is-the-human-mind-ceding-center-stage/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 9,
+    "day": "2026-12-15",
+    "category": "비즈니스",
+    "priority": "B",
+    "published": "2026-12-10",
+    "title": "Sprout Social, AI 광고 인식과 사람 중심 콘텐츠 선호 조사 소개",
+    "summary": [
+      "Sprout Social은 12월 10일 발표한 2027년 전망에서 소비자의 AI 콘텐츠 인식과 직원·이용자가 만드는 콘텐츠를 주요 흐름으로 제시했습니다.",
+      "자사 2026년 4분기 조사 응답자의 61%는 AI가 만든 것으로 생각되는 광고를 자주 본다고 답했고, 그 응답자 중 약 40%는 AI 광고가 브랜드 인식에 부정적이라고 답했습니다.",
+      "이는 응답자의 인식 조사이며 광고의 실제 AI 제작 비율을 측정한 수치가 아닙니다. 서로 다른 분기와 질문의 비율을 같은 모집단 결과처럼 합쳐서는 안 됩니다."
+    ],
+    "insight": "AI 활용 여부만으로 성과를 예측하지 말고 브랜드 신뢰·콘텐츠 표시·사람의 검토 여부를 함께 시험하세요.",
+    "url": "https://sproutsocial.com/insights/social-media-trends/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://sproutsocial.com/insights/social-media-trends/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 10,
+    "day": "2026-12-15",
+    "category": "연구",
+    "priority": "S",
+    "published": "",
+    "title": "Meta 뇌 감각 디코더, 영화 시청 중 fMRI에서 장면의 의미 복원",
+    "summary": [
+      "Meta가 Universal Brain Model을 바탕으로 최대 30초의 fMRI에서 영상·소리·언어 내용을 복원하는 연구 원고와 데모를 공개했습니다.",
+      "공식 데모는 네 참여자가 각각 65시간 영상을 본 자료에 기반한 사전 계산 결과입니다. 세부 화면이나 단어를 정확히 재생하기보다 장면의 대략적인 의미를 복원합니다.",
+      "다른 사람의 자료로 학습한 디코더는 새 참여자에게 잘 전이되지 않았습니다. 실시간 독심술이나 임상 제품이 아니며 실행 코드는 논문 채택 뒤 공개할 예정입니다."
+    ],
+    "insight": "생성 결과의 그럴듯함과 실제 신호에 근거한 정확도를 분리하고, 개인별 추가 측정량과 재현 가능한 코드 공개 여부를 확인하세요.",
+    "url": "https://github.com/facebookresearch/brain-perception-decoder",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/facebookresearch/brain-perception-decoder",
+      "https://aidemos.atmeta.com/brain-perception-decoder/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 2
+  },
+  {
+    "id": 11,
+    "day": "2026-12-15",
+    "category": "연구",
+    "priority": "S",
+    "published": "2026-12-12",
+    "title": "OpenAI, 수학 연구 원고 12편 추가…검증 단계 구분 필요",
+    "summary": [
+      "OpenAI의 공개 수학 저장소는 12월 12일 초월수론·디오판토스 문제·확장 리만 가설 관련 연구 원고 12편을 추가했다고 기록했습니다.",
+      "저장소는 공개하지 않은 내부 모델이 만든 원고와 일부 형식 증명 자료를 제공합니다. 모든 결과가 같은 검증 단계에 있거나 Lean 형식화를 갖춘 것은 아닙니다.",
+      "OpenAI는 이를 완성된 학술 논문보다 원시 연구 자료로 설명하며 수학계의 검토를 요청합니다. 원고 공개와 난제의 확정 해결은 구분해야 합니다."
+    ],
+    "insight": "AI 연구 성과를 평가할 때 원고·형식화된 명제·검증 범위·전문가 검토를 각각 기록하고 재현 가능한 산출물을 우선 확인하세요.",
+    "url": "https://github.com/openai/math/blob/main/history.md",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/openai/math/blob/main/history.md",
+      "https://github.com/openai/math"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 12,
+    "day": "2026-12-15",
+    "category": "모델",
+    "priority": "B",
+    "published": "2026-09-15",
+    "title": "재검토: Jev, 문장 생성 대신 확률이 붙은 구조화 결정 제공",
+    "summary": [
+      "TypeSafe가 9월 15일 조기 접근으로 발표한 Jev는 비정형 입력을 받아 미리 정의한 선택지와 형식의 결정을 반환합니다. 이번 항목은 초기 발표의 재검토입니다.",
+      "출력에 확률과 신뢰도를 붙이고 병렬 판단을 수행해 분류·라우팅·점수화에 사용하는 구조를 제안합니다.",
+      "발표문의 지연 수치는 제한된 서비스 위치와 시험 조건에 기반합니다. 형식 오류를 줄이는 설계가 의미상 오답이나 운영 환경의 확률 보정을 자동으로 해결하는 것은 아닙니다."
+    ],
+    "insight": "생성형 모델이 필요한 단계와 선택지만 판단하면 되는 단계를 나누고, 실제 자료에서 보류 임계값과 보정 상태를 평가하세요.",
+    "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://typesafe.ai/blog/introducing-system-one-models-and-jev"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 13,
+    "day": "2026-12-15",
+    "category": "안전·사회",
+    "priority": "A",
+    "published": "2026-12-10",
+    "title": "Anthropic, 49만 명의 AI 이용 기대와 우려 분석 공개",
+    "summary": [
+      "Anthropic이 12월 10일 180개국에서 수집한 49만 74건의 이용자 인터뷰 분석을 공개했습니다. 조사는 9월 29일부터 10월 7일까지 진행됐습니다.",
+      "분석은 AI의 접근성·일자리·안전과 개발 속도를 둘러싼 기대와 우려를 함께 다루며, 지역과 소득 수준에 따라 강조점이 달랐다고 설명합니다.",
+      "참여자는 자발적으로 응한 Claude 이용자이므로 전체 인구를 대표하는 여론조사로 해석할 수 없습니다. 별도 동의한 18만 7,098건만 공개 자료에 포함됩니다."
+    ],
+    "insight": "제품 조사에서는 응답자 모집 방식과 이용자 구성을 수치 옆에 표시하고, 이용 경험이 없는 집단의 의견도 별도로 수집하세요.",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 14,
+    "day": "2026-12-15",
+    "category": "자동화",
+    "priority": "B",
+    "published": "2026-12-11",
+    "title": "음성 사전 인터뷰 사례, 응답자 확인과 ERP 운영 연결",
+    "summary": [
+      "지피터스의 12월 11일 사례 글은 임원 교육 사전 인터뷰를 일곱 문항의 음성·선택형 응답으로 바꾸고 14명 전원이 제출했다고 보고합니다.",
+      "서버에서 이름과 숫자를 가린 뒤 Claude가 요약하며, 필요한 경우 한 번 되묻고 네 줄 확인 카드를 응답자가 검토한 뒤 제출하도록 설계했습니다.",
+      "이후 개인 링크·응답 시트·제출 집계를 ERP에 연결했습니다. 단일 교육 과정의 자가 보고 사례이므로 전사 생산성 개선이나 일반적인 응답률 효과로 확대 해석할 수 없습니다."
+    ],
+    "insight": "모델 요약 뒤의 본인 확인과 담당자용 화면을 함께 설계하고, 음성 인식 단계부터 데이터가 어디로 전달되는지 점검하세요.",
+    "url": "https://www.gpters.org/ax-education/post/%EC%9E%84%EC%9B%90-%EC%82%AC%EC%A0%84-%EC%9D%B8%ED%84%B0%EB%B7%B0%EB%A5%BC-%EC%9D%8C%EC%84%B1-%EB%8C%80%ED%99%94%ED%98%95%EC%9C%BC%EB%A1%9C-%EB%B0%94%EA%BE%BC-%EC%88%9C%EC%84%9C-stt-%EA%B3%A0%EB%A5%B8-%EC%9D%B4%EC%95%BC%EA%B8%B0%EA%B9%8C%EC%A7%80-mxi81ghv",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.gpters.org/ax-education/post/%EC%9E%84%EC%9B%90-%EC%82%AC%EC%A0%84-%EC%9D%B8%ED%84%B0%EB%B7%B0%EB%A5%BC-%EC%9D%8C%EC%84%B1-%EB%8C%80%ED%99%94%ED%98%95%EC%9C%BC%EB%A1%9C-%EB%B0%94%EA%BE%BC-%EC%88%9C%EC%84%9C-stt-%EA%B3%A0%EB%A5%B8-%EC%9D%B4%EC%95%BC%EA%B8%B0%EA%B9%8C%EC%A7%80-mxi81ghv"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 15,
+    "day": "2026-12-15",
+    "category": "평가",
+    "priority": "A",
+    "published": "2026-12-08",
+    "title": "기업 챗봇 평가, 정답 여부와 실제 해결률의 차이 확인",
+    "summary": [
+      "셀렉트스타가 11월 국내 기업 61곳의 챗봇에 3,050개 질문을 던지고 채점 가능한 답변 3,001개를 공식 안내와 비교한 결과를 12월 8일 공개했습니다.",
+      "공식 안내와 맞는 내용을 채팅 안에서 충분히 제공한 직접 해결률은 36.2%였습니다. 25.7%의 불일치 범주에는 사실 오류뿐 아니라 질문을 해결하지 않고 끝난 답도 포함됩니다.",
+      "질문 범위는 기업마다 달랐고 고객별 계좌 조회나 상담원 처리가 필요한 업무는 제외했습니다. 이 결과만으로 특정 기술의 우열이나 모든 고객 문의의 해결률을 단정할 수 없습니다."
+    ],
+    "insight": "정확성과 완결성을 별도 지표로 관리하고, 링크만 안내하거나 필요한 조건을 빠뜨린 답을 회귀 평가에 넣으세요.",
+    "url": "https://selectstar.ai/blog/insight/corporate-ai-chatbot-answer-quality-2026/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://selectstar.ai/blog/insight/corporate-ai-chatbot-answer-quality-2026/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 16,
+    "day": "2026-12-15",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-11",
+    "title": "[프리프린트] Lento 1.0, 간결한 실행 인터페이스로 로봇 에이전트 평가",
+    "summary": [
+      "Lento 1.0은 Qwen3.8-27B에 약 6,600개 시뮬레이션 궤적을 지도학습하고, 로봇이 쓸 행동 인터페이스를 간결하게 구성한 연구입니다. 최초 제출일은 12월 11일, HF Daily 소개일은 12월 14일입니다.",
+      "저자들은 여덟 시뮬레이션 벤치마크와 세 실제 로봇에서 평가했습니다. 보고한 0.89초 지연은 네트워크 지연을 제외한 값이며 실제 작업의 전체 완료 시간을 뜻하지 않습니다.",
+      "강화학습이나 실제 로봇 학습 자료 없이 얻은 결과지만, 평행 그리퍼 중심의 작업 범위와 접촉·변형 물체·통신 제약이 남습니다. 동료 심사를 마친 결과로 간주할 수 없는 프리프린트입니다."
+    ],
+    "insight": "모델 크기를 늘리기 전에 도구 인터페이스와 실행 실패 복구를 정리하고, 실제 네트워크와 작업 성공률을 포함해 재평가하세요.",
+    "url": "https://arxiv.org/abs/2612.18627",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.18627",
+      "https://arxiv.org/html/2612.18627v1"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 17,
+    "day": "2026-12-15",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-09",
+    "title": "[프리프린트] StreamJIT, 영상 이해와 응답 시점을 분리한 실시간 에이전트",
+    "summary": [
+      "StreamJIT는 실시간 영상을 계속 이해하는 단계와 응답을 전달할 시점을 고르는 단계를 분리합니다. 최초 제출일은 12월 9일이며 HF Daily에는 12월 14일 소개됐습니다.",
+      "저자들의 JITRespond 평가 53개 영상·77개 요청에서 응답 시점과 횟수 관련 지표가 38.96%로, 비교한 Qwen3-VL-4B의 15.58%보다 높았습니다.",
+      "이 지표는 답변 내용의 사실 정확도를 평가하지 않으며 반복 알림 과제에는 약점이 남습니다. 전용 학습을 하지 않은 비교 모델과의 차이 및 작은 평가 표본을 함께 봐야 하는 프리프린트입니다."
+    ],
+    "insight": "실시간 도우미는 내용 정확도·알림 시점·불필요한 발화 빈도를 따로 측정하고, 아무 말도 하지 않아야 하는 상황을 평가에 포함하세요.",
+    "url": "https://arxiv.org/abs/2612.15490",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.15490",
+      "https://arxiv.org/html/2612.15490v1"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 18,
+    "day": "2026-12-15",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-11",
+    "title": "[프리프린트] CoWISE, 에이전트와 세계 예측 모델을 공동 학습",
+    "summary": [
+      "CoWISE는 에이전트와 세계 모델이 기본 가중치를 공유하며 행동의 결과를 예측하는 표현을 함께 학습하는 방법입니다. 최초 제출일은 12월 11일, HF Daily 소개일은 12월 14일입니다.",
+      "정확한 다음 화면을 복원하는 대신 텍스트·코드 등 과제 수행에 유용한 예측 표현을 사용하고, 70억·90억 규모 모델을 네 벤치마크에서 평가했습니다.",
+      "보고된 성과는 텍스트 기반 시뮬레이션 환경에 한정됩니다. 강한 외부 모델을 이용한 초기 자료 구성과 작은 모델 규모라는 조건이 있어 실제 웹 작업으로의 일반화는 추가 검증이 필요한 프리프린트입니다."
+    ],
+    "insight": "세계 모델의 묘사 정밀도보다 계획의 성공률과 실패 예측의 유용성을 측정하고, 실제 환경 변화에 대한 전이 평가를 별도로 설계하세요.",
+    "url": "https://arxiv.org/abs/2612.18226",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.18226",
+      "https://arxiv.org/html/2612.18226v1"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
   }
 ]</script>
   <script id="mustReadSeed" type="application/json">{
@@ -8665,7 +9072,36 @@
     }
   ],
   "2026-12-13": [],
-  "2026-12-14": []
+  "2026-12-14": [],
+  "2026-12-15": [
+    {
+      "newsKey": "2026-12-13:12",
+      "publisherCount": 6,
+      "relatedNewsKeys": []
+    },
+    {
+      "newsKey": "2026-12-10:4",
+      "publisherCount": 3,
+      "relatedNewsKeys": []
+    },
+    {
+      "newsKey": "2026-12-15:7",
+      "publisherCount": 3,
+      "relatedNewsKeys": [
+        "2026-12-15:10"
+      ]
+    },
+    {
+      "newsKey": "2026-12-12:2",
+      "publisherCount": 2,
+      "relatedNewsKeys": []
+    },
+    {
+      "newsKey": "2026-12-12:10",
+      "publisherCount": 2,
+      "relatedNewsKeys": []
+    }
+  ]
 }</script>
   <script src="./app.js?v=227a91de24f7f073" type="module"></script>
 </body>
