@@ -6592,7 +6592,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 6,
@@ -7355,7 +7355,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 6
+    "coverageCount": 7
   },
   {
     "id": 3,
@@ -7893,7 +7893,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 6
+    "coverageCount": 9
   },
   {
     "id": 13,
@@ -8377,7 +8377,8 @@
       "https://openai.com/index/meet-skydive/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 8
   },
   {
     "id": 3,
@@ -8405,7 +8406,7 @@
     "id": 4,
     "day": "2026-12-15",
     "category": "모델 서빙",
-    "priority": "A",
+    "priority": "S",
     "published": "",
     "title": "ZAYA1.5, 하나의 모델로 토큰 초안과 검증을 수행",
     "summary": [
@@ -8421,7 +8422,8 @@
       "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": false
+    "publicationVerified": false,
+    "coverageCount": 2
   },
   {
     "id": 5,
@@ -8736,6 +8738,409 @@
     "sourceUrls": [
       "https://arxiv.org/abs/2612.18226",
       "https://arxiv.org/html/2612.18226v1"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2026-12-16",
+    "category": "정책",
+    "priority": "S",
+    "published": "2026-12-09",
+    "title": "미 하원 TRACE 법안, 일부 AI 모델 유통 플랫폼의 이용자 등록 제안",
+    "summary": [
+      "12월 9일 발의된 H.R.11301 TRACE Act는 적용 대상 AI 모델을 올리거나 내려받는 이용자의 정보를 플랫폼이 수집·보관하도록 제안합니다.",
+      "다운로더의 기본 신원·소속 확인과 업로더의 신원 확인을 구분하며, 수집 정보의 광고·모델 학습 이용을 금지하는 보호 조항도 담았습니다.",
+      "확인한 원문은 하원 발의안이며 위원회에 회부된 단계입니다. 이미 시행되는 법이 아니고 적용 모델의 기준도 후속 규정 대상으로 남아 있습니다."
+    ],
+    "insight": "오픈 모델 배포 조직은 입법 진행과 적용 범위를 추적하세요. 아직 확정되지 않은 요구를 현행 의무로 안내하지 않는 것이 중요합니다.",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xhtml/BILLS-119hr11301ih.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xhtml/BILLS-119hr11301ih.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 2,
+    "day": "2026-12-16",
+    "category": "모델",
+    "priority": "S",
+    "published": "2026-12-14",
+    "title": "딥시크, 병렬 도구 사용을 강화한 V4.1 Flash 1214 공개",
+    "summary": [
+      "딥시크가 12월 14일 웹·앱·API에 V4.1 Flash 1214를 적용했으며 기존 deepseek-flash 호출 방식과 가격을 유지한다고 안내했습니다.",
+      "도구 호출과 병렬 작업을 개선했고, NVIDIA와 Ascend 950DT를 함께 사용해 학습했다고 밝혔습니다.",
+      "회사 발표의 Terminal-Bench 4.1 점수는 Claude Code 하네스에서 61.1입니다. OSWorld 결과도 제한된 오프라인 표본이므로 일반 업무의 성공률로 확대하면 안 됩니다."
+    ],
+    "insight": "같은 도구와 실행 예산으로 자체 회귀 평가를 해보세요. 모델 점수와 하네스 효과를 분리해 비용·완료율을 비교하는 것이 좋습니다.",
+    "url": "https://api-docs.deepseek.com/updates/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://api-docs.deepseek.com/updates/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 3
+  },
+  {
+    "id": 3,
+    "day": "2026-12-16",
+    "category": "에이전트",
+    "priority": "S",
+    "published": "",
+    "title": "구글, 한국 포함 4개국에 무료 개인 제미나이 에이전트 공개",
+    "summary": [
+      "구글이 미국·캐나다·호주·한국에 하나의 연속 대화로 일정을 관리하고 일을 맡기는 새 Gemini Agent를 무료로 공개했습니다.",
+      "모바일·웹·macOS·Windows에서 받은편지함과 일정의 중요 변화를 알려 주며, 백그라운드 웹 작업은 격리된 가상 머신에서 실행합니다.",
+      "메시지 전송과 구매 같은 중요한 행동은 승인을 받습니다. 전화와 결제의 지원 국가는 별도이므로 한국에서 모든 기능이 제공된다고 보시면 안 됩니다."
+    ],
+    "insight": "상시 비서 도입 전 연결 앱별 접근 범위, 실행 내역 확인, 중요한 행동의 승인 과정을 실제 업무로 검증해 보세요.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 8
+  },
+  {
+    "id": 4,
+    "day": "2026-12-16",
+    "category": "모델 서빙",
+    "priority": "A",
+    "published": "2026-12-08",
+    "title": "vLLM 0.35.0, 기본 실행 환경과 모델 서빙 지원 확대",
+    "summary": [
+      "vLLM 0.35.0은 12월 8일 공개됐으며, 릴리스 노트는 571명의 기여자와 1,709개 커밋을 집계했습니다.",
+      "기본 배포 이미지가 Python 3.14로 이동하고 CUDA 13.2.1·ROCm 10.1을 채택하며, Kimi K3.1 Pro 등 여러 모델의 서빙 지원을 확대했습니다.",
+      "대규모 서빙과 준비 상태 확인 기능을 개선하고 보안 보강 24건을 포함했습니다. 성능 향상 수치는 특정 모델·하드웨어·동시성 조건의 결과입니다."
+    ],
+    "insight": "업그레이드 전 Python·드라이버 호환성과 실제 모델의 지연·처리량을 점검하세요. 보안 수정과 성능 변경을 함께 회귀 검사하는 것이 좋습니다.",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 5,
+    "day": "2026-12-16",
+    "category": "멀티모달",
+    "priority": "A",
+    "published": "2026-12-10",
+    "title": "구글, 실시간·장시간 녹음용 Gemini Transcribe 1 공개",
+    "summary": [
+      "구글이 12월 10일 실시간용 Transcribe Live 1과 배치용 Transcribe 1을 공개했습니다. 각각 88개와 93개 언어를 지원합니다.",
+      "배치 모델은 최대 8시간 녹음과 단어별 시각 정보를 지원하며, 최대 8명 화자 구분은 15분 미만 녹음에 적용됩니다.",
+      "최대 1,000개 전문 용어를 제공할 수 있고 Gemini API·AI Studio에서 이용할 수 있습니다. 정확도와 처리 속도 개선은 발표된 평가 조건에 따른 결과입니다."
+    ],
+    "insight": "한국어·잡음·전문 용어가 포함된 실제 음성으로 오류율을 확인하세요. 긴 녹음 지원과 화자 분리의 길이 제한을 혼동하지 않는 것이 좋습니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 6,
+    "day": "2026-12-16",
+    "category": "개발 도구",
+    "priority": "A",
+    "published": "2026-12-08",
+    "title": "Pydantic AI 2.80.0, 브라우저·도구 데이터 경계 보안 수정",
+    "summary": [
+      "Pydantic AI의 12월 8일자 2.80.0 변경 기록에는 브라우저 접근 제어와 도구·파일 데이터 처리에 관한 보안 수정이 포함됐습니다.",
+      "영향받는 구성은 기능과 패키지에 따라 다르며, 관련 하네스의 수정 버전은 0.80.0입니다. 일부 1.x 계열 수정도 따로 안내합니다.",
+      "Gemini 4 Live 지원과 이력 처리·지속 실행 기능도 추가됐습니다. 브라우저 보호의 범위에는 한계가 있어 릴리스의 운영상 완화 지침을 함께 확인해야 합니다."
+    ],
+    "insight": "설치된 패키지와 사용 중인 어댑터를 먼저 대조하고, 최소 권한·망 경계·출력 데이터 검사를 포함해 업데이트를 검증해 보세요.",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 7,
+    "day": "2026-12-16",
+    "category": "인프라",
+    "priority": "A",
+    "published": "2026-12-10",
+    "title": "Grafana, 관측 데이터용 27B 공개 가중치 모델 O11y-1 Flash 소개",
+    "summary": [
+      "Grafana가 12월 10일 관측 데이터 작업에 맞춰 미세 조정한 270억 매개변수 모델 O11y-1 Flash를 공개했습니다.",
+      "Apache 2.0 가중치를 직접 서빙하고 Grafana MCP 서버에 연결해 데이터 탐색·쿼리·대시보드 초안 작성을 돕도록 설계했습니다.",
+      "연구·개발 목적의 자체 호스팅 모델이며 Grafana Cloud에서 제공되거나 Grafana Assistant에 사용되는 모델은 아닙니다. 결과는 실행 전에 검증해야 합니다."
+    ],
+    "insight": "읽기 범위를 좁힌 관측 환경에서 먼저 평가해 보세요. 자동 변경보다 쿼리와 대시보드 초안의 정확성부터 검증하는 편이 좋습니다.",
+    "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 8,
+    "day": "2026-12-16",
+    "category": "생산성",
+    "priority": "S",
+    "published": "",
+    "title": "Gemini Notebook, 근거 인용과 복잡한 질의 처리 개선",
+    "summary": [
+      "구글이 Gemini Notebook에 Gemini 4 추론 모델을 적용해 다문서 종합과 수치 계산·근거 인용을 개선했다고 발표했습니다.",
+      "회사 NotebookBench 평가에서 환각은 93% 줄고 인용 빈도는 21% 늘었습니다. 복잡한 질의는 33% 이상 빨라졌다는 설명이며 모든 자료에서 같은 결과를 보장하지는 않습니다.",
+      "모델 개선은 Google AI 구독자에게 제공하고 웹 검색을 끄는 설정은 전체 이용자에게 제공합니다. 더 빠른 Decisions API 라우팅은 향후 제공 계획으로 구분했습니다."
+    ],
+    "insight": "내부 문서만 사용하는 설정과 숫자의 근거를 직접 점검해 보세요. 공급자 평가 수치를 자체 문서의 정확도와 동일시하지 않는 것이 좋습니다.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 2
+  },
+  {
+    "id": 9,
+    "day": "2026-12-16",
+    "category": "생산성",
+    "priority": "S",
+    "published": "2026-12-14",
+    "title": "클로드, 자연어로 만드는 휴대폰 홈 화면 위젯 베타 공개",
+    "summary": [
+      "앤트로픽이 12월 14일 대화로 홈 화면 위젯을 만드는 기능을 Pro·Max·Ultra 이용자에게 베타로 공개했습니다.",
+      "연결한 앱 하나 또는 허용된 웹사이트의 정보를 표시하며, iOS 26.4 이상과 Android 12 이상에서 이용할 수 있습니다.",
+      "업데이트는 보통 15~60분 간격이며 앱을 닫아도 사용량이 발생합니다. 7일 동안 열지 않으면 일시 중지되고, 건강·금융 연결과 위젯 공유에는 제한이 있습니다."
+    ],
+    "insight": "주요 업무 상태를 한눈에 볼 수 있지만 실시간 경보로 가정하지 마세요. 갱신 주기와 사용량을 함께 점검해 보세요.",
+    "url": "https://claude.com/resources/articles/make-widgets",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://claude.com/resources/articles/make-widgets"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 4
+  },
+  {
+    "id": 10,
+    "day": "2026-12-16",
+    "category": "MCP",
+    "priority": "B",
+    "published": "",
+    "title": "Allo, Claude Duet에서 업무 전화·문자 확인과 회신 연결",
+    "summary": [
+      "Allo의 Claude Duet 연결은 업무용 번호의 부재중 전화·통화 요약·문자를 확인하고 회신을 준비할 수 있게 합니다.",
+      "Allo Business 또는 Ultra와 지원되는 Claude Duet 요금제가 필요하며, 발신 전화는 현재 미국으로 제한됩니다.",
+      "통화·문자를 보내기 전 대상과 내용을 확인받지만 읽기에는 별도 승인이 필요하지 않습니다. 접근은 연결 시 부여한 권한에 따릅니다."
+    ],
+    "insight": "고객 연락의 승인 단계와 연락 가능 시간, 통화 데이터의 접근 범위를 먼저 점검해 보세요. 국가별 발신 가능 여부도 별도로 확인하세요.",
+    "url": "https://www.withallo.com/integrations/claude-duet",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.withallo.com/integrations/claude-duet"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 11,
+    "day": "2026-12-16",
+    "category": "멀티모달",
+    "priority": "S",
+    "published": "2026-12-14",
+    "title": "Kling 4.5 Preview, 최대 45초 영상과 초안 모드 공개",
+    "summary": [
+      "Kling이 12월 14일 구독자용 4.5 Preview를 공개하고 일부 기업·개발자에게 API 접근을 제공한다고 밝혔습니다.",
+      "한 번에 최대 45초 영상을 만들고 최대 16,000토큰의 상세 지시를 처리하며, MCP와 CLI 지원도 안내했습니다.",
+      "480p 초안 모드에서 구도를 비교한 뒤 1080p 결과를 제작할 수 있습니다. 아직 프리뷰이며 일관성과 연출 품질은 제작사 설명이므로 실제 작업에서 확인해야 합니다."
+    ],
+    "insight": "저해상도 초안의 수정 비용과 최종 영상의 인물·음성 일관성을 함께 평가해 보세요. API 접근 범위와 프리뷰 상태를 일정에 반영하세요.",
+    "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 12,
+    "day": "2026-12-16",
+    "category": "개발 도구",
+    "priority": "A",
+    "published": "",
+    "title": "Beacon, 여러 코딩 하네스의 실행 이력을 재사용 가능한 기억으로 연결",
+    "summary": [
+      "Beacon은 Claude Code·Cursor·Codex 등 여러 코딩 하네스의 세션 이력을 모아 다음 작업에 활용하는 공개 소스 기억 계층입니다.",
+      "작업 흐름과 수정·디버깅 패턴을 정리해 MCP 또는 Agent Skills로 재사용하고, 실행 이력과 도구·승인 기록을 함께 살펴볼 수 있습니다.",
+      "로컬 중심 저장을 지원하지만 대화와 명령·편집 등 폭넓은 이력을 수집합니다. 설치 경로에 따라 클라우드 연결 선택이 있으므로 데이터 목적지를 확인해야 합니다."
+    ],
+    "insight": "도입 전 수집 범위와 민감 정보 보존 정책을 정하고, 검토된 지식만 공유하도록 구성해 보세요. 이번 확인은 문서 검토이며 실제 성능 측정은 아닙니다.",
+    "url": "https://github.com/asymptote-labs/agent-beacon",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/asymptote-labs/agent-beacon"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 13,
+    "day": "2026-12-16",
+    "category": "산업",
+    "priority": "S",
+    "published": "2026-12-14",
+    "title": "Cloudflare, AI 기업과 7년간 86억 달러 이상 인프라 계약 발표",
+    "summary": [
+      "Cloudflare가 12월 14일 이름을 공개하지 않은 미국 AI 기업과 7년간 86억 달러 이상의 계약을 체결했다고 발표했습니다.",
+      "발표 금액은 CPU 중심 인프라 79억 달러와 클라우드 서비스 7억5,000만 달러 이상을 포함하며 에이전트 실행 수요를 배경으로 설명했습니다.",
+      "이는 장기 계약의 총 규모이며 한 분기의 매출이나 이미 인식된 수익이 아닙니다. 미래 에이전트 수요 전망도 확정된 실적으로 구분해서 보셔야 합니다."
+    ],
+    "insight": "에이전트 비용 계획에는 모델 호출 외에 CPU 실행·네트워크·격리 환경 비용을 함께 넣어 보세요. 계약 규모만으로 실제 이용량을 추정하지 마세요.",
+    "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 14,
+    "day": "2026-12-16",
+    "category": "안전·사회",
+    "priority": "A",
+    "published": "2026-12-14",
+    "title": "OpenAI, AI 연구 자동화 속 인간의 이해와 책임 유지 방침 설명",
+    "summary": [
+      "OpenAI가 12월 14일 AI 연구 결과를 사람이 이해하고 검증할 수 있도록 유지하는 연구·운영 방향을 공개했습니다.",
+      "사람이 실험 근거와 안전성 판단을 설명할 책임을 갖고, 모델의 설명 능력·해석 가능성·연구 감독 도구를 개선하겠다고 밝혔습니다.",
+      "인간 판단이 빠진 완전한 재귀적 자기 개선을 추구하지 않는다고 설명했습니다. 이해와 검증의 격차를 측정하고 감속 기준으로 연결하는 방법은 남은 연구 과제입니다."
+    ],
+    "insight": "연구 자동화 평가에 산출물 성능뿐 아니라 근거 추적 가능성과 사람이 재현·검토할 수 있는 비율을 포함해 보세요.",
+    "url": "https://openai.com/index/preserving-human-understanding/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/preserving-human-understanding/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 15,
+    "day": "2026-12-16",
+    "category": "정책",
+    "priority": "A",
+    "published": "2026-12-14",
+    "title": "딘 볼, 프런티어 AI 위험 관리에 보험과 독립 평가 활용 제안",
+    "summary": [
+      "딘 볼이 12월 14일 OpenAI 사이트에 공개한 글에서 프런티어 AI의 위험을 보험과 손실 예방 절차로 관리하는 방안을 제안했습니다.",
+      "보험자가 독립 평가자를 선정하고 개발 조직의 운영 통제를 평가하도록 해 위험 감소에 경제적 유인을 줄 수 있다는 구상입니다.",
+      "글은 저자의 개인 견해이며 OpenAI의 공식 입장이나 시행 정책이 아닙니다. 해당 위험을 다루는 보험 시장도 아직 형성돼야 할 과제로 설명합니다."
+    ],
+    "insight": "보험 도입 여부와 별개로 모델 평가 근거·운영 통제·사고 대응 기록을 정리해 두면 외부 위험 평가에 활용할 수 있습니다.",
+    "url": "https://openai.com/index/is-insurance-the-answer/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/is-insurance-the-answer/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 16,
+    "day": "2026-12-16",
+    "category": "평가",
+    "priority": "A",
+    "published": "2026-12-11",
+    "title": "OpenPhysics-Bench, 실제 물리학 연구 진전을 평가하는 공개 벤치마크",
+    "summary": [
+      "12월 11일 최초 제출된 프리프린트는 7개 물리학 분야의 50개 과제와 그중 41개 미해결 연구 과제를 포함한 OpenPhysics-Bench를 제안합니다.",
+      "20개 모델·하네스 조합을 최대 6시간씩 총 1,200회 실행했고, 저자들은 미해결 과제 41개 중 30개에서 진전을 보고했습니다. 모든 문제가 완전히 해결됐다는 의미는 아닙니다.",
+      "프로그램 검증과 전문가 검토·실행 이력 감사를 결합하지만 준비된 검증 가능 과제에 한정됩니다. HF 소개일은 12월 15일이며 일반적인 자율 과학 능력의 입증과는 구분해야 합니다."
+    ],
+    "insight": "연구 에이전트 평가에 최종 점수뿐 아니라 검증 가능한 산출물·시간·비용과 하네스 설정을 함께 남겨 보세요.",
+    "url": "https://arxiv.org/abs/2612.18501",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.18501"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 17,
+    "day": "2026-12-16",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-11",
+    "title": "CAMEL Framework, 상태·도구·협업을 결합한 다중 에이전트 프레임워크",
+    "summary": [
+      "12월 11일 최초 제출된 프리프린트는 상태를 유지하는 에이전트와 도구·기억·협업 실행을 조합하는 CAMEL Framework를 체계화했습니다.",
+      "여러 응용과 벤치마크를 통해 다중 에이전트 구성과 환경·학습 확장의 사례를 제시하며, 재사용 가능한 모듈과 사람의 개입 구조를 설명합니다.",
+      "저자들은 에이전트 확장의 정량적 법칙을 엄밀히 입증한 것은 아니라고 명시했습니다. 도구 오류의 연쇄와 유료 API 재현성도 한계이며 HF 소개일은 12월 15일입니다."
+    ],
+    "insight": "에이전트를 늘리기 전에 단일 에이전트 기준선과 같은 예산에서 비교하고, 중간 상태·실패 전파·사람의 개입 지점을 관측해 보세요.",
+    "url": "https://arxiv.org/abs/2612.18082",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.18082"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 18,
+    "day": "2026-12-16",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-14",
+    "title": "FLEx, 실패한 시도를 활용해 추론 시 탐색의 다양성 개선",
+    "summary": [
+      "12월 14일 최초 제출된 Thanks for Failing 프리프린트는 추가 학습 없이 이전 실패를 대조 정보로 활용하는 FLEx 디코딩 방법을 제안합니다.",
+      "8개 모델 구성과 수학·코딩·지시 준수의 6개 평가에서, 첫 8회 안에 검증된 해답을 찾는 평균 비율이 독립 샘플링 42.81%에서 46.15%로 3.34%포인트 높아졌습니다.",
+      "검증 가능한 정답 피드백과 모델 출력 분포 접근이 필요합니다. 같은 시도 횟수가 같은 계산 비용을 뜻하지 않으며 일반 업무 에이전트로의 전이는 별도 검증 대상입니다. HF 소개일은 12월 15일입니다."
+    ],
+    "insight": "실패 내용을 단순히 다음 프롬프트에 덧붙이는 기준선과 비교해 보세요. 정답 검증기의 신뢰도와 추가 추론 비용을 함께 측정하는 것이 좋습니다.",
+    "url": "https://arxiv.org/abs/2612.21487",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.21487"
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
