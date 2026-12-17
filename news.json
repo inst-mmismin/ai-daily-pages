@@ -7356,7 +7356,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 7
+    "coverageCount": 8
   },
   {
     "id": 3,
@@ -9570,6 +9570,409 @@
     "linkStatus": "found",
     "sourceUrls": [
       "https://arxiv.org/abs/2612.11004"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2026-12-18",
+    "category": "MCP",
+    "priority": "A",
+    "published": "2026-11-05",
+    "title": "Streamlit, 실험적 HTTP·MCP 앱 접근과 반응형 그리드 제공",
+    "summary": [
+      "Streamlit의 2026년 릴리스 기록은 11월 5일 버전 1.67에서 반응형 그리드와 실험적 에이전트 접근 기능을 안내합니다. 이번 소개를 12월의 신규 출시로 바꾸어 표기하지 않았습니다.",
+      "공식 문서는 에이전트가 위젯 값을 보내고 실행 결과를 구조화된 페이지로 받는 HTTP API와 MCP 연결을 설명합니다. 기존 앱의 계산과 접근 제어를 재사용할 수 있습니다.",
+      "에이전트 API는 기본적으로 꺼져 있고 실험적 상태입니다. 요청마다 앱과 콜백이 실행되므로 부수 효과를 확인해야 하며, 이후 API·설정 변경 가능성도 남아 있습니다."
+    ],
+    "insight": "대시보드를 에이전트 도구로 연결할 때 조회 작업과 변경 작업을 구분하고 반복 요청의 영향을 검사하세요. 운영 도입 전 버전을 고정해 호환성을 확인하는 편이 좋습니다.",
+    "url": "https://docs.streamlit.io/develop/quick-reference/release-notes/2026",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://docs.streamlit.io/develop/quick-reference/release-notes/2026",
+      "https://docs.streamlit.io/develop/concepts/configuration/agent-api-mcp"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 2,
+    "day": "2026-12-18",
+    "category": "모델 서빙",
+    "priority": "B",
+    "published": "2026-12-10",
+    "title": "Roboflow, 엣지 장치용 RF-DETR Atto·Femto·Pico 소개",
+    "summary": [
+      "Roboflow는 12월 10일 RF-DETR의 소형 Atto·Femto·Pico 모델을 소개했습니다. 정확도 일부를 속도와 자원 효율로 교환하는 선택지입니다.",
+      "회사는 Jetson Orin Nano Super에서 12개 카메라 영상을 처리한 실험을 제시했습니다. Atto는 영상당 약 30프레임을 유지했지만 이는 지정 하드웨어와 영상 조건의 결과입니다.",
+      "모델별 정확도와 지연 시간이 달라 대상 크기·카메라 수에 맞춰 선택해야 합니다. 공개 성능표를 모든 엣지 장치와 현장의 보장 수치로 적용할 수는 없습니다."
+    ],
+    "insight": "검출 정확도뿐 아니라 추적 ID 전환, 전체 영상 처리량과 전력 사용을 함께 비교하세요. 상용 배포에는 모델별 라이선스 조건도 확인할 필요가 있습니다.",
+    "url": "https://roboflow.com/blog/rf-detr-atto-femto-pico-edge",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://roboflow.com/blog/rf-detr-atto-femto-pico-edge"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 3,
+    "day": "2026-12-18",
+    "category": "멀티모달",
+    "priority": "S",
+    "published": "2026-12-16",
+    "title": "Meta, 참조 자료를 활용하는 Muse Image 2·Video 2 발표",
+    "summary": [
+      "Meta는 12월 16일 Muse Image 2와 Video 2를 발표하고 Muse 및 Meta Model API에서의 제공을 안내했습니다.",
+      "Video 2는 이미지·영상·오디오 참조를 활용해 최대 30초 영상을 생성하며, 이전 영상의 마지막 구간을 바탕으로 후속 장면을 이어 만드는 흐름을 지원합니다.",
+      "이미지와 영상을 함께 다루는 제작 기능이 확대됐지만 품질과 일관성은 입력 자료와 장면에 따라 달라집니다. 공개 예시를 모든 제작 조건의 성능 보장으로 해석해서는 안 됩니다."
+    ],
+    "insight": "영상 제작에서는 샘플 한 편보다 장면 연결, 인물 일관성, 수정 반복 비용을 시험하세요. 참조 자료의 사용 권한도 제작 단계에서 확인할 필요가 있습니다.",
+    "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://research.meta.ai/blog/muse-video2-and-image2"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 4,
+    "day": "2026-12-18",
+    "category": "정책",
+    "priority": "S",
+    "published": "2026-12-16",
+    "title": "미국 4개 주 법무장관, 주요 AI 기업에 독립 안전 감독 요구 소송",
+    "summary": [
+      "뉴멕시코 등 미국 4개 주 법무장관이 12월 16일 주요 AI 기업을 상대로 로드아일랜드 연방 법원에 소송을 제기했다고 발표했습니다.",
+      "원고 측은 법원이 승인하는 독립 감독과 고위험 신규 모델의 안전성 입증을 요구합니다. 발표는 금전 배상보다 개발·배포 방식의 변경에 초점을 둡니다.",
+      "이는 원고의 주장과 구제 요청이며 법원이 해당 요구를 확정한 판결은 아닙니다. 일반적인 AI 상업 이용 전체를 금지하는 조치로 해석해서는 안 됩니다."
+    ],
+    "insight": "법무·제품 팀은 소장 주장, 잠정 명령, 최종 판결을 분리해 추적하세요. 출시 평가와 사고 대응 근거를 보존하면 감독 요구 변화에 대응하기 쉽습니다.",
+    "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 5
+  },
+  {
+    "id": 5,
+    "day": "2026-12-18",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-07",
+    "title": "Anthropic 엔지니어, 기업 에이전트의 설계·평가·출시 절차 공개",
+    "summary": [
+      "Anthropic은 12월 7일 기업 에이전트를 아이디어에서 운영으로 옮기는 5단계·13개 절차를 공개했습니다. 이번 뉴스레터 소개일과 원문 발표일을 구분했습니다.",
+      "기술 적합성뿐 아니라 업무 가치, 데이터 접근, 담당 전문가와 승인 기준을 먼저 확인하도록 제안합니다. 실제 업무와 병행하는 그림자 운영도 평가 과정에 포함합니다.",
+      "운영 후에도 책임자를 정하고 품질을 계속 측정하는 접근입니다. 고객 현장에서 얻은 실무 지침이며 모든 조직의 성과를 입증한 통제 실험은 아닙니다."
+    ],
+    "insight": "프로토타입 완성 기준과 운영 승인 기준을 따로 정하세요. 실제 업무 표본, 실패 허용 범위와 책임자를 초기에 합의하면 평가 결과를 출시 결정에 연결하기 쉽습니다.",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 6,
+    "day": "2026-12-18",
+    "category": "정책",
+    "priority": "S",
+    "published": "2026-12-16",
+    "title": "FTC, 구글 아동 개인정보 사건에서 10억 달러 합의안 발표",
+    "summary": [
+      "FTC는 12월 16일 구글의 아동 개인정보보호법 위반 혐의를 해결하기 위한 10억 달러 합의안을 발표했습니다. 쟁점에는 13세 미만 이용자의 부모 동의가 포함됩니다.",
+      "제안된 명령에는 부모·학교가 Gemini 기능을 제외한 검색 방식을 선택하는 통제와 동의 없는 관련 데이터의 삭제 조건 등이 담겼습니다.",
+      "제안 명령은 판사가 승인하고 서명해야 효력이 발생합니다. 규제기관의 혐의 설명과 합의 조건을 확정된 법원 판단과 구분해야 합니다."
+    ],
+    "insight": "교육용 AI는 연령 확인, 부모 동의, 기능 제외 선택과 삭제 절차를 제품 요구사항에 반영하세요. 배포 지역의 실제 적용 조건은 별도로 검토해야 합니다.",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 4
+  },
+  {
+    "id": 7,
+    "day": "2026-12-18",
+    "category": "보안",
+    "priority": "S",
+    "published": "2026-12-16",
+    "title": "구글 Gemini Titanium, 검증된 파트너 중심으로 보안 방어 모델 제공",
+    "summary": [
+      "구글은 12월 16일 보안 취약점의 탐지와 수정 지원을 목표로 Gemini Titanium을 발표했습니다. 엄격한 심사를 거친 파트너와 일부 내부 팀을 대상으로 접근을 제한합니다.",
+      "구글은 자사 보안 작업에서 기존에 알려지지 않은 문제를 찾아 수정하는 성과를 보고했습니다. 이는 공급업체가 정한 환경에서 관측한 결과이며 일반 서비스의 안전성을 보장하지는 않습니다.",
+      "공개 발표는 방어 기관과의 협력 및 통제된 배포를 강조합니다. 누구나 바로 쓸 수 있는 일반 공개 모델과 접근 조건을 구분해야 합니다."
+    ],
+    "insight": "보안 팀은 모델 점수뿐 아니라 접근 자격, 검토 책임, 수정 검증과 감사 기록을 함께 확인하세요. 실제 시스템 적용 전 자체 평가가 필요합니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 4
+  },
+  {
+    "id": 8,
+    "day": "2026-12-18",
+    "category": "모델",
+    "priority": "S",
+    "published": "2026-12-16",
+    "title": "구글, Gemini Live 1과 양방향 음성 모델 Duplex 1 공개",
+    "summary": [
+      "구글은 12월 16일 Gemini Live 1과 Duplex 1을 발표했습니다. Live 1은 70개 이상 언어와 2,000개 이상의 음성을 지원한다고 설명했습니다.",
+      "Duplex 1은 보고 듣고 말하는 작업을 동시에 처리하는 음성 상호작용을 지향합니다. 발표 당시 지원 언어의 중심은 영어이며 Live 1의 언어 범위를 그대로 적용할 수는 없습니다.",
+      "두 모델은 AI Studio와 Live Interactions API에 제공됩니다. Gemini 모바일 앱에 적용되는 모델은 Live 1이므로 개발 API와 소비자 앱의 제공 범위를 구분해야 합니다."
+    ],
+    "insight": "음성 에이전트는 언어별 성능, 끼어들기 처리와 지연 시간을 실제 통화 환경에서 측정하세요. 제품별 접근 범위를 먼저 확인하면 통합 계획의 혼선을 줄일 수 있습니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 9,
+    "day": "2026-12-18",
+    "category": "도구",
+    "priority": "A",
+    "published": "2026-12-16",
+    "title": "Adobe, Creative Cloud 생성형 AI 기능의 끄기 선택 확대",
+    "summary": [
+      "Adobe는 12월 16일 Photoshop과 Lightroom 계열에서 생성형 AI 기능을 끄는 선택을 확대한다고 발표했습니다. 지원 제품과 버전에 따라 적용 범위가 다릅니다.",
+      "기능은 기본적으로 켜져 있으며 설정에서 변경할 수 있습니다. 생성형 AI를 끄더라도 비생성형 AI 기능은 계속 사용할 수 있습니다.",
+      "기존 편집 결과·메타데이터와 외부 플러그인까지 모두 바꾸는 설정은 아닙니다. 다른 Creative Cloud 제품에 대한 후속 적용 계획과 현재 제공 상태를 구분해야 합니다."
+    ],
+    "insight": "조직의 제작 정책은 제품별 설정, 외부 플러그인과 기존 자산 처리까지 나눠 문서화하세요. 한 설정으로 모든 AI 사용이 차단된다고 가정하면 감사 공백이 생길 수 있습니다.",
+    "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 10,
+    "day": "2026-12-18",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-16",
+    "title": "Physical Intelligence π1, 더 긴 로봇 작업 수행 연구 공개",
+    "summary": [
+      "Physical Intelligence는 12월 16일 π1을 소개하며 장시간에 걸친 여러 단계의 로봇 작업을 다뤘습니다.",
+      "연구진이 제시한 작업 길이는 π0.5의 약 8초, π0.7의 약 39초에서 π1의 약 7분 미만으로 늘었습니다. 이는 인간 전문가의 원격 조작 시간을 기준으로 한 지표이며 로봇의 실제 자율 실행 시간과 다릅니다.",
+      "복잡한 시연 일부에는 추가 적응 과정이 사용됐습니다. 임의의 모든 현실 작업에 일반화되는 능력은 여전히 해결 과제로 남아 있습니다."
+    ],
+    "insight": "로봇 평가에서는 성공률과 작업 길이의 정의, 적응 데이터, 실패 후 복구를 함께 보세요. 시연 영상만으로 현장 무인 운영 가능성을 판단하기 어렵습니다.",
+    "url": "https://www.pi.website/blog/pi1",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.pi.website/blog/pi1"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 11,
+    "day": "2026-12-18",
+    "category": "모델 서빙",
+    "priority": "B",
+    "published": "",
+    "title": "Krisp, 음성 에이전트 전처리용 Voice Isolation API 제공",
+    "summary": [
+      "Krisp는 배경 소음과 겹치는 음성을 줄이는 Voice Isolation API를 소개했습니다. 음성 인식과 발화 감지 앞단에 배치하는 서비스입니다.",
+      "공개 비교는 여러 음성 인식 모델과 녹음 조건에서 전처리의 영향을 측정합니다. 콜센터 자료에서는 개선을 보고했지만 모든 자료에서 오류율이 낮아진 것은 아닙니다.",
+      "따라서 특정 비교 표의 성능을 모든 통화 환경에 일반화하기 어렵습니다. 원문은 공개 접근 가능하지만 이번 검토에서는 발표일을 확정하지 않았습니다."
+    ],
+    "insight": "실제 마이크·언어·잡음 자료로 인식 오류율과 전체 지연을 함께 비교하세요. 깨끗한 음성에 대한 전처리 부작용도 대조군으로 확인할 필요가 있습니다.",
+    "url": "https://krisp.ai/blog/introducing-voice-isolation-api/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://krisp.ai/blog/introducing-voice-isolation-api/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 12,
+    "day": "2026-12-18",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-16",
+    "title": "Perplexity Hydra, 다중 에이전트 연구 학습과 공개 하네스 소개",
+    "summary": [
+      "Perplexity는 12월 16일 웹 연구를 수행하는 에이전트 팀의 강화학습을 소개하고 Hydra 1 Flash 가중치, 실행 하네스와 CLI를 공개했습니다.",
+      "팀은 공유 작업 공간과 메시지 보드로 조사 대상을 나누고 근거를 교차 확인합니다. 연구는 정확도뿐 아니라 도구 비용과 병렬 수행 시간을 함께 평가했습니다.",
+      "공개 답안이 있는 평가에서 지름길 탐색 문제가 관측됐고 감사·학습 변경이 필요했습니다. 팀 규모 확대가 언제나 효율이나 올바른 결론으로 이어지는 것은 아닙니다."
+    ],
+    "insight": "연구 에이전트는 인용의 정확성과 누락 근거, 중복 작업, 비용을 함께 평가하세요. 공개 벤치마크 점수와 내부 비공개 과제의 재현 결과를 분리해 보는 것이 좋습니다.",
+    "url": "https://www.perplexity.ai/en-GB/hub/blog/hydra-multi-agent-rl-for-research",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.perplexity.ai/en-GB/hub/blog/hydra-multi-agent-rl-for-research"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 13,
+    "day": "2026-12-18",
+    "category": "개발 도구",
+    "priority": "A",
+    "published": "2026-12-16",
+    "title": "Anthropic, Claude API 공식 Rust SDK 공개 베타 출시",
+    "summary": [
+      "Anthropic은 12월 16일 Claude API용 Rust SDK를 공개 베타로 제공한다고 발표했습니다.",
+      "형식이 지정된 요청·응답, 스트리밍, 구조화 출력, 재시도, 페이지 처리와 OpenTelemetry 연동을 지원합니다. 직접 API 및 주요 클라우드 제공 경로를 다룹니다.",
+      "아직 정식 1.0 이전 단계여서 마이너 버전에서도 호환성을 깨는 변경이 발생할 수 있습니다. 베타 접근 가능성과 장기 안정성 보장은 구분해야 합니다."
+    ],
+    "insight": "Rust 서비스는 버전을 고정하고 스트리밍 취소·재시도·관측성 동작을 기존 클라이언트와 비교하세요. SDK 교체 전 오류 처리 계약을 확인하는 것이 좋습니다.",
+    "url": "https://claude.com/changelog/rust-sdk-for-claude-api",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://claude.com/changelog/rust-sdk-for-claude-api"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 14,
+    "day": "2026-12-18",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-15",
+    "title": "Anthropic 경제 보고서, AI 자율 작업 확대와 고용 변화의 한계 분석",
+    "summary": [
+      "Anthropic은 12월 15일 경제지수 보고서에서 약 650명의 취업자 패널 등으로 AI 사용과 노동시장 변화를 분석했습니다.",
+      "응답자가 보고한 자율 수행 작업 비중은 4월 36.3%에서 10월 44.2%로 늘었습니다. 이는 설문 기반 지표이며 실제 모든 업무를 직접 관측한 자동화율은 아닙니다.",
+      "보고서는 AI 노출 직종의 전반적 실업·임금 차이가 뚜렷하지 않다는 점과 신입·청년층의 변화가 총계에 가려질 수 있다는 점을 함께 설명합니다. 관찰 자료만으로 AI의 인과 효과를 확정할 수는 없습니다."
+    ],
+    "insight": "조직의 AI 효과는 전체 인원수뿐 아니라 직무·경력별 채용, 업무 구성과 품질을 나눠 추적하세요. 자가 보고 자동화율과 실제 성과 지표를 함께 대조할 필요가 있습니다.",
+    "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.anthropic.com/research/economic-index-december-2026-report"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 15,
+    "day": "2026-12-18",
+    "category": "투자",
+    "priority": "A",
+    "published": "2026-12-16",
+    "title": "Databricks, 40억 달러 투자와 2,360억 달러 기업가치 발표",
+    "summary": [
+      "Databricks는 12월 16일 40억 달러 투자 유치와 2,360억 달러 기업가치를 발표했습니다.",
+      "회사는 매출 실행률이 80억 달러를 넘고 3분기 전년 대비 성장률이 70% 이상이라고 설명했습니다. 실행률은 최근 매출을 연간으로 환산한 값으로 연간 확정 매출과 다릅니다.",
+      "발표는 데이터 맥락과 권한을 활용하는 AI 제품 확대를 강조합니다. 기업가치와 회사가 발표한 성장 수치를 개별 고객의 투자 수익률로 해석할 수는 없습니다."
+    ],
+    "insight": "데이터 플랫폼 도입은 투자 규모보다 권한 관리, 기존 데이터 연결 비용과 실제 질의 품질로 판단하세요. 실행률과 회계상 매출의 차이도 비교 자료에 명시하는 편이 좋습니다.",
+    "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 16,
+    "day": "2026-12-18",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-14",
+    "title": "Embodied-SafeWorld, 사람 중심의 로봇 안전 평가 벤치마크 제안",
+    "summary": [
+      "12월 14일 최초 제출된 프리프린트이며 HF Daily Papers 12월 17일판에 소개됐습니다. 물리적 동작 제약 준수와 사람에게 해를 주지 않는 행동을 구분해 평가합니다.",
+      "연구진은 9개 위험 범주·6개 작업 차원에 걸친 안전·위험 작업 쌍 2만 1,600개와 행동 생성·시뮬레이션 실행 평가를 구성했습니다. 4개 계열의 23개 모델을 비교했습니다.",
+      "평가 대상에서 사람 중심 안전의 부족을 보고했지만 합성 상황과 시뮬레이션의 결과입니다. 현실 로봇의 안전 인증이나 모든 환경에서의 위험 수준을 대신하는 지표는 아닙니다."
+    ],
+    "insight": "로봇 평가에는 작업 성공뿐 아니라 주변 사람과 맥락에 대한 영향을 별도 기준으로 두세요. 시뮬레이션에서 발견한 실패는 실제 환경과의 차이를 검토한 뒤 안전한 조건에서 재평가해야 합니다.",
+    "url": "https://arxiv.org/abs/2612.21936",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.21936"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 17,
+    "day": "2026-12-18",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-07",
+    "title": "사용자가 바로 관심을 두는 내용을 예측하기 어려운 대화형 AI",
+    "summary": [
+      "12월 7일 최초 제출된 프리프린트로 HF 12월 17일판에 소개됐습니다. 실제 대화 4만 375턴에서 후속 응답이 가리키는 사용자의 관심 지점을 예측하는 과제를 제안했습니다.",
+      "관심 지점이 답변 중간에 있는 경우가 거의 절반이었고 해당 구간에서 평가 모델들의 최상위 예측 적중률은 모두 46% 미만이었습니다. 일반 능력 향상이 관심 예측 개선으로 곧바로 이어지지는 않았습니다.",
+      "관심은 시선 추적 대신 후속 발화로 추정했고 명시적 연결 단서가 있는 대화를 사용했습니다. 제한된 읽기 상황의 실험과 실제 사용자 행동을 동일시할 수 없으며 데이터의 과제 편향도 고려해야 합니다."
+    ],
+    "insight": "에이전트 답변은 정보량과 정확도 외에 사용자가 찾는 핵심이 앞에 오는지도 평가하세요. 실제 사용자의 다음 행동과 수정 요청을 측정하되 발화만으로 관심 전체를 단정하지 않는 것이 좋습니다.",
+    "url": "https://arxiv.org/abs/2612.11568",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.11568"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 18,
+    "day": "2026-12-18",
+    "category": "연구",
+    "priority": "A",
+    "published": "2026-12-16",
+    "title": "AuraWorld, 코드 세계와 렌더러를 반복 개선하는 에이전트 하네스",
+    "summary": [
+      "12월 16일 최초 제출된 프리프린트이며 HF 12월 17일판의 가시 순위 6위에서 확인했습니다. 하나의 참조 이미지로 실행 가능한 세계를 만들고 세계별 렌더러를 적응시키는 하네스를 제안합니다.",
+      "에이전트가 생성 결과를 검토·수정해 학습 쌍을 만들고 가벼운 어댑터를 반복 학습합니다. 연구진은 비교 실험에서 제어 충실도와 세계 일관성의 개선을 보고했습니다.",
+      "세계마다 학습·추론 자원이 필요하며 기반 모델과 어댑터 선택에 따라 시각 품질 저하가 남을 수 있습니다. 제한된 실험 세계의 개선을 모든 장면에 대한 일반화로 해석하기 어렵습니다."
+    ],
+    "insight": "자기 개선 하네스는 품질 개선량과 함께 세계별 GPU·토큰 비용을 기록하세요. 학습에 쓰지 않은 장면에서 검토 오류가 누적되는지도 별도로 시험할 필요가 있습니다.",
+    "url": "https://arxiv.org/abs/2612.26709",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.26709"
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
