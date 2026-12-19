@@ -7516,7 +7516,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 3
+    "coverageCount": 4
   },
   {
     "id": 10,
@@ -9783,7 +9783,7 @@
     "id": 10,
     "day": "2026-12-18",
     "category": "로보틱스",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-16",
     "title": "Physical Intelligence π1, 더 긴 로봇 작업 수행 연구 공개",
     "summary": [
@@ -9799,7 +9799,8 @@
       "https://www.pi.website/blog/pi1"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 11,
@@ -10134,7 +10135,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 8,
@@ -10247,5 +10248,248 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2026-12-20",
+    "category": "개발",
+    "priority": "B",
+    "published": "2026-09-22",
+    "title": "AI 프로젝트를 실험·평가·운영까지 연결하는 개발 워크플로",
+    "summary": [
+      "Marina Wyss가 9월 22일 공개한 개발 가이드는 문제 정의와 성공 기준을 정한 뒤 인공지능 적용 여부를 판단하는 흐름을 설명합니다.",
+      "명세를 바탕으로 작은 실험을 진행하고, 일반 소프트웨어 테스트와 모델 평가셋을 분리해 확인하도록 권합니다.",
+      "모델 호출 기록과 배포 후 모니터링까지 다루는 실무 해설이며, 새 모델 출시나 성능 비교 실험 결과는 아닙니다."
+    ],
+    "insight": "첫 구현 전에 사용자·입출력·지연·비용 목표를 문서화하고, 가장 불확실한 가설을 작은 실험으로 검증하는 데 활용해 보세요.",
+    "url": "https://www.marinawyss.com/blog/how-i-build-ai-projects-from-scratch",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.marinawyss.com/blog/how-i-build-ai-projects-from-scratch"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 2,
+    "day": "2026-12-20",
+    "category": "개발",
+    "priority": "A",
+    "published": "2026-12-07",
+    "title": "MCP 연결 선택: 저장 파일·Git 상태·GitHub 협업 정보를 구분하기",
+    "summary": [
+      "12월 7일 공개된 저자 가이드는 저장된 파일, 로컬 변경 이력, 원격 검토 대화를 서로 다른 정보원으로 구분합니다.",
+      "이미 갖춘 도구로 필요한 근거를 얻을 수 있는지 먼저 확인하고, 부족한 정보에 맞춰 파일·저장소·협업 서비스 연결을 선택하라고 설명합니다.",
+      "참조 서버는 학습과 실험용이라는 점을 명시하며, 실제 운영에는 구현별 읽기·쓰기 권한과 접근 범위를 별도로 검토하도록 권합니다."
+    ],
+    "insight": "코딩 에이전트가 비교한 근거에 경로·브랜치·커밋·조회 시점을 함께 남기세요. 저장되지 않은 편집과 원격 검토본을 혼동하는 오류를 줄이는 데 도움이 됩니다.",
+    "url": "https://pub.towardsai.net/mcp-servers-for-2027-filesystem-git-or-github-1931d7d9ece7",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://pub.towardsai.net/mcp-servers-for-2027-filesystem-git-or-github-1931d7d9ece7"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 3,
+    "day": "2026-12-20",
+    "category": "평가",
+    "priority": "A",
+    "published": "2026-12-14",
+    "title": "결정 모델을 평가할 때 정확도·확률 보정·지연을 함께 봐야 하는 이유",
+    "summary": [
+      "12월 14일 공개된 저자 해설은 미리 정한 선택지의 확률을 한 번의 추론으로 출력하는 결정 모델을 다룹니다.",
+      "여러 모델을 비교하면서 정답률과 확률의 신뢰도, 추론 지연·비용을 서로 다른 평가 축으로 구분합니다.",
+      "확률 보정 지표도 구간 설정에 영향을 받으므로 특정 점수 하나가 모든 업무에서 우수함을 보장하지는 않습니다."
+    ],
+    "insight": "분류·라우팅 업무에 도입할 때 실제 선택지와 실패 비용을 반영한 평가셋을 만들고, 확률 보정 및 보류·재검토 경로를 함께 측정해 보세요.",
+    "url": "https://cameronrwolfe.substack.com/p/decision-models",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://cameronrwolfe.substack.com/p/decision-models"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 4,
+    "day": "2026-12-20",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-17",
+    "title": "마이애미비치 보행로에 진입한 Cybercab, 운행 구역 관리 과제",
+    "summary": [
+      "WSVN의 12월 17일 보도는 전날 Cybercab이 마이애미비치의 보행자 전용 Beachwalk에 진입한 사건을 다룹니다.",
+      "현지 경찰은 부상자가 없었다고 밝혔으며 Tesla와 보행자 전용 구역의 지오펜싱 문제를 협의한다고 설명했습니다.",
+      "보도 시점에 차량의 진입 원인이나 수정 완료 여부가 확인된 것은 아니므로 특정 소프트웨어 결함으로 단정하지 않았습니다."
+    ],
+    "insight": "자율주행 운영 점검에 도로와 보행로의 경계, 일시적 통행 제한, 운영 구역 정보의 갱신 절차를 포함하세요.",
+    "url": "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 5,
+    "day": "2026-12-20",
+    "category": "로보틱스",
+    "priority": "S",
+    "published": "2026-12-17",
+    "title": "텍사스 두 도시의 Cybercab 서비스, 사고 뒤 일시 중단",
+    "summary": [
+      "12월 17일 KXAN 보도에 따르면 사고 이후 텍사스 Round Rock과 Pflugerville의 Cybercab 서비스가 일시 중단됐습니다.",
+      "기자는 목요일 밤 Tesla 앱에서 해당 지역의 서비스 차단 표시를 확인했으며, 경찰은 사고 경위를 계속 조사 중이라고 밝혔습니다.",
+      "Tesla의 공개 설명이나 운행 재개 일정은 보도 당시 확인되지 않았습니다. 마이애미비치 보행로 진입과는 별도의 사건입니다."
+    ],
+    "insight": "서비스 확대 평가에는 사고 발생 후 구역별 중단·재개 기준과 이용자 고지까지 포함하세요. 원인 조사 중인 사건은 확정된 결함 통계와 구분해야 합니다.",
+    "url": "https://www.aol.com/articles/cybercab-paused-round-rock-pflugerville-232158000.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aol.com/articles/cybercab-paused-round-rock-pflugerville-232158000.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 6,
+    "day": "2026-12-20",
+    "category": "로보틱스",
+    "priority": "B",
+    "published": "2026-10-28",
+    "title": "DEEP Robotics DR02, 항저우 교통 안내 현장시험 자료",
+    "summary": [
+      "DEEP Robotics가 10월 28일 공개한 자료는 같은 달 초 항저우 시후 지역에서 진행한 DR02 현장시험을 소개합니다.",
+      "교통 안내 동작과 관광객 대상 다국어 안내, 비가 오는 환경에서의 운용을 다루며 방진·방수 등급은 제조사가 제시한 사양입니다.",
+      "이번에 확인한 원문은 10월의 시험 자료입니다. 도시 전체 상용 배치나 교통 효율 개선 수치를 입증하는 결과로 보지는 않았습니다."
+    ],
+    "insight": "안내 로봇 도입 시 동작 시연과 실제 시민 대응 품질을 나누고, 악천후 운영 범위·오안내율·사람의 개입 빈도를 현장에서 측정하세요.",
+    "url": "https://www.deeprobotics.cn/en/news/detail/34.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.deeprobotics.cn/en/news/detail/34.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 7,
+    "day": "2026-12-20",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-14",
+    "title": "Kodiak, IKEA 화물의 댈러스–휴스턴 무인 운송 시작",
+    "summary": [
+      "Kodiak은 12월 14일 IKEA 화물을 댈러스와 휴스턴 사이에서 매일 운송하는 상업용 무인 서비스를 발표했습니다.",
+      "회사가 밝힌 첫 무인 운행일은 12월 5일이며, 운전석에 사람이 타지 않는 운행으로 설명했습니다.",
+      "앞선 4년간 약 1,400회 운송과 80만 마일의 협업 실적은 준비 과정의 누적치로, 모두 무인 운행한 거리라는 뜻은 아닙니다."
+    ],
+    "insight": "물류 자동화를 검토할 때 운행 구간·운영 조건·인적 지원 범위를 먼저 맞추고, 시험 누적 거리와 실제 무인 상업 운송 실적을 구분하세요.",
+    "url": "https://investors.kodiak.ai/news-releases/news-release-details/kodiak-ai-launches-daily-commercial-driverless-highway-service",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://investors.kodiak.ai/news-releases/news-release-details/kodiak-ai-launches-daily-commercial-driverless-highway-service"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 8,
+    "day": "2026-12-20",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-11",
+    "title": "Serve Robotics·T-Mobile, 배송 로봇 연결과 원격 운영 협력",
+    "summary": [
+      "12월 11일 발표된 다년 계약은 Serve의 배송 로봇 1,700대를 T-Mobile의 5G 네트워크에 연결하는 내용을 담았습니다.",
+      "두 회사는 원격 운영과 인공지능 감독, 네트워크 상태를 고려한 이동 기능을 함께 시험할 계획입니다.",
+      "연결 규모와 협력 계획은 모든 환경에서의 지연·배송 성공률을 입증하는 결과가 아니며, 실제 운영 성능은 별도로 확인해야 합니다."
+    ],
+    "insight": "로봇 운영 평가에 통신 단절 시 동작과 원격 지원 응답 시간을 포함하고, 실험실 지연 개선을 현장 배송 성과와 구분하세요.",
+    "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-and-t-mobile-announce-strategic-partnership",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-and-t-mobile-announce-strategic-partnership"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 9,
+    "day": "2026-12-20",
+    "category": "로보틱스",
+    "priority": "B",
+    "published": "",
+    "title": "Hyprlabs, 접이식 두 바퀴 배송 로봇 Roobot 사양 소개",
+    "summary": [
+      "Hyprlabs의 공식 제품 페이지는 도로·보도와 음식점 공간을 오가는 두 바퀴 배송 로봇 Roobot을 소개합니다.",
+      "공개된 버전 4 사양에는 최대 적재량 10kg, 적재 상태 운용 시간 10시간, 최고 속도 시속 40km가 기재돼 있습니다.",
+      "이 수치는 제조사 제시 사양이며 변경될 수 있습니다. 원문에 확인 가능한 발표일이 없어 출시일이나 상용 배치 실적으로 확정하지 않았습니다."
+    ],
+    "insight": "사양표를 도입 효과로 바로 환산하지 말고 실제 경로의 노면·출입구·적재 조건에서 운용 시간과 안전 제한을 확인하세요.",
+    "url": "https://hypr.co/robot",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://hypr.co/robot"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 10,
+    "day": "2026-12-20",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-18",
+    "title": "Amazon, Zipline과 2027년 드론 배송 확대 계약",
+    "summary": [
+      "Amazon은 12월 18일 Zipline과 드론 배송 협력 계약을 발표했으며 서비스 확대는 2027년부터 시작할 계획입니다.",
+      "주로 Amazon Now의 30분 배송과 일부 당일 배송을 지원하며, 작은 거점의 Zipline과 더 큰 거점의 Prime Air를 병행하는 구상입니다.",
+      "구체적인 시작 지역은 추후 공개할 예정이므로 계약 발표를 모든 고객에게 제공되는 서비스 개시로 해석해서는 안 됩니다."
+    ],
+    "insight": "배송망 설계에서는 드론 대수보다 거점별 수요·주문 크기·지역별 가용성을 확인하고, 발표된 계획과 실제 주문 가능한 범위를 따로 관리하세요.",
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 11,
+    "day": "2026-12-20",
+    "category": "모델",
+    "priority": "A",
+    "published": "",
+    "title": "Unsloth, NemoChonk Nano의 GGUF 양자화 배포본 공개",
+    "summary": [
+      "Unsloth의 공개 모델 카드에서는 NemoChonk Nano 미리보기 모델의 여러 비트폭 GGUF 배포본을 확인할 수 있습니다.",
+      "카드가 밝힌 전체 매개변수는 약 952억 개, 활성 매개변수는 약 67억 개이며, 4비트 계열의 한 파일은 약 53.4GB입니다.",
+      "파일 크기는 실제 실행 메모리 요구량과 다릅니다. 정확한 공개 날짜는 확정하지 않았으며 사용 전 모델 카드의 전용 라이선스 조건을 확인해야 합니다."
+    ],
+    "insight": "로컬 배포 후보를 고를 때 양자화 파일 크기 외에 문맥 길이별 메모리와 지연, 작업별 품질 저하를 측정하세요. 기존 기반 모델 발표와 양자화 배포를 구분해 관리할 수 있습니다.",
+    "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
   }
 ]
