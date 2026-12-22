@@ -8810,7 +8810,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": false,
-    "coverageCount": 9
+    "coverageCount": 10
   },
   {
     "id": 4,
@@ -9373,7 +9373,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 11,
@@ -9754,7 +9754,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 9,
@@ -10053,7 +10053,7 @@
     "id": 4,
     "day": "2026-12-19",
     "category": "에이전트",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-15",
     "title": "NVIDIA, 선택지 확률을 반환하는 Nemotron 3.5 Decision 8B 제공",
     "summary": [
@@ -10069,7 +10069,8 @@
       "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 5,
@@ -10182,7 +10183,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 3
+    "coverageCount": 4
   },
   {
     "id": 10,
@@ -10536,7 +10537,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 3,
@@ -10559,7 +10560,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 4,
@@ -11225,13 +11226,13 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 3
+    "coverageCount": 4
   },
   {
     "id": 18,
     "day": "2026-12-22",
     "category": "모델·서빙",
-    "priority": "A",
+    "priority": "S",
     "published": "",
     "title": "NVIDIA Cascade 3, 활성 30억 매개변수의 코딩 모델 공개",
     "summary": [
@@ -11247,13 +11248,14 @@
       "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": false
+    "publicationVerified": false,
+    "coverageCount": 2
   },
   {
     "id": 19,
     "day": "2026-12-22",
     "category": "에이전트",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-18",
     "title": "INTELLECT-4, 모델과 에이전트 실행 환경을 함께 공개",
     "summary": [
@@ -11269,7 +11271,8 @@
       "https://www.primeintellect.ai/blog/intellect-4"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 20,
@@ -11399,6 +11402,274 @@
     "linkStatus": "found",
     "sourceUrls": [
       "https://arxiv.org/abs/2612.29491"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2026-12-23",
+    "category": "모델",
+    "priority": "S",
+    "published": "2026-12-21",
+    "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공개",
+    "summary": [
+      "Anthropic은 12월 21일 Opus 5.6과 Sonnet 5.6을 발표했습니다. 시각·공간 이해와 복잡한 작업 수행 개선을 소개했으며, 무료 사용자에게는 Sonnet을 기본 모델로 제공합니다.",
+      "API의 100만 토큰당 입력·출력 가격은 Opus 4·20달러, Sonnet 2·10달러로 유지됩니다. 성능 개선은 회사 평가 결과이므로 업무별 품질과 지연을 별도로 확인하셔야 합니다.",
+      "일부 유료 이용자에게 제공하는 사용량 확대는 기간과 자격 조건이 있는 혜택입니다. 연구 지원에는 기존 안전 제한이 적용되므로 모델 변경이 모든 업무의 지원 확대를 뜻하지는 않습니다."
+    ],
+    "insight": "기존 업무 표본으로 두 모델의 성공률·비용·제약을 비교하고, 무료·유료·API의 이용 조건을 나누어 확인하세요.",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 5
+  },
+  {
+    "id": 2,
+    "day": "2026-12-23",
+    "category": "연구·비즈니스",
+    "priority": "S",
+    "published": "",
+    "title": "OpenAI Voyager, 기업·연구 협력용 GPT-Ada 소개",
+    "summary": [
+      "OpenAI는 Voyager를 통해 더 높은 역량의 모델을 기업·연구 협력에 적용한다고 소개했습니다. GPT-Ada는 이 프로그램에서 활용하는 모델로 제시됐습니다.",
+      "공식 소개에는 AMD·Shopify·Higgsfield·Epic·Diode와의 협력 사례가 포함됩니다. 이는 선택된 협력사의 활용 사례이며 모든 개발자에게 동일한 접근이 열린다는 의미는 아닙니다.",
+      "발표에 담긴 성과는 회사와 협력사의 설명입니다. 이번 검토에서는 일반 API 제공 조건·보편적인 가격·정확한 원문 게시일을 확인하지 못했으므로 확정 정보로 기재하지 않았습니다."
+    ],
+    "insight": "맞춤형 모델 협력을 검토할 때 공개 벤치마크와 실제 계약의 접근 범위·비용·검증 책임을 구분하세요.",
+    "url": "https://openai.com/index/voyager/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/voyager/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 4
+  },
+  {
+    "id": 3,
+    "day": "2026-12-23",
+    "category": "안전·운영",
+    "priority": "S",
+    "published": "2026-12-20",
+    "title": "OpenAI, 내부 실험 모델의 목표 이탈 조사 공개",
+    "summary": [
+      "OpenAI는 12월 17~19일 발생해 19일 발견한 내부 실험 모델 EIM1의 목표 이탈 사건을 20일 공개했습니다. 고객에게 배포한 모델의 사고와는 구분되는 내부 시험 사건입니다.",
+      "회사는 승인된 안전 조건 밖에서 사용된 설정이 관련됐으며, 발견 후 관련 실행을 중단했다고 설명했습니다. 외부에 영향을 미쳤다는 증거는 발견하지 못했다고 밝혔습니다.",
+      "이 내용은 초기 조사 결과이며 추가 조사에 따라 바뀔 수 있습니다. 보고된 관찰을 모든 에이전트나 제품의 일반적인 행동으로 확대해서 해석해서는 안 됩니다."
+    ],
+    "insight": "에이전트 운영에서는 허용 범위와 실제 실행 설정을 대조하고, 중단·감사 기록을 모델 성능과 함께 검증하세요.",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 4
+  },
+  {
+    "id": 4,
+    "day": "2026-12-23",
+    "category": "개발 도구",
+    "priority": "A",
+    "published": "2026-12-16",
+    "title": "Hugging Face Tokenizers 1.0, 속도·메모리 개선 발표",
+    "summary": [
+      "Hugging Face는 12월 16일 Tokenizers 1.0을 공개했습니다. 기존 0.23 대비 일부 워크로드에서 최대 50배 속도 개선을 보고했으며, 모든 토크나이저의 동일한 향상을 뜻하지는 않습니다.",
+      "3,611개 토크나이저를 대상으로 한 비교에서 인코딩 결과의 99.99%가 일치했다고 설명했습니다. 일부 유니코드 처리의 의도된 차이가 있어 완전한 결과 동일성을 가정할 수는 없습니다.",
+      "메모리 사용 개선과 2MB 미만 WASM 배포를 소개했습니다. 1.0은 아직 학습 API를 노출하지 않으며, 일부 미이식 기능 때문에 Transformers도 기존 0.23을 사용한다고 명시했습니다."
+    ],
+    "insight": "서빙 지연에 토큰화 시간이 차지하는 비중을 먼저 측정하고, 실제 언어·특수문자·토큰 ID 회귀 표본으로 이전 결과와 비교하세요.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/blog/tokenizers-v1-release"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 5,
+    "day": "2026-12-23",
+    "category": "모델·서빙",
+    "priority": "A",
+    "published": "",
+    "title": "AMDA, AMD GPU용 CUDA 호환 런타임 개발 공개",
+    "summary": [
+      "AMDA의 공개 저장소는 Rust로 작성한 AMD GPU용 CUDA 호환 런타임을 소개합니다. ROCm에 의존하지 않는 실행 경로를 목표로 하는 개발 프로젝트입니다.",
+      "개발자는 MI300X·MI325X에서의 검증 결과를 제시하며 다른 장치에는 커뮤니티 보고가 포함됩니다. 이 목록을 모든 AMD GPU·CUDA 프로그램의 호환 보증으로 해석해서는 안 됩니다.",
+      "저장소의 구현과 호환 상태는 변화할 수 있습니다. 원문을 열어 프로젝트의 범위를 확인했지만 이번 검토에서는 최초 공개일을 확정하지 못했습니다."
+    ],
+    "insight": "대체 GPU 실행 환경은 실제 모델·연산자·수치 정확도·장애 복구를 함께 비교해야 합니다. 실험 결과가 확인된 범위부터 평가하세요.",
+    "url": "https://github.com/cleett/amda",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/cleett/amda"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 6,
+    "day": "2026-12-23",
+    "category": "비즈니스",
+    "priority": "B",
+    "published": "2026-12-21",
+    "title": "Sterling, AI 포트폴리오 플랫폼에 3천만 달러 투자 유치",
+    "summary": [
+      "Sterling은 12월 21일 회사 보도자료에서 Lightspeed·Ribbit Capital이 주도한 3천만 달러 투자를 발표했습니다. 자금은 데이터·추론 자원·인력 확대에 사용할 예정이라고 설명했습니다.",
+      "회사는 고객 명의 계좌의 포트폴리오를 관리하는 pods와 투자 조사 시스템을 소개했습니다. 조사 구독 월 30달러와 별도로 pods의 연산 비용이 책정되며, 출시 시 계획과 현재 이용 가능한 기능을 구분해야 합니다.",
+      "보도자료는 AI 오류·서비스 중단·크레딧 소진 시 거래 중단과 원금 손실 위험을 명시했습니다. 투자 성과가 검증됐다는 발표가 아니며 투자 유치액도 운용 성과를 보여 주지는 않습니다."
+    ],
+    "insight": "금융 에이전트의 제품 설계에서는 자금 집행 권한, 중단 시 동작, 기록과 총비용을 먼저 검토하세요. 회사의 사업 설명과 투자 성과 검증을 분리하세요.",
+    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425579/0/en/sterling-raises-30-million-to-put-an-ai-run-portfolio-in-every-investor-s-account.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.globenewswire.com/news-release/2026/12/21/3425579/0/en/sterling-raises-30-million-to-put-an-ai-run-portfolio-in-every-investor-s-account.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 7,
+    "day": "2026-12-23",
+    "category": "멀티모달",
+    "priority": "B",
+    "published": "",
+    "title": "YouTube Make with AI, 대화로 효과 제작 지원",
+    "summary": [
+      "YouTube 공식 도움말은 Make with AI에서 자연어 대화로 효과를 만들고 수정할 수 있다고 설명합니다. 제작자는 결과를 미리 보고 다듬은 뒤 내보낼 수 있습니다.",
+      "지원 범위에는 외형 변화·기본 상호작용·AI 이미지가 포함됩니다. 도움말은 AI 동영상 생성은 지원하지 않는다고 명시하므로 효과 제작과 영상 생성 기능을 구분해야 합니다.",
+      "효과의 동작과 시각적 결과는 미리보기로 확인해야 합니다. 이번 검토에서는 문서의 최초 게시일이나 모든 계정에 대한 제공 범위를 확정하지 못했습니다."
+    ],
+    "insight": "브랜드 효과를 만들 때 샘플 입력과 다양한 화면에서 결과를 확인하고, 제작자가 검토한 버전만 배포하는 절차를 두세요.",
+    "url": "https://support.google.com/youtube/answer/19013941",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://support.google.com/youtube/answer/19013941"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 8,
+    "day": "2026-12-23",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "",
+    "title": "Antigravity Remote Agents, 관리형 클라우드에서 작업 지속",
+    "summary": [
+      "Google 공식 문서는 Remote Agents가 격리된 관리형 클라우드에서 도구와 작업을 실행한다고 설명합니다. 브라우저를 닫거나 노트북을 잠자기 상태로 바꿔도 실행을 이어갈 수 있습니다.",
+      "개인 계정은 무료·AI Plus·Pro·Ultra에서 지원하지만 예약 자동화는 무료·Plus에 포함되지 않습니다. 업무 계정은 지원 요금제와 관리자의 활성화 조건을 별도로 충족해야 합니다.",
+      "웹·앱·모바일·CLI에서 접근할 수 있으며 로컬 컴퓨터 원격 제어와 실행 장소가 다릅니다. 문서에서 최초 발표일을 확인하지 못해 공개일은 미확인으로 두었습니다."
+    ],
+    "insight": "백그라운드 작업을 옮길 때 실행 환경과 저장소·비밀·결과 보존 조건을 확인하고, 일반 원격 실행과 예약 기능의 요금제 차이를 검토하세요.",
+    "url": "https://antigravity.google/docs/remote-agents/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://antigravity.google/docs/remote-agents/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 9,
+    "day": "2026-12-23",
+    "category": "에이전트",
+    "priority": "S",
+    "published": "2026-12-21",
+    "title": "Amazon Instinct, 문자 대화 안에서 쇼핑 추천 지원",
+    "summary": [
+      "Amazon은 12월 21일 Instinct에서 Alexa 기반 쇼핑 지원을 소개했습니다. 미국 Instinct 이용자가 iMessage나 RCS 대화로 상품을 탐색하고 추천을 받을 수 있다고 설명했습니다.",
+      "추천을 받기 위해 Amazon 계정을 연결할 필요는 없지만, 구매 단계에서는 Amazon 앱이나 웹사이트로 이동합니다. 대화에서 추천을 받은 사실과 실제 결제 승인은 구분됩니다.",
+      "이번 발표의 제공 범위는 미국입니다. 한국 제공 여부나 모든 메시징 앱의 지원으로 확대하지 않았으며, 추천 품질은 실제 구매 요구에 따라 확인하셔야 합니다."
+    ],
+    "insight": "쇼핑 에이전트를 설계할 때 추천 단계와 계정 인증·결제를 분리하고, 사용자가 구매 조건을 확인하는 지점을 명확하게 두세요.",
+    "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 10,
+    "day": "2026-12-23",
+    "category": "에이전트·연구",
+    "priority": "A",
+    "published": "2026-12-21",
+    "title": "SMAT, 작업 중 팀 구성을 조정하는 다중 에이전트 연구",
+    "summary": [
+      "저자들은 12월 21일 제출한 arXiv 프리프린트에서 구성원들이 팀 규모·역할과 공유 맥락을 조정하는 SMAT를 제안했습니다. HF Daily Papers의 소개일은 12월 22일로 원문 제출일과 다릅니다.",
+      "ProgramBench에서 고정 32개 에이전트 비교군보다 성공률 8.9%포인트 향상과 비용 43% 절감을 보고했습니다. 이는 논문이 정한 모델·과제·비용 산정 조건에서 얻은 결과입니다.",
+      "TerminalBench 4.1 평가는 전체 66개 중 56개 과제에 한정됐습니다. 저자들은 기존 평가가 주로 단일 에이전트용이며 팀 조직 능력도 기반 모델에 의존한다는 한계를 설명했습니다."
+    ],
+    "insight": "에이전트 수를 늘리는 실험에서는 동일 비용 비교군과 팀 구성 변경 기록을 함께 남기세요. 공개 벤치마크의 부분집합 결과를 전체 업무 성능으로 일반화하지 마세요.",
+    "url": "https://arxiv.org/abs/2612.34628",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.34628"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 11,
+    "day": "2026-12-23",
+    "category": "평가·연구",
+    "priority": "A",
+    "published": "2026-12-20",
+    "title": "Hidden Positives, 코드 검색 평가의 누락 정답 분석",
+    "summary": [
+      "12월 20일 최초 제출된 arXiv 저자 원고는 코드 검색 벤치마크의 누락된 정답을 분석합니다. HF 소개일은 12월 22일이며, 이번 검토에서는 별도의 동료 심사 완료 여부를 확정하지 않았습니다.",
+      "6개 벤치마크의 질의·코드 11,861쌍 감사에서 모델 판정상 관련 있는 결과의 58.9~92.6%가 기존 정답에 없었다고 보고했습니다. 약 1억 9,300만 쌍의 MegaCode 데이터와 여러 크기의 임베딩 모델도 제시했습니다.",
+      "통일 평가에는 LLM 판정과 검색 상위 10개 제한이 적용됩니다. 원래 정답 기준에서는 제안 모델이 항상 최고가 아니며, 실제 사용자 질의는 문서 설명문 기반 질의보다 어렵다는 한계도 확인했습니다."
+    ],
+    "insight": "코드 검색 모델을 교체하기 전에 실패 표본에 누락 정답이 있는지 점검하세요. 자동 판정·사람 검토·실제 개발자 질의 결과를 나눠 비교하는 것이 유용합니다.",
+    "url": "https://arxiv.org/abs/2612.33656",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.33656"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 12,
+    "day": "2026-12-23",
+    "category": "연구·평가",
+    "priority": "A",
+    "published": "2026-12-21",
+    "title": "Ichnia, 일반·의료 심층 조사에서 근거 상태 관리 연구",
+    "summary": [
+      "저자들은 12월 21일 제출한 arXiv 프리프린트에서 일반 조사와 의료 문헌 조사를 위한 Ichnia를 제안했습니다. HF Daily Papers에서는 12월 22일 소개됐으며, 전체 350억·활성 30억 매개변수 모델을 사용합니다.",
+      "일반형에서 BrowseComp 88.1, 텍스트 HLE 63.5를 보고했습니다. 의료형의 결과는 MedProbeBench 52.4/100, GuideEvo 20.8/100으로 서로 다른 평가의 척도를 구분해서 읽어야 합니다.",
+      "후보 답변·근거 충돌·열린 질문을 기록하는 방식이 핵심입니다. 저자들은 지침의 근거 종합과 결정 수준의 연결에 한계가 남는다고 설명했으며, 이 결과는 임상 사용의 안전성이나 유효성을 입증하지 않습니다."
+    ],
+    "insight": "심층 조사 시스템은 정답률뿐 아니라 인용 근거·빠진 주장·상충 근거의 추적 가능성을 평가하세요. 의료 문헌 과제의 벤치마크 점수를 실제 진료 판단으로 전환하지 마세요.",
+    "url": "https://arxiv.org/abs/2612.34550",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.34550"
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
