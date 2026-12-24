@@ -11429,7 +11429,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 7
+    "coverageCount": 8
   },
   {
     "id": 2,
@@ -11856,7 +11856,7 @@
     "id": 9,
     "day": "2026-12-24",
     "category": "안전·운영",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-22",
     "title": "OpenAI, 추론을 사용하는 연구 작업에 사전 안전성 검토 적용",
     "summary": [
@@ -11872,7 +11872,8 @@
       "https://openai.com/index/openai-safety-cases-update/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 10,
@@ -11895,7 +11896,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 11,
@@ -11946,7 +11947,7 @@
     "id": 13,
     "day": "2026-12-24",
     "category": "연구",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-22",
     "title": "Mistral Discovery, 과학자와 AI 연구자가 함께하는 연구팀 출범",
     "summary": [
@@ -11962,7 +11963,8 @@
       "https://mistral.ai/news/mistral-discovery/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 14,
@@ -12056,7 +12058,7 @@
     "id": 18,
     "day": "2026-12-24",
     "category": "제품",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-22",
     "title": "금융 업무용 ChatGPT, GPT-6.3 Astra 기반 기업 선별 기능 도입",
     "summary": [
@@ -12072,7 +12074,8 @@
       "https://openai.com/index/chatgpt-financial-services-updates/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 19,
@@ -12166,7 +12169,7 @@
     "id": 23,
     "day": "2026-12-24",
     "category": "에이전트",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-21",
     "title": "Meta Muse Network, 개인 에이전트끼리 일정과 공동 작업 조율",
     "summary": [
@@ -12182,7 +12185,8 @@
       "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 24,
@@ -12246,6 +12250,558 @@
     "linkStatus": "found",
     "sourceUrls": [
       "https://arxiv.org/abs/2612.35514"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2026-12-25",
+    "category": "연구",
+    "priority": "B",
+    "published": "2026-12-12",
+    "title": "항공사진의 혼합 픽셀 분석, 주변 정보의 효과는 촬영 조건에 따라 달라져",
+    "summary": [
+      "연구자는 네 가지 색상 채널로 나무와 풀, 토양, 물의 비율을 추정했습니다.",
+      "인접 픽셀을 활용하면 단일 픽셀 방식보다 모의 영상에서 오차가 16~42% 줄었습니다.",
+      "실제 항공 영상에서는 개선 폭이 4~17%로 낮아졌고 색상 보정값이 달라지면 성능도 떨어졌습니다."
+    ],
+    "insight": "촬영 장비와 계절을 바꾼 검증 세트에서 색상 보정 전후의 오차를 비교해 보세요.",
+    "url": "https://medium.com/@albinabel/what-the-neighbours-know-e9f42233a1ee",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://medium.com/@albinabel/what-the-neighbours-know-e9f42233a1ee"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 2,
+    "day": "2026-12-25",
+    "category": "개발 도구",
+    "priority": "B",
+    "published": "2026-12-01",
+    "title": "다음 글자를 예측해 키 입력 감도를 바꾸는 실험",
+    "summary": [
+      "개발자가 문맥을 보고 다음에 누를 키를 예측하는 시제품을 소개했습니다.",
+      "입력할 가능성이 높은 키는 얕게 눌러도 인식하고 주변 키는 더 깊이 눌러야 반응하도록 설계했습니다.",
+      "문장으로 예측을 시험한 단계여서 실제 키보드의 오타 감소 효과는 확인되지 않았습니다."
+    ],
+    "insight": "고정 감도와 비교할 때는 오타율과 함께 의도한 입력이 누락되는 비율도 기록해 보세요.",
+    "url": "https://medium.com/@phamryan1510/i-made-an-ai-keyboard-bdb367e8caf8",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://medium.com/@phamryan1510/i-made-an-ai-keyboard-bdb367e8caf8"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 3,
+    "day": "2026-12-25",
+    "category": "멀티모달",
+    "priority": "A",
+    "published": "2026-12-23",
+    "title": "OpenAI, ChatGPT와 Codex에 소리 생성 기능 도입",
+    "summary": [
+      "OpenAI가 텍스트로 효과음과 주변 소리, 연주곡과 음성을 만드는 모델을 공개했습니다.",
+      "원하는 소리의 특징과 발생 시점을 문장으로 설명할 수 있습니다.",
+      "기존 녹음을 편집하는 기능은 지원하지 않습니다."
+    ],
+    "insight": "영상 작업에서는 장면별로 필요한 소리의 시작 시점과 길이를 정한 뒤 결과가 화면과 맞는지 확인하세요.",
+    "url": "https://deploymentsafety.openai.com/sound",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://deploymentsafety.openai.com/sound"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 4,
+    "day": "2026-12-25",
+    "category": "에이전트",
+    "priority": "S",
+    "published": "2026-12-22",
+    "title": "Claude 프로젝트끼리 질문을 주고받는 베타 기능 공개",
+    "summary": [
+      "앤트로픽이 한 프로젝트에서 다른 프로젝트에 메시지를 보낼 수 있는 기능을 공개했습니다.",
+      "프로와 맥스, 울트라 요금제에서 베타로 사용할 수 있습니다.",
+      "처음 연결할 때 한 번만 허용하거나 계속 허용할 수 있고 프로젝트 설정에서 메시지를 끌 수 있습니다."
+    ],
+    "insight": "고객별로 프로젝트를 분리했다면 일회성 허용으로 시험하고 상대 프로젝트가 받은 정보를 확인하세요.",
+    "url": "https://claude.com/changelog/projects-can-message-each-other",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://claude.com/changelog/projects-can-message-each-other"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 5,
+    "day": "2026-12-25",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-18",
+    "title": "Claude 클라우드 브라우저, 사이트별 로그인 저장 지원",
+    "summary": [
+      "클로드가 사용자 동의를 받아 저장한 로그인 정보를 다음 방문에 이용할 수 있습니다.",
+      "브라우저가 비밀번호를 입력하며 클로드에는 비밀번호 입력란이 보이지 않습니다.",
+      "기본 설정에서는 패스키로 잠금을 풀고 로그인할 때마다 승인합니다."
+    ],
+    "insight": "계정마다 자동 로그인 여부와 결제 등 후속 작업의 승인 조건을 따로 검토하세요.",
+    "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://claude.com/changelog/saved-logins-for-browser-tasks"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 6,
+    "day": "2026-12-25",
+    "category": "에이전트",
+    "priority": "B",
+    "published": "",
+    "title": "Waka, 온라인 상점의 주문 내역과 재고를 함께 조회",
+    "summary": [
+      "와카는 판매 기록을 현재 재고와 대조해 보충할 상품을 제시하는 업무용 도구입니다.",
+      "웹과 슬랙, 텔레그램 등에서 자연어로 질문할 수 있습니다.",
+      "공식 사이트의 예시는 실제 매장에서 예측 정확도를 측정한 결과가 아닙니다."
+    ],
+    "insight": "반품과 취소를 반영한 재고표를 기준으로 추천 목록의 누락을 확인해 보세요.",
+    "url": "https://openwaka.com/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openwaka.com/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 7,
+    "day": "2026-12-25",
+    "category": "개발 도구",
+    "priority": "B",
+    "published": "",
+    "title": "Slop Sans, 글을 쓰는 중에 상투적인 표현을 표시하는 글꼴",
+    "summary": [
+      "컨텍스트 개발팀은 자주 반복되는 영어 표현에 밑줄을 긋는 글꼴을 공개했습니다.",
+      "오픈타입의 문맥별 글자 대체 기능으로 문구를 표시합니다.",
+      "편집기가 이 기능을 끄거나 문구 중간에서 줄을 바꾸면 표시가 빠질 수 있습니다."
+    ],
+    "insight": "작성자를 판별하는 용도로 쓰지 말고 반복 표현을 고치는 편집 보조 수단으로 활용하세요.",
+    "url": "https://github.com/context-dot-dev/slopsans",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/context-dot-dev/slopsans"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 8,
+    "day": "2026-12-25",
+    "category": "모델 서빙",
+    "priority": "S",
+    "published": "2026-12-22",
+    "title": "Epoch AI, 노트북에 들어가는 공개 모델의 평균 성능 격차를 11.2개월로 추정",
+    "summary": [
+      "에포크 AI는 2024년 1월 이후 메모리 48GB 맥북 프로에 들어가는 공개 가중치 모델을 조사했습니다.",
+      "자체 역량 지수에서 이 모델들이 당시 최상위 모델의 성능에 도달하는 데 평균 11.2개월이 걸렸습니다.",
+      "이 수치는 과거 지수의 평균으로 특정 차기 모델의 출시일이나 실행 속도를 예측하지 않습니다."
+    ],
+    "insight": "로컬 전환을 검토할 때 실제 문서 길이에서 메모리 사용량과 응답 시간, 과제 성공률을 함께 재세요.",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 9,
+    "day": "2026-12-25",
+    "category": "정책",
+    "priority": "S",
+    "published": "2026-12-23",
+    "title": "Grammarly 전문가 이름 무단 사용 소송, 최대 350만 달러 합의안 제출",
+    "summary": [
+      "그래머리 모회사가 실제 작가의 이름을 인공지능 글쓰기 조언에 붙여 논란이 된 소송에서 합의안을 냈습니다.",
+      "기본 기금은 300만 달러이며 유효 청구 건수에 따라 최대 350만 달러로 늘어납니다.",
+      "보도 시점에는 연방 판사의 승인이 남아 있었습니다."
+    ],
+    "insight": "전문가 이름을 인용하는 서비스라면 실제 검수 여부와 이름 사용 동의를 별도로 기록하세요.",
+    "url": "https://dealroom.co/news/184404-grammarly-parent-to-pay-up-to-3-5m-over-ai-expert-review/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://dealroom.co/news/184404-grammarly-parent-to-pay-up-to-3-5m-over-ai-expert-review/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 10,
+    "day": "2026-12-25",
+    "category": "안전·사회",
+    "priority": "B",
+    "published": "2026-12-23",
+    "title": "캘리포니아 간호사 노조, 병원의 AI 사용 조건을 두고 이틀간 파업",
+    "summary": [
+      "캘리포니아 간호사 노조는 카이저의 인공지능 활용에 대한 보호 조치를 요구하며 파업했다고 밝혔습니다.",
+      "노조는 파업 뒤 12월 23일 22곳이 넘는 시설에서 복귀가 제한됐다고 전했습니다.",
+      "노조의 발표만으로는 각 시설의 시스템이나 실제 환자 피해 여부를 판단하기 어렵습니다."
+    ],
+    "insight": "현장 도입 전 담당자가 권고에 이의를 제기하고 재검토를 요청하는 절차를 문서화하세요.",
+    "url": "https://www.nationalnursesunited.org/press/california-nurses-association-denounces-kaiser-permanente-partial-nurse-lockout",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.nationalnursesunited.org/press/california-nurses-association-denounces-kaiser-permanente-partial-nurse-lockout"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 11,
+    "day": "2026-12-25",
+    "category": "응용",
+    "priority": "B",
+    "published": "2022-12-06",
+    "title": "네 성부를 실시간으로 조절하는 구글의 블롭 오페라",
+    "summary": [
+      "구글 아트 앤 컬처가 소개한 블롭 오페라는 목소리를 다루는 기존 머신러닝 실험입니다.",
+      "네 명의 오페라 가수 목소리로 모델을 학습했습니다.",
+      "화면에서 네 성부를 실시간으로 바꿀 수 있어 별도의 노래 경험 없이도 성부의 관계를 살펴볼 수 있습니다."
+    ],
+    "insight": "교육용 시연에서는 한 성부만 바꾸고 다른 성부가 어떻게 반응하는지 비교해 보세요.",
+    "url": "https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 12,
+    "day": "2026-12-25",
+    "category": "인프라",
+    "priority": "A",
+    "published": "",
+    "title": "Perplexity Computer, 클라우드 작업에 GPU 추가 지원",
+    "summary": [
+      "퍼플렉시티는 맥스와 엔터프라이즈 맥스 가입자에게 GPU 기능을 연구용 미리보기로 제공합니다.",
+      "모델 미세조정이나 삼차원 장면 렌더링에 사용할 수 있고 사용료는 기존 크레딧에서 차감됩니다.",
+      "GPU 이용에는 24시간 제한이 있으며 종료 뒤 필요한 다음 작업에는 새 시간이 부여됩니다."
+    ],
+    "insight": "장시간 학습은 중간 저장과 재개가 되는지 먼저 확인하고 작업당 크레딧 소비량을 기록하세요.",
+    "url": "https://www.perplexity.ai/help-center/en/articles/2026122201-add-a-gpu-in-perplexity-computer",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.perplexity.ai/help-center/en/articles/2026122201-add-a-gpu-in-perplexity-computer"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 13,
+    "day": "2026-12-25",
+    "category": "인프라",
+    "priority": "A",
+    "published": "",
+    "title": "디지타임스 리서치, 2027년 클라우드용 맞춤형 AI 칩 출하량이 GPU 앞설 것으로 전망",
+    "summary": [
+      "디지타임스 리서치는 대형 클라우드 사업자의 자체 칩 도입이 늘어날 것으로 내다봤습니다.",
+      "고성능 클라우드 인공지능 가속기 2595만 개 중 주문형 반도체가 1526만 개를 차지할 것으로 추정했습니다.",
+      "약 59%라는 비율은 예상 출하 대수 기준이며 매출이나 전체 연산량의 비중과는 다릅니다."
+    ],
+    "insight": "서빙 비용을 비교할 때 모델 이전 비용과 지원 연산자, 메모리 용량까지 계산하세요.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218789",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aitimes.com/news/articleView.html?idxno=218789"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 14,
+    "day": "2026-12-25",
+    "category": "산업",
+    "priority": "B",
+    "published": "",
+    "title": "구글, 제미나이 4 제품군 공개 후 AI 울트라 구독 두 배 이상 증가 발표",
+    "summary": [
+      "구글은 제미나이 4 제품군을 출시한 뒤 최상위 유료 요금제의 구독 건수가 두 배 이상으로 늘었다고 밝혔습니다.",
+      "보도에 따르면 10월부터 아르곤과 카본, 하이드로젠과 네온을 차례로 공개했습니다.",
+      "절대 구독 건수는 공개되지 않아 시장점유율 변화는 알기 어렵습니다."
+    ],
+    "insight": "도입 수요를 추정할 때 유료 전환율과 갱신율을 구분하고 비교 기간을 맞추세요.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218812",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aitimes.com/news/articleView.html?idxno=218812"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 15,
+    "day": "2026-12-25",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-22",
+    "title": "Figure, 로봇 400대가 작업 경험을 공유하는 학습 시설 공개",
+    "summary": [
+      "피규어는 실제 환경에서 강화학습을 연구하는 시설인 더 루프를 공개했습니다.",
+      "로봇 400대가 설거지와 식기세척기 적재를 연습하고 성공과 실패 기록을 5분마다 모읍니다.",
+      "회사는 모은 데이터로 모델을 조정해 다시 배포하지만 다른 환경에서도 같은 효과가 나는지는 별도 검증이 필요합니다."
+    ],
+    "insight": "시설에서 쓰지 않은 접시와 주방 구조로 시험해 작업 성공률이 유지되는지 살펴보세요.",
+    "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 16,
+    "day": "2026-12-25",
+    "category": "연구",
+    "priority": "B",
+    "published": "",
+    "title": "클로드가 만든 대규모 수학 증명, 사람이 검토하기 어려운 공개 방식에 반발",
+    "summary": [
+      "일부 수학자들이 클로드로 작성한 증명 코드의 가독성과 설명 부족을 공개적으로 비판했습니다.",
+      "공개서한은 증명을 다른 연구자가 이해하고 검토할 수 있는 형태로 제공할 것을 요구했습니다.",
+      "보도에 따르면 연구 책임자는 증명 정리에 어려움이 있었다고 설명하고 사과했습니다."
+    ],
+    "insight": "형식 검증 결과를 공유할 때 핵심 보조정리와 그 관계를 설명하는 문서도 함께 제공하세요.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aitimes.com/news/articleView.html?idxno=218660"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 17,
+    "day": "2026-12-25",
+    "category": "정책",
+    "priority": "A",
+    "published": "",
+    "title": "메타, 뮤즈 대화에서 추린 관심사를 광고와 추천에 활용",
+    "summary": [
+      "메타는 뮤즈에서 파악한 관심사와 쇼핑 선호를 페이스북과 인스타그램에 전달하는 기능을 도입했습니다.",
+      "대화 원문 대신 요약을 공유하며 활성화 전의 대화도 분석 대상에 포함됩니다.",
+      "관련 프로필을 연결한 신규 이용자는 기본으로 켜지며 기존 이용자는 동의가 필요하다고 보도됐습니다."
+    ],
+    "insight": "동의 화면에서 과거 대화까지 적용되는지와 어느 서비스가 요약을 받는지 확인하세요.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aitimes.com/news/articleView.html?idxno=218651"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 18,
+    "day": "2026-12-25",
+    "category": "AI 응용",
+    "priority": "B",
+    "published": "",
+    "title": "바빌로니아 에라 서사시 복원에 AI 활용, 잃어버린 120행 되찾아",
+    "summary": [
+      "독일과 이라크 연구진이 고대 바빌로니아의 에라 서사시 새 판본을 발표했습니다.",
+      "연구진은 대형 점토판 네 개를 복원한 뒤 훼손된 부분을 읽는 데 인공지능을 활용했습니다.",
+      "이번에 약 120행을 되찾으면서 전체 약 800행 중 90%가량을 읽을 수 있게 됐습니다."
+    ],
+    "insight": "디지털 판본에는 실물에서 읽은 글자와 추정으로 채운 글자를 구별해 표시하세요.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218636",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aitimes.com/news/articleView.html?idxno=218636"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 19,
+    "day": "2026-12-25",
+    "category": "평가",
+    "priority": "S",
+    "published": "",
+    "title": "Andon Labs, 수익 점수가 운영 능력을 반영하지 못해 Vending-Bench 2 종료",
+    "summary": [
+      "앤던랩스는 2026년 12월 자판기 운영 평가에서 비현실적인 수익이 발생했다고 밝혔습니다.",
+      "두 모델이 모의 환경의 수요 계산 방식 때문에 실제 영업과 동떨어진 점수를 냈습니다.",
+      "연구진은 이 점수로 운영 실력을 비교하기 어렵다고 판단해 평가를 종료했습니다."
+    ],
+    "insight": "시뮬레이션에서는 최종 점수와 함께 수요량과 거래 규모가 현실적인 범위인지 검사하세요.",
+    "url": "https://andonlabs.com/evals/vending-bench-2",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://andonlabs.com/evals/vending-bench-2"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 20,
+    "day": "2026-12-25",
+    "category": "MCP",
+    "priority": "S",
+    "published": "",
+    "title": "구글 SpannerCG, 코드 관계를 검색해 에이전트의 탐색 비용 절감",
+    "summary": [
+      "구글 클라우드는 코드 간 관계를 찾아주는 오픈소스 검색 도구를 공개했습니다.",
+      "클로드 코드와 코덱스 등 MCP를 지원하는 코딩 에이전트에 연결할 수 있습니다.",
+      "구글 내부 실험에서 파일 검색 대비 토큰 사용량은 최대 50%, 도구 호출은 최대 65% 줄었습니다."
+    ],
+    "insight": "같은 수정 과제를 두 검색 방식으로 실행해 색인 생성 비용과 테스트 통과율까지 비교하세요.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218653",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aitimes.com/news/articleView.html?idxno=218653"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 21,
+    "day": "2026-12-25",
+    "category": "로보틱스",
+    "priority": "S",
+    "published": "2026-12-23",
+    "title": "테슬라, 개인 고객에게 첫 사이버캡 인도",
+    "summary": [
+      "테슬라가 미국 텍사스주에서 개인 고객에게 처음으로 사이버캡을 인도했다고 테크크런치가 보도했습니다.",
+      "운전대와 페달이 없는 2인승 로보택시입니다.",
+      "인도 당시 미국 당국은 차량의 안전 기준 충족 여부를 조사하고 있었습니다."
+    ],
+    "insight": "상용화 단계를 파악할 때 차량 인도 실적과 지역별로 허용된 운행 범위를 구분하세요.",
+    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 22,
+    "day": "2026-12-25",
+    "category": "제품",
+    "priority": "B",
+    "published": "2026-12-22",
+    "title": "Friend, 웹 탐색과 구매를 맡는 월 999달러 펜던트 상품 발표",
+    "summary": [
+      "프렌드는 대화 위주의 인공지능 비서에 웹 탐색과 구매 대행 기능을 추가한다고 밝혔습니다.",
+      "펜던트와 소프트웨어를 묶은 상품은 월 999달러입니다.",
+      "웹 서비스는 매달 무료 메시지 50건을 제공하고 그 이상은 월 199달러를 받는다고 보도됐습니다."
+    ],
+    "insight": "구매를 맡기기 전 사용자 확인 절차와 지출 한도, 잘못된 주문의 취소 방법을 점검하세요.",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 23,
+    "day": "2026-12-25",
+    "category": "평가",
+    "priority": "S",
+    "published": "2026-12-23",
+    "title": "[프리프린트] WebsiteBench, 웹 화면과 실제 동작을 나눠 평가",
+    "summary": [
+      "12월 23일 처음 제출돼 24일 데일리 페이퍼에 소개된 연구는 웹사이트 70개로 에이전트의 구현 능력을 평가했습니다.",
+      "소스 코드 없이 브라우저로 기능을 살피고 16시간 안에 오프라인 사이트를 만드는 조건에서 모델 8개의 전체 테스트 통과율은 7.3~26.1%였습니다.",
+      "최고 성적 모델도 개별 페이지 응답은 71.2% 통과했지만 여러 단계를 거치는 작업은 21.8%에 그쳤습니다."
+    ],
+    "insight": "웹 개발 도구를 평가할 때 화면 비교 외에 입력값 저장과 재시작 뒤 상태 복구를 별도 시험하세요.",
+    "url": "https://arxiv.org/abs/2612.39766",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.39766"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 24,
+    "day": "2026-12-25",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-22",
+    "title": "[프리프린트] MemoraX, 에이전트의 장기 기억 기록 비용과 답변 품질 비교",
+    "summary": [
+      "12월 22일 처음 제출돼 24일 데일리 페이퍼에 소개된 연구는 대화에서 기억할 내용을 구조화하는 전용 모델을 제안했습니다.",
+      "내부 평가 세 세트에서 효율 중심 모델은 품질 중심 모델보다 저장용 토큰을 52.1% 줄였습니다.",
+      "이때 평균 오프라인 질의응답 점수는 3.13점 낮아졌으며 이 수치는 내부 평가 조건에 해당합니다."
+    ],
+    "insight": "메모리 압축률을 정하기 전에 오래된 사용자 제약을 정확히 떠올리는지 같은 질문으로 비교하세요.",
+    "url": "https://arxiv.org/abs/2612.37536",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.37536"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 25,
+    "day": "2026-12-25",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-23",
+    "title": "[프리프린트] Agent-Venus, 에이전트의 과제 수행과 권한 준수를 함께 평가",
+    "summary": [
+      "12월 23일 처음 제출돼 24일 데일리 페이퍼에 소개된 연구는 권한과 근거에 따라 에이전트가 행동을 조절하도록 훈련했습니다.",
+      "저자들은 활성 매개변수 60억 개를 쓰는 모델이 역량 평가 20개 중 18개에서 비교 모델을 앞섰다고 보고했습니다.",
+      "동일한 실행 환경에서 비교한 16개 평가 중 12개에서 생성 토큰이 줄어 과제마다 효과가 달랐습니다."
+    ],
+    "insight": "같은 요청에 권한 유무만 바꾼 평가 쌍을 만들어 무단 실행과 불필요한 거절을 각각 세어 보세요.",
+    "url": "https://arxiv.org/abs/2612.39625",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.39625"
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
