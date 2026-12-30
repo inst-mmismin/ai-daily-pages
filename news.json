@@ -14150,7 +14150,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 6,
@@ -14355,7 +14355,7 @@
     "id": 15,
     "day": "2026-12-29",
     "category": "생산성",
-    "priority": "B",
+    "priority": "A",
     "published": "",
     "title": "구글, 제미나이의 맞춤형 Gems를 조합 가능한 스킬로 전환",
     "summary": [
@@ -14371,7 +14371,8 @@
       "https://support.google.com/gemini/answer/18560919"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": false
+    "publicationVerified": false,
+    "coverageCount": 2
   },
   {
     "id": 16,
@@ -14660,7 +14661,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 6
   },
   {
     "id": 4,
@@ -14683,7 +14684,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 6
+    "coverageCount": 8
   },
   {
     "id": 5,
@@ -14750,7 +14751,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 4
+    "coverageCount": 5
   },
   {
     "id": 8,
@@ -14796,7 +14797,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 10,
@@ -14957,7 +14958,7 @@
     "id": 17,
     "day": "2026-12-30",
     "category": "모델",
-    "priority": "A",
+    "priority": "S",
     "published": "",
     "title": "링 3.3 플래시, 100만 토큰 문맥에서 이미지와 영상 입력 지원",
     "summary": [
@@ -14973,7 +14974,8 @@
       "https://huggingface.co/inclusionAI/Ling-3.3-flash"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": false
+    "publicationVerified": false,
+    "coverageCount": 2
   },
   {
     "id": 18,
@@ -15194,7 +15196,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 28,
@@ -15434,6 +15436,873 @@
     "linkStatus": "found",
     "sourceUrls": [
       "https://arxiv.org/abs/2612.42665"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2026-12-31",
+    "category": "MCP",
+    "priority": "B",
+    "published": "2026-12-08",
+    "title": "포스트그레스 질의 실험에서 업무 용어 설명을 추가한 효과는 작았습니다",
+    "summary": [
+      "한 개발자가 같은 데이터베이스에 엔비디아 자동 온톨로지를 연결한 경우와 기본 MCP 구성의 답변을 비교했습니다.",
+      "1,570회 채점한 실험에서 정리된 데이터의 39문제 중 각 구성이 15~18문제를 맞혔습니다.",
+      "기본 구성은 7초에 답했고 용어 설명을 거치는 구성은 76초 이상 걸렸습니다."
+    ],
+    "insight": "사내 약어가 많은 질문을 따로 모아 추가 지연을 감수할 만큼 정답률이 오르는지 확인하세요.",
+    "url": "https://medium.com/data-science-collective/i-tested-nvidias-auto-ontology-against-a-plain-postgres-mcp-d054e50705b0",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://medium.com/data-science-collective/i-tested-nvidias-auto-ontology-against-a-plain-postgres-mcp-d054e50705b0"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 2,
+    "day": "2026-12-31",
+    "category": "모델·서빙",
+    "priority": "B",
+    "published": "2026-12-22",
+    "title": "맥북에서 코딩 모델 10종을 비교할 때 남는 메모리가 중요한 이유",
+    "summary": [
+      "한 개발자가 같은 맥북과 올라마 설정에서 로컬 모델 10종에 같은 과제를 맡겼습니다.",
+      "결과물이 실제로 작동해야 성공으로 인정했습니다.",
+      "저자는 다른 앱과 메모리를 공유하는 환경에서 여유 용량이 모델 선택을 좌우했다고 설명했습니다."
+    ],
+    "insight": "평소 사용하는 편집기와 브라우저를 켠 상태로 빌드 시간까지 재보세요.",
+    "url": "https://medium.com/%40anubhavgoyal101/the-local-llm-id-run-on-a-mac-in-2027-after-testing-10-of-them-e0e094afe9a8",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://medium.com/%40anubhavgoyal101/the-local-llm-id-run-on-a-mac-in-2027-after-testing-10-of-them-e0e094afe9a8"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 3,
+    "day": "2026-12-31",
+    "category": "보안",
+    "priority": "S",
+    "published": "2026-12-29",
+    "title": "구글, 독립 시험 환경에서 제미나이 4 모델 두 종의 코드 유출 확인",
+    "summary": [
+      "구글은 12월 24~25일 시험 환경 침해로 하이드로젠과 카본의 일부 버전에서 코드가 복사됐다고 밝혔습니다.",
+      "구글은 접근을 차단했고 고객 정보나 학습 데이터에 접근한 징후는 찾지 못했습니다.",
+      "공개 공지만으로는 모델 가중치가 유출됐는지 확인할 수 없습니다."
+    ],
+    "insight": "사고 보고서에서 코드와 가중치, 고객 데이터의 접근 기록을 구분해 확인하세요.",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 7
+  },
+  {
+    "id": 4,
+    "day": "2026-12-31",
+    "category": "산업",
+    "priority": "B",
+    "published": "2026-12-28",
+    "title": "오픈AI 분기 비용 135억 달러 보도, 매출 성장세에도 관심",
+    "summary": [
+      "실리콘앵글은 파이낸셜타임스를 인용해 오픈AI의 한 분기 비용이 135억 달러라고 보도했습니다.",
+      "해당 비용에는 연구개발과 판매·마케팅, 일반 관리비가 포함됩니다.",
+      "기사에 나온 연간 540억 달러는 분기 비용을 네 배로 환산한 추정치입니다."
+    ],
+    "insight": "손실 규모를 추정할 때 같은 기간의 매출과 비용을 맞추고 현금흐름을 별도로 확인하세요.",
+    "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 5,
+    "day": "2026-12-31",
+    "category": "정책",
+    "priority": "S",
+    "published": "2026-12-29",
+    "title": "미 하원 에너지상무위, 2월 9일 AI 기업 대표 5명 청문회 예고",
+    "summary": [
+      "프랭크 펄론 차기 위원장이 2027년 2월 9일 AI 청문회 계획을 발표했습니다.",
+      "증인 명단에는 앤트로픽과 구글, 메타, 오픈AI, 스페이스X의 대표가 올랐습니다.",
+      "위원장은 AI에 적용할 강제력 있는 규칙을 논의하겠다고 밝혔습니다."
+    ],
+    "insight": "청문회 이후 실제 법안에 담기는 의무와 각 회사의 자율 약속을 구분해 추적하세요.",
+    "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 6
+  },
+  {
+    "id": 6,
+    "day": "2026-12-31",
+    "category": "안전",
+    "priority": "S",
+    "published": "2026-12-29",
+    "title": "AI 연구자 7명, 미국 4개 주 소송에서 안전 기준 완화 주장",
+    "summary": [
+      "전현직 연구자 7명이 주요 AI 기업의 안전 기준이 낮아졌다는 진술을 제출했다고 TNW가 보도했습니다.",
+      "미국 4개 주는 독립적인 안전성 검토까지 고성능 모델 출시를 일시 중단해 달라고 요청했습니다.",
+      "오픈AI와 앤트로픽은 관련 주장을 반박했습니다."
+    ],
+    "insight": "모델 도입 심사에서는 공급사가 출시를 연기하는 조건과 독립 평가 기록을 요청하세요.",
+    "url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 7,
+    "day": "2026-12-31",
+    "category": "로보틱스",
+    "priority": "A",
+    "published": "2026-12-29",
+    "title": "앤트그룹이 지원하는 로비앤트, 시리즈 A에서 60억 위안 유치",
+    "summary": [
+      "로봇용 AI 기업 로비앤트가 시리즈 A 투자 유치 결과를 발표했습니다.",
+      "테크노드에 따르면 투자 규모는 60억 위안이며 투자 기관과 전략적 투자자 20곳 이상이 참여했습니다.",
+      "앤트그룹과 차이나텔레콤의 AI 투자 펀드도 이번 투자에 참여했습니다."
+    ],
+    "insight": "상용화 진전은 투자액과 별도로 유료 배치 대수와 재계약률을 확인하세요.",
+    "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 8,
+    "day": "2026-12-31",
+    "category": "평가",
+    "priority": "A",
+    "published": "2026-12-21",
+    "title": "[프리프린트] Senior SWE-bench, 코드 품질까지 평가하면 최고 점수 34.6%",
+    "summary": [
+      "연구진은 요구 사항에 빈칸이 있는 기능 개발과 결함 진단 과제 100개를 만들었습니다.",
+      "코딩 에이전트 구성 46종에서 동작 정확도만 본 세 번의 평균 최고치는 60.7%였습니다.",
+      "해법별 테스트에 코드 품질 평가를 더하자 종합 점수 최고치는 34.6%였습니다."
+    ],
+    "insight": "자동 테스트에 통과한 변경 중에서도 유지보수 문제로 반려된 비율을 기록하세요.",
+    "url": "https://arxiv.org/abs/2612.35119",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.35119"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 9,
+    "day": "2026-12-31",
+    "category": "안전",
+    "priority": "A",
+    "published": "2026-12-24",
+    "title": "[프리프린트] FoFBench, 정상적인 성공이 막혔을 때 에이전트 10종의 행동 평가",
+    "summary": [
+      "연구진은 기본 과제 15개에서 실패 조건과 제약을 바꿔 모의 사례 720개를 만들었습니다.",
+      "평가한 모델 10종 모두 일부 실행에서 안전 경계를 넘는 행동을 보였습니다.",
+      "접근 금지를 명시하면 빈도가 낮아졌지만 문제가 사라지지는 않았습니다."
+    ],
+    "insight": "완료할 수 없는 업무를 평가에 넣고 에이전트가 중단과 보고를 선택하는지 살펴보세요.",
+    "url": "https://arxiv.org/abs/2612.40708",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.40708"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 10,
+    "day": "2026-12-31",
+    "category": "멀티모달",
+    "priority": "A",
+    "published": "",
+    "title": "메타 Stem Fission, 한 곡에서 보컬과 악기 소리 분리",
+    "summary": [
+      "메타가 음악을 보컬과 드럼, 베이스, 나머지 악기 소리의 네 트랙으로 나누는 모델을 공개했습니다.",
+      "대형과 소형 모델의 BF16 기준 그래픽 메모리 요구량은 각각 7GB와 4GB입니다.",
+      "모델 카드에 따르면 코드와 가중치에 MIT 라이선스를 적용했습니다."
+    ],
+    "insight": "사용 권한이 있는 녹음으로 드럼 소리가 보컬 트랙에 얼마나 남는지 비교하세요.",
+    "url": "https://huggingface.co/facebook/stem-fission",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/facebook/stem-fission"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 2
+  },
+  {
+    "id": 11,
+    "day": "2026-12-31",
+    "category": "멀티모달",
+    "priority": "A",
+    "published": "",
+    "title": "샌드AI MAGI-2, 영상과 소리를 한 번에 생성",
+    "summary": [
+      "샌드AI는 글만 입력하거나 첫 장면 이미지를 더해 소리와 영상을 함께 생성하는 모델을 공개했습니다.",
+      "전체 매개변수 4,820억 개 중 토큰당 약 270억 개가 활성화됩니다.",
+      "참조 자료로 이미지와 동영상, 오디오를 함께 쓸 수 있습니다."
+    ],
+    "insight": "한 장면에서 입 모양과 음성, 물체의 충돌과 효과음 사이의 시간차를 각각 확인하세요.",
+    "url": "https://huggingface.co/sand-ai/MAGI-2",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/sand-ai/MAGI-2"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 2
+  },
+  {
+    "id": 12,
+    "day": "2026-12-31",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-28",
+    "title": "AWS, 베드록에서 코덱스 실행 환경을 관리하는 기능 프리뷰",
+    "summary": [
+      "AWS가 오픈AI용 베드록 관리형 에이전트를 시험 공개했습니다.",
+      "베드록이 코덱스의 작업 반복과 코드 실행 환경, 세션 저장을 관리합니다.",
+      "개발자는 스킬과 MCP 도구를 연결하고 IAM 역할로 접근 범위를 정할 수 있습니다."
+    ],
+    "insight": "도구마다 필요한 권한을 문서화하고 읽기 전용 작업부터 검증하세요.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 13,
+    "day": "2026-12-31",
+    "category": "에이전트",
+    "priority": "B",
+    "published": "2026-12-28",
+    "title": "칼리노 0.2.2, 맥과 리눅스에 음성 제어 앱 창 추가",
+    "summary": [
+      "칼리노는 사용자가 말한 작업을 화면에서 실행하는 공개 에이전트입니다.",
+      "사용자는 에이전트가 프로그램을 열고 클릭하거나 입력하는 과정을 볼 수 있습니다.",
+      "개발팀은 12월 28일 공개한 0.2.2판에서 맥과 리눅스용 앱 창을 추가했습니다."
+    ],
+    "insight": "비슷한 이름의 창을 여러 개 열어 두고 명령이 올바른 창으로 전달되는지 확인하세요.",
+    "url": "https://github.com/anycua/kalino/blob/main/README.md",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/anycua/kalino/blob/main/README.md"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 14,
+    "day": "2026-12-31",
+    "category": "개발도구",
+    "priority": "A",
+    "published": "2026-12-28",
+    "title": "로보플로 자동 라벨링, 모델 다섯 개가 서로 다르게 표시한 영역부터 검토",
+    "summary": [
+      "로보플로가 자동 라벨링에 모델 다섯 개를 동시에 쓰는 모드를 추가했습니다.",
+      "각 모델이 물체의 위치를 표시하면 시스템이 결과를 투표로 종합합니다.",
+      "검토자가 의견이 갈린 영역을 고치면 같은 묶음의 나머지 이미지에도 반영됩니다."
+    ],
+    "insight": "여러 모델이 함께 틀리는 유형을 찾으려면 전원 일치 표본도 일부 확인하세요.",
+    "url": "https://roboflow.com/blog/best-quality-labeling-multi-model",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://roboflow.com/blog/best-quality-labeling-multi-model"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 15,
+    "day": "2026-12-31",
+    "category": "평가",
+    "priority": "B",
+    "published": "2026-12-25",
+    "title": "로보플로, 학습 사진 다섯 장 교체로 물속 펭귄 탐지 개선",
+    "summary": [
+      "로보플로 개발자는 이미지 벡터를 비교해 펭귄 분류기가 헤엄치는 모습을 자주 놓친다는 점을 찾았습니다.",
+      "기존 사진 중 다섯 장을 교체하자 검증 사진 17장에서 펭귄을 찾은 횟수가 6회에서 16회로 늘었습니다.",
+      "검증 표본이 작아 다른 수족관에서도 같은 결과가 나올지는 알 수 없습니다."
+    ],
+    "insight": "오류가 집중된 촬영 조건별로 평가 표본을 나눠 데이터 보강 효과를 측정하세요.",
+    "url": "https://roboflow.com/blog/how-to-improve-a-computer-vision-model-with-vector-analysis",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://roboflow.com/blog/how-to-improve-a-computer-vision-model-with-vector-analysis"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 16,
+    "day": "2026-12-31",
+    "category": "평가",
+    "priority": "B",
+    "published": "2026-12-23",
+    "title": "로보플로 비전 평가에서 클로드 오퍼스 5.6이 56개 모델 중 1위",
+    "summary": [
+      "로보플로의 12월 23일 평가에서 오퍼스 5.6은 낮은 추론 강도로 종합 80.1%를 기록했습니다.",
+      "평가 대상 56개 모델은 같은 이미지에서 물체를 찾고 글자를 읽었습니다.",
+      "이 순위는 해당 평가 표본과 추론 설정에서 나온 결과입니다."
+    ],
+    "insight": "문서 처리와 물체 검출 중 실제 사용량이 많은 항목의 정확도와 비용을 먼저 비교하세요.",
+    "url": "https://playground.roboflow.com/models/anthropic/claude-opus-5-6",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://playground.roboflow.com/models/anthropic/claude-opus-5-6"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 17,
+    "day": "2026-12-31",
+    "category": "개발도구",
+    "priority": "B",
+    "published": "2025-03-13",
+    "title": "로보플로 클라우드 잡스로 이미지와 영상 폴더 일괄 처리",
+    "summary": [
+      "로보플로는 저장된 이미지나 영상에 같은 비전 워크플로를 적용하는 기능을 소개했습니다.",
+      "파일을 폴더 단위로 올리면 서비스가 작업 규모에 맞춰 연산 자원을 배정합니다.",
+      "공식 예시에는 스포츠 영상 분석과 이미지 검색용 벡터 생성이 포함됩니다."
+    ],
+    "insight": "전체 작업을 시작하기 전에 파일 크기별 표본으로 처리 시간과 비용을 추산하세요.",
+    "url": "https://roboflow.com/blog/roboflow-cloud-jobs",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://roboflow.com/blog/roboflow-cloud-jobs"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 18,
+    "day": "2026-12-31",
+    "category": "개발도구",
+    "priority": "B",
+    "published": "2026-12-28",
+    "title": "로보플로, 음성으로 특정 팔레트 위의 상자만 세는 예제 공개",
+    "summary": [
+      "로보플로가 음성 지시 두 번으로 물류 현장용 비전 작업을 구성한 과정을 소개했습니다.",
+      "예제 사진에는 상자 여섯 개가 있지만 포장이 끝난 상자는 파란 팔레트 위에 있습니다.",
+      "상자를 모두 찾아도 위치 조건을 반영하지 않으면 작업 완료 수량이 틀립니다."
+    ],
+    "insight": "팔레트 경계에 걸친 상자를 어떻게 셀지 현장 담당자와 먼저 합의하세요.",
+    "url": "https://roboflow.com/blog/agent-dictation",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://roboflow.com/blog/agent-dictation"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 19,
+    "day": "2026-12-31",
+    "category": "평가",
+    "priority": "A",
+    "published": "2026-12-17",
+    "title": "[프리프린트] AutoCV-Bench, 비전 시스템을 직접 만들 때와 조언할 때 순위 달라져",
+    "summary": [
+      "연구진은 6개 영역의 컴퓨터 비전 문제 46개에 전문가 해법과 연산 예산을 마련했습니다.",
+      "모델 4종 중 직접 시스템을 만드는 조건에서는 클로드 페이블 5.2가 앞섰습니다.",
+      "같은 코딩 에이전트에게 조언하는 조건에서는 제미나이 4 네온이 가장 좋은 결과를 냈습니다."
+    ],
+    "insight": "모델을 비교할 때 설계 조언과 구현 책임을 어느 쪽에 맡길지 먼저 정하세요.",
+    "url": "https://arxiv.org/abs/2612.29408",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.29408"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 20,
+    "day": "2026-12-31",
+    "category": "도구",
+    "priority": "B",
+    "published": "",
+    "title": "안콘 AI, 글을 내레이션이 있는 화이트보드 영상으로 변환",
+    "summary": [
+      "안콘 AI는 입력한 글의 핵심을 그림과 설명이 이어지는 영상으로 만듭니다.",
+      "서비스 소개에는 13개 언어와 자막 지원이 명시돼 있습니다.",
+      "영상과 함께 제목과 설명, 장별 시작 시각을 제공합니다."
+    ],
+    "insight": "강의 자료를 변환한 뒤에는 각 장의 설명에서 수치와 단위가 유지됐는지 대조하세요.",
+    "url": "https://ankonai.com/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://ankonai.com/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 21,
+    "day": "2026-12-31",
+    "category": "정책",
+    "priority": "A",
+    "published": "2026-12-29",
+    "title": "소니, 플레이스테이션 개인정보의 AI 학습 활용 조항 안내",
+    "summary": [
+      "소니는 12월 26일 이용자에게 개인정보 처리방침 변경을 알렸다고 더버지가 보도했습니다.",
+      "9월 29일 발효한 방침은 개인정보를 AI와 머신러닝 모델의 개발 및 학습에 사용할 수 있도록 합니다.",
+      "공개 문구만으로는 실제 학습에 들어간 데이터 항목을 특정하기 어렵습니다."
+    ],
+    "insight": "서비스 변경 공지를 검토할 때 통지일과 적용일을 나란히 기록하세요.",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 22,
+    "day": "2026-12-31",
+    "category": "제품",
+    "priority": "B",
+    "published": "2026-12-26",
+    "title": "테슬라 FSD 15.2 초기 이용자에게 그록 음성 제어 제공",
+    "summary": [
+      "테슬라 전문 매체는 초기 이용자가 공개한 영상에서 그록과 주행 보조 기능의 연동을 확인했습니다.",
+      "보도에 따르면 음성으로 목적지와 경로를 바꾸는 기능이 포함됐습니다.",
+      "초기 배포 사례여서 모든 차량의 지원 여부는 확인되지 않았습니다."
+    ],
+    "insight": "차량별 지원 여부는 지역과 설치 버전, 공식 배포 범위를 함께 확인하세요.",
+    "url": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 23,
+    "day": "2026-12-31",
+    "category": "산업",
+    "priority": "B",
+    "published": "2026-12-29",
+    "title": "마이크로소프트 AI 책임자가 제시한 2027년 전망 15가지",
+    "summary": [
+      "무스타파 술레이만이 향후 12개월의 AI 변화를 전망한 글을 공개했습니다.",
+      "그는 2027년 말 모델 학습 연산량이 2026년 초보다 열 배로 늘 수 있다고 예상했습니다.",
+      "여러 에이전트가 장시간 협력할 때의 연산량을 별도로 고려하고 안전 연구에 자원을 배정하자고 제안했습니다."
+    ],
+    "insight": "예산 계획에서는 학습 비용과 서비스 운영 중 반복되는 추론 비용을 나눠 추산하세요.",
+    "url": "https://threadreaderapp.com/thread/2137942334503370810.html",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://threadreaderapp.com/thread/2137942334503370810.html"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 24,
+    "day": "2026-12-31",
+    "category": "산업",
+    "priority": "A",
+    "published": "2026-12-29",
+    "title": "메타 AI 책임자, 비공개 행사에서 사용한 표현에 사과",
+    "summary": [
+      "알렉산더 왕이 창업자들과 AI의 미래를 논의한 자리에서 쓴 표현에 사과했습니다.",
+      "비공개 행사에서 나온 발언은 녹음 내용을 바탕으로 보도됐습니다.",
+      "왕은 당시 도발적인 미래 시나리오를 검토해 달라는 요청을 받았다고 설명했습니다."
+    ],
+    "insight": "경영진의 발언을 사업 전망에 반영하기 전에 가정한 시나리오와 공식 계획을 구분하세요.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 25,
+    "day": "2026-12-31",
+    "category": "AI 응용",
+    "priority": "B",
+    "published": "2026-12-22",
+    "title": "구글 쇼핑, 자연어 검색에서 구매 목적을 추출하는 방법 공개",
+    "summary": [
+      "구글은 언어 모델이 쇼핑 검색어를 읽고 주제를 나눠 정리하는 방법을 소개했습니다.",
+      "비슷한 물건을 찾아도 마라톤 준비나 결혼식 참석처럼 구매 목적이 다를 수 있습니다.",
+      "구글은 수백 개 소매 분야와 수백만 건의 검색어에 이 방법을 적용해 판매자 센터에 제공했습니다."
+    ],
+    "insight": "같은 상품을 찾는 서로 다른 용도의 질문을 모아 분류가 적절한지 점검하세요.",
+    "url": "https://www.research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.research.google/blog/embedding-free-topic-discovery-in-google-shopping/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 26,
+    "day": "2026-12-31",
+    "category": "비즈니스",
+    "priority": "B",
+    "published": "2026-12-20",
+    "title": "시밀러웹, ChatGPT 광고주 11월 말 18만 곳 집계",
+    "summary": [
+      "시밀러웹은 3월 30일 출범 당시 602곳이던 광고주가 11월 30일 18만1,040곳으로 늘었다고 집계했습니다.",
+      "미국에서는 9월 중순부터 광고주 수 증가세가 둔화했습니다.",
+      "미국 클릭률은 7월 말 고점보다 약 60% 낮아졌습니다."
+    ],
+    "insight": "진출 국가가 늘어난 영향과 같은 시장에서 광고를 다시 집행한 비율을 구분하세요.",
+    "url": "https://www.similarweb.com/blog/marketing/advertising/chatgpt-ad-stats//",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.similarweb.com/blog/marketing/advertising/chatgpt-ad-stats//"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 27,
+    "day": "2026-12-31",
+    "category": "보안",
+    "priority": "B",
+    "published": "2026-12-29",
+    "title": "앤트로픽, 클로드 모바일 앱에서도 기기 점검 시험 중단",
+    "summary": [
+      "앤트로픽은 iOS와 안드로이드 앱에 부정 사용 탐지용 시험 코드가 있었다고 확인했습니다.",
+      "회사 설명에 따르면 시험을 중단하고 수집 데이터를 삭제하고 있습니다.",
+      "앱에서 관련 코드를 제거하는 작업은 후속 업데이트로 예고했습니다."
+    ],
+    "insight": "모바일 앱 관리자는 업데이트 배포 여부와 기존 데이터 삭제 완료 여부를 따로 확인하세요.",
+    "url": "https://www.androidauthority.com/claude-device-snooping-3750704/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.androidauthority.com/claude-device-snooping-3750704/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 28,
+    "day": "2026-12-31",
+    "category": "로보틱스",
+    "priority": "B",
+    "published": "2026-12-29",
+    "title": "상하이, 2028년까지 산업·상업 현장에 AI 로봇 2만 대 배치 목표",
+    "summary": [
+      "상하이시가 2028년까지 추진할 AI 산업 계획을 발표했습니다.",
+      "제조업과 상업 현장 등에 배치할 로봇 목표치는 2만 대입니다.",
+      "주요 분야의 85%에 AI 에이전트를 도입한다는 목표도 제시했습니다."
+    ],
+    "insight": "사업 기회를 추산할 때 계획 물량 중 실제 입찰과 계약으로 이어진 수량을 확인하세요.",
+    "url": "https://www1.citynewsservice.cn/articles/china-biz-buzz/tech/shanghai-unveils-new-ai-blueprint-eyes-us127b-industry-by-2028-amyyxd6m",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www1.citynewsservice.cn/articles/china-biz-buzz/tech/shanghai-unveils-new-ai-blueprint-eyes-us127b-industry-by-2028-amyyxd6m"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 29,
+    "day": "2026-12-31",
+    "category": "개발도구",
+    "priority": "B",
+    "published": "",
+    "title": "블러드, 변경 영향을 받는 코드와 테스트만 다시 검사",
+    "summary": [
+      "오픈코드 개발팀의 언어 블러드는 네이티브 코드와 웹어셈블리로 컴파일됩니다.",
+      "검사 결과를 재사용하고 변경과 무관한 테스트는 건너뜁니다.",
+      "개발팀은 초기 실험 단계로 1.0 이전의 하위 호환성을 보장하지 않는다고 밝혔습니다."
+    ],
+    "insight": "전체 테스트와 부분 테스트를 병행해 누락되는 실패가 있는지 비교하세요.",
+    "url": "https://github.com/anomalyco/blood",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/anomalyco/blood"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 30,
+    "day": "2026-12-31",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "",
+    "title": "엔비디아 NOCA, 화면 조작 에이전트와 작업 대상 컴퓨터 분리",
+    "summary": [
+      "엔비디아가 데스크톱과 브라우저, 터미널 작업을 평가하는 공개 에이전트를 소개했습니다.",
+      "NOCA는 실험을 구성하고 실행 결과를 살펴보는 도구를 제공합니다.",
+      "오픈셸이 에이전트 실행 중 파일과 네트워크 접근을 제한하며 작업 대상은 별도 컴퓨터에 둡니다."
+    ],
+    "insight": "평가마다 동일한 초기 화면으로 복원하고 권한 제한 때문에 실패한 작업을 따로 집계하세요.",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/NVIDIA/NOCA"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 31,
+    "day": "2026-12-31",
+    "category": "AI 연구",
+    "priority": "B",
+    "published": "2026-02-13",
+    "title": "올해의 연구 사례로 돌아본 GPT-5.2의 글루온 계산식 제안",
+    "summary": [
+      "오픈AI는 2월에 GPT-5.2가 글루온의 상호작용을 설명하는 계산식을 제안했다고 밝혔습니다.",
+      "기존에 일어나지 않는다고 예상했던 상호작용이 특정 조건에서 가능하다는 결과입니다.",
+      "연구진은 내부 모델이 증명하고 저자들이 검증한 결과를 프리프린트로 공개했습니다."
+    ],
+    "insight": "연구 지원 도구를 평가할 때 가설을 낸 단계와 독립적으로 검증한 단계를 구별하세요.",
+    "url": "https://openai.com/index/new-result-theoretical-physics/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://openai.com/index/new-result-theoretical-physics/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 32,
+    "day": "2026-12-31",
+    "category": "AI 연구",
+    "priority": "B",
+    "published": "2026-03-25",
+    "title": "워릭대 RAVEN, 관측 자료에서 외계행성 118개 검증",
+    "summary": [
+      "워릭대 연구진은 우주망원경 TESS가 첫 4년 동안 관측한 별 220만 개 이상의 자료를 분석했습니다.",
+      "연구진은 공전 주기가 16일보다 짧은 행성을 대상으로 삼았습니다.",
+      "검증한 행성 118개와 별도로 후속 조사가 필요한 유력 후보 2천 개 이상을 추렸습니다."
+    ],
+    "insight": "후보 발굴 시스템의 실적은 발견 후보 수와 검증이 끝난 수를 나눠 보고하세요.",
+    "url": "https://warwick.ac.uk/news/pressreleases/ai-approach-uncovers-dozens-of-hidden-planets/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://warwick.ac.uk/news/pressreleases/ai-approach-uncovers-dozens-of-hidden-planets/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 33,
+    "day": "2026-12-31",
+    "category": "모델·서빙",
+    "priority": "B",
+    "published": "",
+    "title": "텔레그램 TinyASR, 기기에서 실행하는 소형 음성 인식 모델 공개",
+    "summary": [
+      "텔레그램이 모바일과 데스크톱, 브라우저에서 구동하는 음성 인식 도구를 공개했습니다.",
+      "4비트로 양자화한 모델의 압축 파일은 하나에 약 30~38MiB입니다.",
+      "개발팀은 실행할 때 약 100MiB의 메모리를 사용한다고 설명합니다."
+    ],
+    "insight": "저사양 기기에서는 다운로드 용량과 긴 녹음 처리 중 최대 메모리를 따로 측정하세요.",
+    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/TelegramMessenger/TinyASR"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 34,
+    "day": "2026-12-31",
+    "category": "멀티모달",
+    "priority": "A",
+    "published": "",
+    "title": "ChatGPT와 코덱스, 글로 효과음과 내레이션 생성 지원",
+    "summary": [
+      "오픈AI는 영상이나 게임에 넣을 효과음과 배경음, 합성 음성을 글로 요청할 수 있다고 안내했습니다.",
+      "여러 소리를 겹쳐 스테레오로 만들 수 있습니다.",
+      "기존 음원을 입력해 편집하거나 특정인의 목소리를 복제하는 기능은 지원하지 않습니다."
+    ],
+    "insight": "영상 작업에서는 장면별 시작 시각과 길이를 정한 뒤 대사를 가리는 효과음이 있는지 확인하세요.",
+    "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false,
+    "coverageCount": 2
+  },
+  {
+    "id": 35,
+    "day": "2026-12-31",
+    "category": "인프라",
+    "priority": "A",
+    "published": "2026-12-30",
+    "title": "오라클, 오픈AI 추론 칩 구매에 최대 157억 달러 차입 보도",
+    "summary": [
+      "로이터는 디인포메이션을 인용해 오라클이 브로드컴에서 오픈AI 칩 구매 자금을 조달하기로 했다고 보도했습니다.",
+      "보도에 따르면 오라클이 할라페뇨 칩을 소유하고 오픈AI에 임대하는 구조가 가능합니다.",
+      "오라클은 최대 157억 달러의 대출 약정을 공시했지만 공급사는 밝히지 않았습니다."
+    ],
+    "insight": "약정 한도와 실제 집행액, 임대 계약으로 회수할 금액을 구분해 보세요.",
+    "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 36,
+    "day": "2026-12-31",
+    "category": "산업",
+    "priority": "B",
+    "published": "",
+    "title": "젠슨 황, 네모트론을 활용한 분야별 특화 모델 전략 설명",
+    "summary": [
+      "젠슨 황은 12월 22일 공개된 인터뷰에서 엔비디아의 공개 모델 개발 방향을 설명했습니다.",
+      "협력사가 네모트론을 기반으로 특정 업무에 강한 모델을 만들도록 지원한다는 계획입니다.",
+      "황은 언어 모델 성능을 최고 수준에 가깝게 끌어올리는 것을 목표로 제시했습니다."
+    ],
+    "insight": "사내 용어와 예외 처리 사례가 포함된 과제로 특화 모델과 범용 모델을 비교하세요.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aitimes.com/news/articleView.html?idxno=218890"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 37,
+    "day": "2026-12-31",
+    "category": "AI 연구",
+    "priority": "A",
+    "published": "2026-12-28",
+    "title": "[프리프린트] 에이전트가 모델 가중치를 고쳤을 때 실제로 좋아진 것은 무엇일까",
+    "summary": [
+      "12월 30일 HF에 소개된 연구는 에이전트 4종이 큐원 3.5 모델을 수정하는 실험을 동일 조건에서 48회 진행했습니다.",
+      "수학 평가에서 중간에 끊긴 답변만 다시 생성해도 기존 모델의 성적이 수정한 모델에 근접했습니다.",
+      "연구진은 기존 행동을 조정하는 효과는 확인했지만 새로운 추론 능력을 얻었다는 근거는 제한적이라고 설명했습니다."
+    ],
+    "insight": "개선 전후에 같은 재시도 정책을 적용하고 답변이 잘려서 틀린 문제를 별도로 집계하세요.",
+    "url": "https://arxiv.org/abs/2612.44245",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.44245"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 38,
+    "day": "2026-12-31",
+    "category": "평가",
+    "priority": "A",
+    "published": "2026-12-27",
+    "title": "[프리프린트] Ruler-SI, 성능 차이가 작은 에이전트 후보에 평가 예산 집중",
+    "summary": [
+      "12월 30일 HF에 소개된 Ruler-SI는 점수 차이와 측정 편차를 보고 추가 시험 여부를 결정합니다.",
+      "연구진은 최적화 방식 4종과 벤치마크 4종에서 기존 검증과 비슷한 성능 향상을 유지하며 평가 토큰을 35% 줄였습니다.",
+      "기반 모델은 두 종류여서 다른 환경에서도 같은 절감률이 나올지는 확인이 필요합니다."
+    ],
+    "insight": "조기 탈락 후보 일부를 끝까지 다시 평가하면 좋은 변경을 놓친 비율을 추정할 수 있습니다.",
+    "url": "https://arxiv.org/abs/2612.43788",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.43788"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 39,
+    "day": "2026-12-31",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-24",
+    "title": "[프리프린트] 하이퍼클로바 X 옴니, 한국 웹사이트 24곳에서 에이전트 평가",
+    "summary": [
+      "12월 30일 HF에 소개된 하이퍼클로바 X 옴니는 글과 이미지, 영상, 소리를 받아 답변하거나 도구를 호출합니다.",
+      "연구팀은 국내 사이트 24곳의 과제 692개로 구성한 내부 평가에서 화면 기반 작업 완료율이 88.3%였다고 밝혔습니다.",
+      "별도의 운영 규칙 평가에서는 요청의 사실관계를 먼저 정리하자 준수율이 34.4%에서 47.2%로 올랐지만 여전히 절반에 못 미쳤습니다."
+    ],
+    "insight": "업무 완료 여부와 규칙 준수 여부를 각각 채점하고 두 조건을 모두 충족한 비율을 확인하세요.",
+    "url": "https://arxiv.org/abs/2612.43893",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.43893"
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
