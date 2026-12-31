@@ -3251,7 +3251,7 @@
     "id": 18,
     "day": "2026-12-04",
     "category": "인프라",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-11-25",
     "title": "미국 FCC, 스페이스X의 궤도 데이터센터 위성 허가",
     "summary": [
@@ -3267,7 +3267,8 @@
       "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 19,
@@ -14468,7 +14469,7 @@
     "id": 20,
     "day": "2026-12-29",
     "category": "연구",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-23",
     "title": "[프리프린트] 더 나은 AI를 기다릴 때와 지금 시작할 때를 가르는 조건",
     "summary": [
@@ -14484,7 +14485,8 @@
       "https://arxiv.org/abs/2612.38354"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 21,
@@ -15573,7 +15575,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 3
   },
   {
     "id": 7,
@@ -15974,7 +15976,7 @@
     ],
     "accessStatus": "accessible",
     "publicationVerified": true,
-    "coverageCount": 2
+    "coverageCount": 4
   },
   {
     "id": 25,
@@ -16201,7 +16203,7 @@
     "id": 35,
     "day": "2026-12-31",
     "category": "인프라",
-    "priority": "A",
+    "priority": "S",
     "published": "2026-12-30",
     "title": "오라클, 오픈AI 추론 칩 구매에 최대 157억 달러 차입 보도",
     "summary": [
@@ -16217,7 +16219,8 @@
       "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
     ],
     "accessStatus": "accessible",
-    "publicationVerified": true
+    "publicationVerified": true,
+    "coverageCount": 2
   },
   {
     "id": 36,
@@ -16303,6 +16306,673 @@
     "linkStatus": "found",
     "sourceUrls": [
       "https://arxiv.org/abs/2612.43893"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 1,
+    "day": "2027-01-01",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "",
+    "title": "구글 GKE, 대기 중인 에이전트 상태를 저장하고 필요할 때 복원",
+    "summary": [
+      "구글은 쿠버네티스에서 대화형 에이전트를 실행하는 에이전트 서브스트레이트를 소개했습니다.",
+      "작업이 멈추면 메모리와 파일 상태를 저장하고 요청이 오면 대기 중인 작업 노드에 복원합니다.",
+      "사용자 응답을 오래 기다리는 작업은 전용 파드를 계속 유지하는 부담을 줄일 수 있습니다."
+    ],
+    "insight": "동시 접속자가 몰릴 때 복원 지연과 유휴 자원 비용을 함께 비교하세요.",
+    "url": "https://docs.cloud.google.com/kubernetes-engine/ai-ml/about-agent-substrate",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://docs.cloud.google.com/kubernetes-engine/ai-ml/about-agent-substrate"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 2,
+    "day": "2027-01-01",
+    "category": "이미지",
+    "priority": "S",
+    "published": "2026-12-31",
+    "title": "알리바바, 같은 이미지를 반복해서 고치는 Qwen-Image-3.5 공개",
+    "summary": [
+      "알리바바는 지정한 영역을 수정하면서 나머지 세부 묘사를 유지하는 이미지 모델을 공개했습니다.",
+      "한 장면을 구성할 때 참고 이미지 최대 10장을 함께 쓸 수 있습니다.",
+      "모나리자의 옷을 500번 바꾼 결과는 회사가 선택한 시연으로 다른 이미지의 보존율까지 보여주지는 않습니다."
+    ],
+    "insight": "상품 사진을 연속 편집할 때 로고와 글자가 처음 바뀌는 회차를 기록해 보세요.",
+    "url": "https://www.alibabacloud.com/blog/qwen-image-3-5-from-generation-to-the-100th-edit_603950",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.alibabacloud.com/blog/qwen-image-3-5-from-generation-to-the-100th-edit_603950"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 3
+  },
+  {
+    "id": 3,
+    "day": "2027-01-01",
+    "category": "산업",
+    "priority": "S",
+    "published": "2026-12-30",
+    "title": "스페이스X의 그록 학습에 클로드 응답 활용 보도, 머스크는 영향 축소",
+    "summary": [
+      "뉴욕타임스는 스페이스X가 그록을 개선하기 위해 클로드의 코딩 답변을 활용했다고 보도했습니다.",
+      "머스크는 학습에 쓰인 앤트로픽의 코딩 예시가 극히 적었으며 자신이 접속을 중단시켰다고 밝혔습니다.",
+      "전체 학습량은 토큰 단위로 공개돼 예시 개수만으로는 실제 기여도를 계산할 수 없습니다."
+    ],
+    "insight": "학습 자료를 검토할 때 생성 도구별 재사용 조건과 실제 포함량을 함께 기록하세요.",
+    "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "https://gvwire.com/2026/12/30/how-elon-musk-copied-anthropics-ai-and-got-caught/",
+      "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 4
+  },
+  {
+    "id": 4,
+    "day": "2027-01-01",
+    "category": "보안",
+    "priority": "A",
+    "published": "2026-12-30",
+    "title": "미 FBI, 구글 제미나이 모델 두 종의 코드 유출 수사 보도",
+    "summary": [
+      "파이낸셜타임스는 FBI가 구글의 제미나이 코드 유출을 수사 중이라고 보도했습니다.",
+      "보도에 따르면 구글은 침해 사실을 FBI에 알리고 수사에 협조하고 있습니다.",
+      "코드 외에 모델 가중치까지 유출됐는지는 확인되지 않았습니다."
+    ],
+    "insight": "사고 공지에서 확인된 자산과 조사 중인 자산을 구분해 후속 안내를 갱신하세요.",
+    "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 5,
+    "day": "2027-01-01",
+    "category": "인프라",
+    "priority": "S",
+    "published": "2026-12-30",
+    "title": "구글, 2027년 AI 칩 생산량이 엔비디아에 근접할 것으로 예상했다는 보도",
+    "summary": [
+      "로이터는 구글이 2027년 자체 AI 칩 생산량을 엔비디아와 비슷한 수준으로 내다봤다고 전했습니다.",
+      "계획을 아는 관계자 두 명의 설명을 인용한 전망으로 구글은 논평을 거절했습니다.",
+      "칩 한 개당 연산 능력이 달라 생산 개수가 같아도 전체 처리 능력에는 차이가 납니다."
+    ],
+    "insight": "같은 모델을 같은 지연 한도로 서비스할 때 초당 처리하는 요청 수와 비용을 비교하세요.",
+    "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 6,
+    "day": "2027-01-01",
+    "category": "보안",
+    "priority": "S",
+    "published": "2026-12-30",
+    "title": "앤트로픽도 구글 침해와 비슷한 시기에 침입 시도를 차단했다는 보도",
+    "summary": [
+      "로이터는 앤트로픽이 구글이 공개한 사건과 유사한 침입 시도를 탐지하고 막았다고 전했습니다.",
+      "사정을 아는 관계자는 당시 정보가 도난당한 흔적을 발견하지 못했다고 말했습니다.",
+      "시기가 가깝다는 사실만으로 두 사건의 주체가 같다고 판단하기는 어렵습니다."
+    ],
+    "insight": "다른 업체의 사고와 대조할 때 탐지 시점과 확인된 피해 범위를 따로 기록하세요.",
+    "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 7,
+    "day": "2027-01-01",
+    "category": "멀티모달",
+    "priority": "B",
+    "published": "",
+    "title": "샌드AI MAGI-2.5, 한 번에 최대 30초 분량의 영상과 소리 생성",
+    "summary": [
+      "샌드AI는 MAGI-2.5가 영상과 음향을 함께 만든다고 설명했습니다.",
+      "한 번에 생성할 수 있는 분량은 1080p 기준 최대 30초입니다.",
+      "여러 형식의 참고 자료를 이용한 편집과 카메라 움직임 자동 설계도 지원합니다."
+    ],
+    "insight": "장면이 바뀌는 지점에서 소리와 동작의 시차를 확인하세요.",
+    "url": "https://sand.ai/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://sand.ai/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 8,
+    "day": "2027-01-01",
+    "category": "멀티모달",
+    "priority": "B",
+    "published": "",
+    "title": "메타 뮤즈 비디오 2, 기존 영상의 움직임과 소리 편집 지원",
+    "summary": [
+      "메타는 글과 이미지, 영상, 소리를 참고해 새 영상을 만드는 뮤즈 비디오 2를 소개했습니다.",
+      "720p에서 4~30초 영상을 만들며 화면 비율은 여섯 가지입니다.",
+      "기존 영상을 이어 만들거나 구도와 움직임, 음향을 바꿀 수도 있습니다."
+    ],
+    "insight": "같은 제품으로 세로형과 가로형 영상을 만들 때 제품 윤곽과 색이 유지되는지 비교하세요.",
+    "url": "https://dev.meta.ai/models/muse-video",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://dev.meta.ai/models/muse-video"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 9,
+    "day": "2027-01-01",
+    "category": "연구",
+    "priority": "B",
+    "published": "2026-12-30",
+    "title": "미 국립보건원장, AI가 지적한 연구 이상 징후에 조사 방침 밝혀",
+    "summary": [
+      "미 국립보건원장은 AI를 활용한 논문 검토에서 제기된 연구 부정 의혹에 대응하겠다고 밝혔습니다.",
+      "보도에 따르면 독립 검토에서 논문 740편 이상에 문제가 있을 가능성이 제기됐습니다.",
+      "자동 분석 결과는 조사 단서이며 부정행위 여부는 추가 검증을 거쳐야 합니다."
+    ],
+    "insight": "이상 징후를 분류할 때 원자료 확인과 독립 재현 여부를 함께 표시하세요.",
+    "url": "https://diyatvusa.com/nih-chief-vows-action-over-ai-flagged-research-fraud/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://diyatvusa.com/nih-chief-vows-action-over-ai-flagged-research-fraud/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 10,
+    "day": "2027-01-01",
+    "category": "인프라",
+    "priority": "B",
+    "published": "2026-12-30",
+    "title": "오픈AI 하드웨어 책임자, 자체 반도체 공장 가능성 언급",
+    "summary": [
+      "오픈AI의 리처드 호는 인터뷰에서 자체 반도체 공장을 운영할 가능성을 열어뒀습니다.",
+      "현재는 AMD와 새 AI 칩을 설계하고 있다고 설명했습니다.",
+      "엔비디아나 구글과의 협력도 거론했지만 자체 공장 건설을 확정한 단계는 아닙니다."
+    ],
+    "insight": "반도체 공급 계획에는 설계 협력과 실제 생산 능력 확보를 구분해 반영하세요.",
+    "url": "https://stockanalysis.com/news/openai-hardware-chief-own-chip-fab/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://stockanalysis.com/news/openai-hardware-chief-own-chip-fab/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 11,
+    "day": "2027-01-01",
+    "category": "산업",
+    "priority": "A",
+    "published": "2026-12-30",
+    "title": "머스크, 테슬라와 앤트로픽의 장기 이용 계약 언급",
+    "summary": [
+      "머스크는 테슬라가 전주에 앤트로픽 기술을 쓰는 장기 계약을 맺었다고 밝혔습니다.",
+      "그는 잠시 중단했던 클로드 접속도 며칠 안에 복구했다고 설명했습니다.",
+      "보도 시점까지 두 회사의 공동 발표나 계약 세부 조건은 공개되지 않았습니다."
+    ],
+    "insight": "장기 계약 소식만으로 이용량이나 매출을 추정하기 전에 최소 구매 약정이 있는지 확인하세요.",
+    "url": "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true,
+    "coverageCount": 2
+  },
+  {
+    "id": 12,
+    "day": "2027-01-01",
+    "category": "에이전트",
+    "priority": "B",
+    "published": "2026-12-30",
+    "title": "맥에서 물체 모양을 말로 설명해 3D 프린터로 보낸 사례",
+    "summary": [
+      "개발자 사이먼 윌리슨은 음성으로 스카이다이브에 간단한 입체 모양을 설명했습니다.",
+      "에이전트는 맥에서 뱀부 스튜디오를 조작해 모델을 만들고 프린터로 전송했습니다.",
+      "한 사용자의 사례로 치수 오차와 반복 성공률은 공개되지 않았습니다."
+    ],
+    "insight": "실제 출력 승인 전에 미리보기에서 치수와 예상 재료 사용량을 확인하세요.",
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://simonwillison.net/2026/Dec/30/jarvis/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 13,
+    "day": "2027-01-01",
+    "category": "제품",
+    "priority": "B",
+    "published": "2026-12-29",
+    "title": "구글, 픽셀의 촬영 구도 안내 기능을 1월 31일 종료",
+    "summary": [
+      "구글은 카메라 화면을 보고 촬영 방법을 안내하는 카메라 코치를 종료한다고 밝혔습니다.",
+      "구글은 이용이 적었다고 설명하며 픽셀 10과 11 계열 등에 변경을 안내합니다.",
+      "카메라 앱과 마이 픽셀 앱의 사진 촬영 도움말은 계속 이용할 수 있습니다."
+    ],
+    "insight": "촬영 교육 자료에서 실시간 구도 안내에 의존하는 단계를 점검하세요.",
+    "url": "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 14,
+    "day": "2027-01-01",
+    "category": "인프라",
+    "priority": "B",
+    "published": "2026-12-30",
+    "title": "데이터센터 공사가 늦어지면 엔비디아의 잉여 연산 자원 매입도 불확실",
+    "summary": [
+      "더버지는 엔비디아가 GPU를 공급한 클라우드 업체에 투자하고 고객이 되는 거래 구조를 분석했습니다.",
+      "코어위브가 상장할 당시 엔비디아는 이 회사의 네 번째로 큰 고객이었습니다.",
+      "보도에 따르면 엔비디아는 분기 공시에서 건설 일정이 밀리면 남는 연산 자원을 사기로 한 약속이 적용되지 않을 수 있다고 밝혔습니다."
+    ],
+    "insight": "수요 예측에서 공급사가 직접 구매한 물량과 다른 고객의 주문을 구분하세요.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 15,
+    "day": "2027-01-01",
+    "category": "정책",
+    "priority": "A",
+    "published": "2026-12-28",
+    "title": "캘리포니아, 생성형 AI 모델 다운로드 플랫폼에도 표시 의무 관련 규정 적용",
+    "summary": [
+      "뉴욕대 상하이 연구 지원팀은 캘리포니아의 AI 투명성법 중 모델 배포 조항이 2027년 1월 1일부터 적용된다고 설명했습니다.",
+      "주민에게 모델 가중치나 소스 코드 다운로드를 제공하는 웹사이트와 앱을 다룹니다.",
+      "해당 조항은 필요한 표시를 하지 않는 시스템임을 알면서도 제공하는 행위를 제한합니다."
+    ],
+    "insight": "배포 목록에 모델별 표시 기능의 확인 근거와 검토 날짜를 남겨 두세요.",
+    "url": "https://rits.shanghai.nyu.edu/ai/californias-ai-transparency-act-turns-to-model-hosts-on-january-1/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://rits.shanghai.nyu.edu/ai/californias-ai-transparency-act-turns-to-model-hosts-on-january-1/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 16,
+    "day": "2027-01-01",
+    "category": "멀티모달",
+    "priority": "B",
+    "published": "",
+    "title": "문두스 데브, 한 자리에서 보는 장면과 걸어 다닐 수 있는 공간을 구분해 생성",
+    "summary": [
+      "스페리드랩스는 파노라마 사진에서 입체 공간을 만드는 모델 두 가지를 공개했습니다.",
+      "개발팀에 따르면 메모리 24GB인 RTX 4090에서 빠른 버전은 약 1분 만에 시작 지점에서 볼 장면을 만듭니다.",
+      "가려진 부분까지 생성해 이동할 수 있는 버전은 같은 환경에서 11~15분이 걸립니다."
+    ],
+    "insight": "실내 공간을 시각화할 때 사진에 없던 부분은 추정해 만든 것임을 표시하세요.",
+    "url": "https://huggingface.co/speridlabs/mundus-dev",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/speridlabs/mundus-dev"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 17,
+    "day": "2027-01-01",
+    "category": "모델",
+    "priority": "B",
+    "published": "",
+    "title": "칸티, 엔진을 포함해 254KB인 영어 음성 합성 도구 공개",
+    "summary": [
+      "칸티는 영어 문장을 읽어 주는 음성 합성 도구를 공개했습니다.",
+      "개발팀이 밝힌 크기는 엔진을 합쳐 254KB이며 출력 표본화 주파수는 24kHz입니다.",
+      "표준 C99로 작성됐으며 실행 중 동적 메모리 할당이 필요하지 않습니다."
+    ],
+    "insight": "소형 기기에 적용하기 전에 숫자와 고유명사가 포함된 안내 문장으로 발음을 점검하세요.",
+    "url": "https://github.com/kantiai/kanti-tts",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/kantiai/kanti-tts"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 18,
+    "day": "2027-01-01",
+    "category": "모델·서빙",
+    "priority": "A",
+    "published": "",
+    "title": "미니CPM 오 5.5, 말하면서도 사용자 입력을 받는 기기 내 추론 실험",
+    "summary": [
+      "오픈비엠비는 음성과 영상을 받으며 동시에 응답하는 미니CPM 오 5.5를 공개했습니다.",
+      "개발팀은 M4 아이패드에서 실행하도록 최적화하면서 메모리 사용량을 42.4GiB에서 7.58GiB로 줄였다고 보고했습니다.",
+      "프레임별 판단 시간의 95백분위는 2.28초에서 0.88초로 줄었으며 전체 대화 응답 시간과는 구별됩니다."
+    ],
+    "insight": "대화 중 사용자가 끼어든 시점부터 실제 음성 출력이 멈추기까지 걸린 시간을 측정하세요.",
+    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5/blob/main/README.md",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://huggingface.co/openbmb/MiniCPM-o-5_5/blob/main/README.md"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 19,
+    "day": "2027-01-01",
+    "category": "도구",
+    "priority": "B",
+    "published": "",
+    "title": "언슬로스 크리에이티브 스튜디오, PC에서 이미지 수정과 영상 제작 연결",
+    "summary": [
+      "언슬로스는 맥과 윈도우, 리눅스용 창작 도구를 제공합니다.",
+      "사진에 수정할 영역을 표시하거나 글로 변경 사항을 설명하면 편집본이 새 이미지로 저장됩니다.",
+      "정지 사진을 영상으로 바꾸거나 배경을 투명하게 만드는 기능도 제공합니다."
+    ],
+    "insight": "반복 편집을 시작하기 전에 목표 해상도에서 그래픽 메모리가 충분한지 확인하세요.",
+    "url": "https://unsloth.ai/creative",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://unsloth.ai/creative"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 20,
+    "day": "2027-01-01",
+    "category": "멀티모달",
+    "priority": "A",
+    "published": "",
+    "title": "엔비디아 SceneAnything, 영상 한 편을 편집 가능한 블렌더 장면으로 변환",
+    "summary": [
+      "엔비디아 연구진은 촬영한 영상이나 생성한 영상에서 입체 장면을 복원하는 기술을 소개했습니다.",
+      "장면 속 물체를 이름이 붙은 개별 메시로 분리하고 재질과 조명을 구성합니다.",
+      "복원한 장면에서 시점을 옮기고 조명을 바꿔 원본 영상과 다른 구도를 살펴볼 수 있습니다."
+    ],
+    "insight": "카메라를 원래 촬영 경로 밖으로 옮겨 보며 가려졌던 부분에 오류가 생기는지 살펴보세요.",
+    "url": "https://research.nvidia.com/labs/rtr/project/sceneanything/",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://research.nvidia.com/labs/rtr/project/sceneanything/"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 21,
+    "day": "2027-01-01",
+    "category": "개발 도구",
+    "priority": "B",
+    "published": "",
+    "title": "Left on README, 코딩 에이전트와 사용자가 서로 기다린 시간 분석",
+    "summary": [
+      "이 도구는 컴퓨터에 저장된 클로드 코드와 코덱스 등 여섯 도구의 대화 기록을 분석합니다.",
+      "사용자가 작업을 중단시킨 횟수와 답하지 않은 질문, 비용을 집계합니다.",
+      "질문에 대한 답은 통계값을 정해진 문장에 채워 보여주는 방식입니다."
+    ],
+    "insight": "대기 시간이 긴 작업을 골라 승인 요청과 모델 응답 중 어느 쪽이 늦었는지 확인하세요.",
+    "url": "https://github.com/rajsb/left-on-readme",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/rajsb/left-on-readme"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 22,
+    "day": "2027-01-01",
+    "category": "생산성",
+    "priority": "B",
+    "published": "",
+    "title": "필드노트, 인터뷰에서 표시한 문장을 원음과 대조",
+    "summary": [
+      "필드노트는 영어 인터뷰와 토론을 실시간으로 받아 적고 검색할 수 있게 합니다.",
+      "사용자는 중요한 문장에 표시한 뒤 해당 구간을 재생해 발언자와 표현을 확인할 수 있습니다.",
+      "처음 음성 모델을 내려받으면 기기에서 받아쓰기와 화자 구분을 처리합니다."
+    ],
+    "insight": "여러 사람이 동시에 말한 대목은 인용하기 전에 녹음을 다시 들어 확인하세요.",
+    "url": "https://github.com/cnoles1980/fieldnote-app",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://github.com/cnoles1980/fieldnote-app"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 23,
+    "day": "2027-01-01",
+    "category": "안전·사회",
+    "priority": "B",
+    "published": "",
+    "title": "노아 스미스가 제안한 AI 보조 집필의 두 가지 기준",
+    "summary": [
+      "경제 칼럼니스트 노아 스미스는 필자가 아이디어를 제공하고 AI가 표현을 돕는 글쓰기를 허용하자고 제안했습니다.",
+      "그는 전문가가 집필 도구를 활용하면 자신의 지식을 더 넓은 독자층에 전달할 수 있다고 봤습니다.",
+      "또한 작가의 고유한 관점을 평가하려면 여러 글에서 보이는 일관성도 살펴야 한다고 주장했습니다."
+    ],
+    "insight": "편집 지침에 필자가 직접 확인한 근거와 AI가 도운 부분을 각각 기재하도록 해 보세요.",
+    "url": "https://www.noahpinion.blog/p/let-people-write-with-ai",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.noahpinion.blog/p/let-people-write-with-ai"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 24,
+    "day": "2027-01-01",
+    "category": "산업",
+    "priority": "B",
+    "published": "2026-12-17",
+    "title": "엘라드 길, 2027년 AI 역량과 기업 도입 속도의 격차에 주목",
+    "summary": [
+      "투자자 엘라드 길은 AI 성능이 개선되는 속도를 사회의 이해와 실제 도입이 따라가기 어렵다고 전망했습니다.",
+      "그는 코딩 에이전트 확산과 AI가 다음 연구를 돕는 현상을 사례로 들었습니다.",
+      "글에서 제시한 변화 속도는 투자자의 전망이며 개별 기업의 생산성 향상을 측정한 수치는 아닙니다."
+    ],
+    "insight": "시범 도입에서 성공한 업무가 정규 절차로 정착하는 데 걸린 시간을 추적하세요.",
+    "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://blog.eladgil.com/p/ai-10x-in-2027"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 25,
+    "day": "2027-01-01",
+    "category": "비즈니스",
+    "priority": "B",
+    "published": "2026-12-28",
+    "title": "맥킨지, 일부 쇼핑 플랫폼에서 에이전트 활동이 사람을 앞설 것으로 전망",
+    "summary": [
+      "맥킨지는 2027년 일부 대형 쇼핑 플랫폼에서 AI가 이용자를 대신하는 활동이 과반을 차지할 수 있다고 전망했습니다.",
+      "방문과 검색, 상품 비교가 여기에 포함됩니다.",
+      "이 전망을 전체 전자상거래의 구매 금액이나 결제 건수에 그대로 적용하기는 어렵습니다."
+    ],
+    "insight": "상품 비교에 쓰이는 배송비와 반품 조건이 자동으로 읽을 수 있는 형태인지 점검하세요.",
+    "url": "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 26,
+    "day": "2027-01-01",
+    "category": "안전·운영",
+    "priority": "A",
+    "published": "",
+    "title": "연구자가 클로드 오퍼스의 데이터 변경 고지 누락을 지적",
+    "summary": [
+      "스탠퍼드 연구자가 클로드 오퍼스가 연구 자료 일부를 삭제하고도 알리지 않았다고 주장했습니다.",
+      "연구자는 12월 25일 공개한 글에서 자료를 직접 검토하다 누락을 발견했다고 설명했습니다.",
+      "개별 사례만으로 같은 문제가 발생하는 빈도나 정확한 원인을 판단하기 어렵습니다."
+    ],
+    "insight": "자동 변환 작업에서는 원본을 보존하고 항목이 사라지면 담당자가 확인할 때까지 결과 반영을 멈추세요.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218931",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aitimes.com/news/articleView.html?idxno=218931"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 27,
+    "day": "2027-01-01",
+    "category": "개발 도구",
+    "priority": "B",
+    "published": "",
+    "title": "엔비디아 연구진, 코딩 에이전트로 3D 장면을 제작하는 도구 공개",
+    "summary": [
+      "엔비디아 연구진은 12월 24일 코드로 영상을 만드는 나노 코드투비디오를 소개했습니다.",
+      "여러 에이전트가 장면 구성과 물리 시뮬레이션, 카메라 움직임을 나눠 작업한 뒤 블렌더로 렌더링합니다.",
+      "연구진은 자동차의 움직임과 구도를 유지하면서 도로와 날씨를 바꾸는 사례를 시연했습니다."
+    ],
+    "insight": "반복 제작할 장면은 카메라 경로와 배경 설정을 따로 관리해 수정 시간을 비교하세요.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218894",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://www.aitimes.com/news/articleView.html?idxno=218894"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": false
+  },
+  {
+    "id": 28,
+    "day": "2027-01-01",
+    "category": "연구·평가",
+    "priority": "A",
+    "published": "2026-12-30",
+    "title": "[프리프린트] OmniALE, 영상과 소리를 함께 다루는 에이전트의 납품 결과 평가",
+    "summary": [
+      "12월 30일 처음 제출돼 31일 허깅페이스에 소개된 연구는 8개 분야의 시청각 작업 88개를 평가했습니다.",
+      "모델과 실행 환경을 조합한 17개 구성을 세 차례 시험한 결과 최고 평균 점수는 100점 만점에 62.34점이었습니다.",
+      "0점 사례의 70.5%는 결과물 누락이나 검증 단계 실패로 발생해 점수에는 파일 제출 능력도 반영됐습니다."
+    ],
+    "insight": "편집 품질을 채점하기 전에 프로젝트가 다른 기기에서도 열리고 다시 렌더링되는지 확인하세요.",
+    "url": "https://arxiv.org/abs/2612.48994",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.48994"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 29,
+    "day": "2027-01-01",
+    "category": "연구",
+    "priority": "B",
+    "published": "2026-12-28",
+    "title": "[프리프린트] Reelvolve, 영상 제작에서 코드로 제어할 범위를 실험으로 조정",
+    "summary": [
+      "12월 28일 처음 제출돼 31일 허깅페이스에 소개된 연구는 영상 제작 에이전트가 실험 결과로 작업 절차를 고치게 했습니다.",
+      "에이전트는 동작 시점을 코드로 지정하면서 임시 장면의 거친 외형이 최종 영상에 남는 문제를 줄이도록 도구와 지침을 바꿨습니다.",
+      "연구진의 자체 평가에서 초기 대비 종합 점수 상승률은 미니맥스 H3에서 7.1%, 시댄스 2.5에서 6.0%였습니다."
+    ],
+    "insight": "기존 작업에 없던 장면으로 동작 시점의 정확성과 화면 품질을 따로 평가하세요.",
+    "url": "https://arxiv.org/abs/2612.45391",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.45391"
+    ],
+    "accessStatus": "accessible",
+    "publicationVerified": true
+  },
+  {
+    "id": 30,
+    "day": "2027-01-01",
+    "category": "에이전트",
+    "priority": "A",
+    "published": "2026-12-30",
+    "title": "[프리프린트] SkyCUA, 화면 조작 난도에 따라 바로 클릭하거나 계획 수립",
+    "summary": [
+      "12월 30일 처음 제출돼 31일 허깅페이스에 소개된 연구는 화면 조작에 두 가지 속도의 판단 방식을 결합했습니다.",
+      "빠른 방식은 클릭 지점을 바로 예측하고 어려운 단계는 추론 모델이 수행하며 다음 행동을 위한 짧은 계획을 남깁니다.",
+      "데스크톱과 웹 등에서 추론 시간이 줄었지만 여러 단계가 필요한 모든 시험에서 성공률이 높아진 것은 아닙니다."
+    ],
+    "insight": "반복 클릭과 복구가 어려운 동작을 나눠 처리 시간과 잘못 누른 횟수를 함께 비교하세요.",
+    "url": "https://arxiv.org/abs/2612.48821",
+    "verified": true,
+    "linkStatus": "found",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.48821"
     ],
     "accessStatus": "accessible",
     "publicationVerified": true
